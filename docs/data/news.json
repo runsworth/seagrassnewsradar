@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-11-28T14:30:09.212001+00:00",
+  "generated_at": "2026-11-29T14:32:28.458791+00:00",
   "baseline_complete": true,
-  "article_count": 1010,
-  "new_today": 3,
+  "article_count": 1012,
+  "new_today": 2,
   "lookback_days_this_run": 4,
   "articles": [
     {
@@ -26,7 +26,7 @@
       ],
       "search_route": "Google News English (GB)",
       "first_seen": "2026-11-28",
-      "last_seen": "2026-11-28",
+      "last_seen": "2026-11-29",
       "baseline": false
     },
     {
@@ -99,7 +99,7 @@
       ],
       "search_route": "Google News English (GB)",
       "first_seen": "2026-11-27",
-      "last_seen": "2026-11-28",
+      "last_seen": "2026-11-29",
       "baseline": false
     },
     {
@@ -127,6 +127,30 @@
       "baseline": false
     },
     {
+      "id": "800042e70d45267e43",
+      "title": "ESRA veröffentlichte Plan für Seegras mit über 50 Forschern - Denkstrom",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOSnpObjZ3Z0ZBV3ktaVRmbUZGNVppZmptZklrTFc1TWlET1R5amxkMmdJeDF6aFJ6U0dNdEU4UnNXOXpXV2tFbjYycWxINFl0RGhLTnozb2ExM0VXb21Sbkp0OGZ5bEVZdGtvQTM3QTZIc2Jma0xOZFZaZDFGWFJsV3RoRG9Ra1Y5dlczNXdyMkdKQzhkcW05UQ?oc=5",
+      "outlet": "Denkstrom",
+      "domain": "news.google.com",
+      "published_at": "2026-11-26T14:43:00+00:00",
+      "language": "German",
+      "source_country": "DE",
+      "image": "",
+      "description": "ESRA veröffentlichte Plan für Seegras mit über 50 Forschern Denkstrom",
+      "themes": [
+        "General seagrass news"
+      ],
+      "taxa": [],
+      "relevance": 6,
+      "discovery_sources": [
+        "Google News RSS"
+      ],
+      "search_route": "Google News German (DE)",
+      "first_seen": "2026-11-29",
+      "last_seen": "2026-11-29",
+      "baseline": false
+    },
+    {
       "id": "db4ae7f012db1abdba",
       "title": "Posidonia oceanica, il tesoro sommerso della Sicilia: perché proteggerla significa salvare le nostre coste - Be Sicily Mag",
       "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQbmp0NGlDbDNzVXFPNURnMkpBZnVhN0xidHMzNzUyY2pORUJjYUtFeDg2TDJOb0dDdG90aTV2ZUM0LXBhYlFnN09zazF3UmFIVkhFTWIyQ1JoVzNqRlZiQmk1S01aZkM1RUhVM1huT1BqdTYwWUI3cFlYNHpsV0ZCQnJxUDJaMnVLRWE0UXpISzBlQW83cWJaQnZfOFVvbVJYeXVXNzVzRGZWTl9JZUVMa05IcDdBejdLQjRjVS1Pc19tU244d3I0ZVF2eWprZ0xhb2JYMWtaY3pweTdSeVVUemVUVlM?oc=5",
@@ -149,7 +173,7 @@
       ],
       "search_route": "Google News Italian (IT)",
       "first_seen": "2026-11-26",
-      "last_seen": "2026-11-26",
+      "last_seen": "2026-11-29",
       "baseline": false
     },
     {
@@ -197,7 +221,7 @@
       ],
       "search_route": "Google News Korean (KR)",
       "first_seen": "2026-11-26",
-      "last_seen": "2026-11-27",
+      "last_seen": "2026-11-29",
       "baseline": false
     },
     {
@@ -245,7 +269,7 @@
       ],
       "search_route": "Google News German (DE)",
       "first_seen": "2026-11-26",
-      "last_seen": "2026-11-28",
+      "last_seen": "2026-11-29",
       "baseline": false
     },
     {
@@ -317,7 +341,7 @@
       ],
       "search_route": "Google News Korean (KR)",
       "first_seen": "2026-11-26",
-      "last_seen": "2026-11-27",
+      "last_seen": "2026-11-29",
       "baseline": false
     },
     {
@@ -341,7 +365,7 @@
       ],
       "search_route": "Google News Korean (KR)",
       "first_seen": "2026-11-25",
-      "last_seen": "2026-11-27",
+      "last_seen": "2026-11-29",
       "baseline": false
     },
     {
@@ -365,7 +389,7 @@
       ],
       "search_route": "Google News Korean (KR)",
       "first_seen": "2026-11-25",
-      "last_seen": "2026-11-27",
+      "last_seen": "2026-11-29",
       "baseline": false
     },
     {
@@ -389,7 +413,7 @@
       ],
       "search_route": "Google News Korean (KR)",
       "first_seen": "2026-11-25",
-      "last_seen": "2026-11-27",
+      "last_seen": "2026-11-29",
       "baseline": false
     },
     {
@@ -437,7 +461,7 @@
       ],
       "search_route": "Google News Korean (KR)",
       "first_seen": "2026-11-25",
-      "last_seen": "2026-11-27",
+      "last_seen": "2026-11-29",
       "baseline": false
     },
     {
@@ -485,7 +509,7 @@
       ],
       "search_route": "Google News Korean (KR)",
       "first_seen": "2026-11-26",
-      "last_seen": "2026-11-27",
+      "last_seen": "2026-11-29",
       "baseline": false
     },
     {
@@ -533,7 +557,7 @@
       ],
       "search_route": "Google News Korean (KR)",
       "first_seen": "2026-11-26",
-      "last_seen": "2026-11-27",
+      "last_seen": "2026-11-29",
       "baseline": false
     },
     {
@@ -557,7 +581,7 @@
       ],
       "search_route": "Google News Korean (KR)",
       "first_seen": "2026-11-25",
-      "last_seen": "2026-11-27",
+      "last_seen": "2026-11-29",
       "baseline": false
     },
     {
@@ -581,7 +605,7 @@
       ],
       "search_route": "Google News Korean (KR)",
       "first_seen": "2026-11-25",
-      "last_seen": "2026-11-27",
+      "last_seen": "2026-11-29",
       "baseline": false
     },
     {
@@ -605,7 +629,31 @@
       ],
       "search_route": "Google News Japanese (JP)",
       "first_seen": "2026-11-25",
-      "last_seen": "2026-11-28",
+      "last_seen": "2026-11-29",
+      "baseline": false
+    },
+    {
+      "id": "36ccea172f134d0168",
+      "title": "Pasto marino: la superplanta de los océanos - DW.com",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPc0oxdTdES0VmcXVBZ0ZoN08wVTBjSnBoVUxqOUxpa0JqT214RkczMXY5Z2FTTWozZ2I4LWRDajB5bXpCLTRNbjE0Z2NvY19GSkdZdkJVWUlmZm1MQ0IxR0wyLXdXTEN6RlZPYlREUlhtNHA2blFTRFJvc2RTRksxOVAwc0pVUGhfNkF6VA?oc=5",
+      "outlet": "DW.com",
+      "domain": "news.google.com",
+      "published_at": "2026-11-25T02:55:45+00:00",
+      "language": "Spanish",
+      "source_country": "MX",
+      "image": "",
+      "description": "Pasto marino: la superplanta de los océanos DW.com",
+      "themes": [
+        "General seagrass news"
+      ],
+      "taxa": [],
+      "relevance": 6,
+      "discovery_sources": [
+        "Google News RSS"
+      ],
+      "search_route": "Google News Spanish (MX)",
+      "first_seen": "2026-11-29",
+      "last_seen": "2026-11-29",
       "baseline": false
     },
     {
@@ -629,7 +677,7 @@
       ],
       "search_route": "Google News Japanese (JP)",
       "first_seen": "2026-11-25",
-      "last_seen": "2026-11-28",
+      "last_seen": "2026-11-29",
       "baseline": false
     },
     {
@@ -653,7 +701,7 @@
       ],
       "search_route": "Google News Korean (KR)",
       "first_seen": "2026-11-26",
-      "last_seen": "2026-11-27",
+      "last_seen": "2026-11-29",
       "baseline": false
     },
     {
@@ -725,7 +773,7 @@
       ],
       "search_route": "Google News Japanese (JP)",
       "first_seen": "2026-11-25",
-      "last_seen": "2026-11-28",
+      "last_seen": "2026-11-29",
       "baseline": false
     },
     {
@@ -1548,7 +1596,7 @@
       ],
       "search_route": "Google News German (DE)",
       "first_seen": "2026-11-24",
-      "last_seen": "2026-11-27",
+      "last_seen": "2026-11-29",
       "baseline": false
     },
     {
@@ -3343,7 +3391,7 @@
       ],
       "search_route": "Google News Japanese (JP)",
       "first_seen": "2026-11-11",
-      "last_seen": "2026-11-28",
+      "last_seen": "2026-11-29",
       "baseline": false
     },
     {
@@ -15181,7 +15229,7 @@
       ],
       "search_route": "Google News Japanese (JP)",
       "first_seen": "2026-09-05",
-      "last_seen": "2026-11-28",
+      "last_seen": "2026-11-29",
       "baseline": false
     },
     {
@@ -24439,7 +24487,7 @@
       ],
       [
         "German",
-        73
+        74
       ],
       [
         "Japanese",
@@ -24459,7 +24507,7 @@
       ],
       [
         "Spanish",
-        42
+        43
       ],
       [
         "Italian",
@@ -24532,11 +24580,11 @@
         77
       ],
       [
-        "United States",
-        73
+        "DE",
+        74
       ],
       [
-        "DE",
+        "United States",
         73
       ],
       [
@@ -24600,16 +24648,16 @@
         12
       ],
       [
+        "MX",
+        11
+      ],
+      [
         "KE",
         11
       ],
       [
         "TH",
         11
-      ],
-      [
-        "MX",
-        10
       ],
       [
         "India",
@@ -24782,6 +24830,10 @@
         10
       ],
       [
+        "DW.com",
+        8
+      ],
+      [
         "The Times of India",
         8
       ],
@@ -24791,10 +24843,6 @@
       ],
       [
         "liputan6.com",
-        7
-      ],
-      [
-        "DW.com",
         7
       ],
       [
@@ -24965,7 +25013,7 @@
     "themes": [
       [
         "General seagrass news",
-        758
+        760
       ],
       [
         "Restoration",
@@ -25011,7 +25059,7 @@
     "discovery_sources": [
       [
         "Google News RSS",
-        704
+        706
       ],
       [
         "GDELT",
