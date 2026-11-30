@@ -1,10 +1,130 @@
 {
-  "generated_at": "2026-11-29T14:32:28.458791+00:00",
+  "generated_at": "2026-11-30T17:25:32.240379+00:00",
   "baseline_complete": true,
-  "article_count": 1012,
-  "new_today": 2,
+  "article_count": 1018,
+  "new_today": 6,
   "lookback_days_this_run": 4,
   "articles": [
+    {
+      "id": "39da65fabacfc10b2f",
+      "title": "Üniversite öğrencileri deniz çayırlarını korumak amacıyla yapay zeka destekli cihaz geliştirdi - Haber 1",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOVzQ2ZVhaemg0OTh1ZkUzUElKN0FCbUdONmRDdzc0SXEtVGFCVTVMZVF4RmpwNlZzcU9WdkZjUktHVGtza0dFZ203Vmo4VjJraDlUdHhybkx2R3BpUlhUMm41Zk5nQnBzT1VycHE4SUU2UWd2bEJwam1FRm9EOTlSVUhNUnBsbS1wSUQzNzllaW1pYTJiWmdGRTVqUFZPeTdFSkRwUXJYZjNjYnQ0a2t6ZzNVN1YtLThYbllSVWd4UEUyNGtpM000?oc=5",
+      "outlet": "Haber 1",
+      "domain": "news.google.com",
+      "published_at": "2026-11-30T09:20:47+00:00",
+      "language": "Turkish",
+      "source_country": "TR",
+      "image": "",
+      "description": "Üniversite öğrencileri deniz çayırlarını korumak amacıyla yapay zeka destekli cihaz geliştirdi Haber 1",
+      "themes": [
+        "General seagrass news"
+      ],
+      "taxa": [],
+      "relevance": 6,
+      "discovery_sources": [
+        "Google News RSS"
+      ],
+      "search_route": "Google News Turkish (TR)",
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30",
+      "baseline": false
+    },
+    {
+      "id": "dfa96281f22831e065",
+      "title": "フォーバル---東京都の東京港藻場創出活動に参画、アマモ場再生に取り組む(フィスコ) - Yahoo!ファイナンス",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNQm1pTjhaWDQ5UzZJS1pMaFlQbHFPYkhwTVNmSFR3NTNhTldndHBoR3plSFZXUEE2cUk2TmYtY3F2SWozZVVUZk93bjJIZXplN3lELVNtckNBX0ViRm54QTlMVVZsU0JrUkZvQVlhVUVZWV9tcDhDUW1HTDRodDFMRnlZRm5oUW8?oc=5",
+      "outlet": "Yahoo!ファイナンス",
+      "domain": "news.google.com",
+      "published_at": "2026-11-30T08:45:20+00:00",
+      "language": "Japanese",
+      "source_country": "JP",
+      "image": "",
+      "description": "フォーバル---東京都の東京港藻場創出活動に参画、アマモ場再生に取り組む(フィスコ) Yahoo!ファイナンス",
+      "themes": [
+        "General seagrass news"
+      ],
+      "taxa": [],
+      "relevance": 12,
+      "discovery_sources": [
+        "Google News RSS"
+      ],
+      "search_route": "Google News Japanese (JP)",
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30",
+      "baseline": false
+    },
+    {
+      "id": "567860e12995910f41",
+      "title": "Biodegradable Structures Aim to Restore Seagrass Meadows - Wisevoter",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQcE1DZHA0Vm9FWS14NDFadko0Vm1FRHFtSEIxSTdMalVRMWZVQW9QUElaUEwxY0hQMml5d3p5eDRPak00eVRFLVF6cVJ3bV9lNk03RXVaWi1qWXFCVkhhV1lpSTAzaFNRNjRyeUFSbXpkUlRDZXRjaUl3aTdxOUNnd0RVUkU?oc=5",
+      "outlet": "Wisevoter",
+      "domain": "news.google.com",
+      "published_at": "2026-11-30T07:24:03+00:00",
+      "language": "Swahili",
+      "source_country": "KE",
+      "image": "",
+      "description": "Biodegradable Structures Aim to Restore Seagrass Meadows Wisevoter",
+      "themes": [
+        "Restoration"
+      ],
+      "taxa": [],
+      "relevance": 12,
+      "discovery_sources": [
+        "Google News RSS"
+      ],
+      "search_route": "Google News Swahili (KE)",
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30",
+      "baseline": false
+    },
+    {
+      "id": "53533afd1131a9f982",
+      "title": "Waarom bemoeit kattenvoer zich met zeegras? - Foodlog",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBMeFE5S0U1RF81bHRXRktIUlB2ZkFsQ1pzUnZiR0xRUFdEUDhMWnlnVmVkRkNFQjBqLU5HUXhhNWVGRkhkR0JnOUhvVVFFUDRBYTlQTkpydWl3R1NQMmk1MjdzdDUyR1lBcWhicTlLMkl4VF91ZjI0MjdUSHRVUQ?oc=5",
+      "outlet": "Foodlog",
+      "domain": "news.google.com",
+      "published_at": "2026-11-30T06:30:00+00:00",
+      "language": "Dutch",
+      "source_country": "NL",
+      "image": "",
+      "description": "Waarom bemoeit kattenvoer zich met zeegras? Foodlog",
+      "themes": [
+        "General seagrass news"
+      ],
+      "taxa": [],
+      "relevance": 6,
+      "discovery_sources": [
+        "Google News RSS"
+      ],
+      "search_route": "Google News Dutch (NL)",
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30",
+      "baseline": false
+    },
+    {
+      "id": "7e739a93c28990c483",
+      "title": "Friends of Manatee Lagoon host fifth annual seagrass event - Florida Weekly",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNOFhNWlN0WU9lR0FTRHhYbEZLSzdJcXh5WWF4SkFmQ0puYzFZdkFGT24yU1F2S0lja2ptOG9YRHozamRPamNVWVVNU0VWUFV2Z1JPM09IRlBKSjhjLVFscDdtTFdxeS1VMWlFeVNERzEzeGlVWWVZTHJGc3A5c2lKREtCVlFZUlNmclR1WS1EU0doOUdOY1RJZ1JRbnFwdWROeHJvNmRkdHRKc255OGtnSWlZWlNVbTFrWWNUT1dOM1ZZR3AzMXl6NVFna0JCMC1XZTZRMjIzZ01tWXo2TDkydnRfT1Jjdw?oc=5",
+      "outlet": "Florida Weekly",
+      "domain": "news.google.com",
+      "published_at": "2026-11-29T17:30:00+00:00",
+      "language": "English",
+      "source_country": "US",
+      "image": "",
+      "description": "Friends of Manatee Lagoon host fifth annual seagrass event Florida Weekly",
+      "themes": [
+        "General seagrass news"
+      ],
+      "taxa": [],
+      "relevance": 6,
+      "discovery_sources": [
+        "Google News RSS"
+      ],
+      "search_route": "Google News English (US)",
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30",
+      "baseline": false
+    },
     {
       "id": "f6ac4078f512573930",
       "title": "Camel, Tamar and Falmouth seagrass in line for water fine money - CornishStuff",
@@ -26,7 +146,31 @@
       ],
       "search_route": "Google News English (GB)",
       "first_seen": "2026-11-28",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
+      "baseline": false
+    },
+    {
+      "id": "9715b2a23f91eb9f09",
+      "title": "Lewat Program Pesisir Lestari, Mahasiswa UI Kolaborasi Tanam Ratusan Lamun di Pulau Pari - Warta Depok",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOTVNGTExDR05MZTdBWlZlVFhFT29xTjFTNlF3LV9vdlpFWHBpbEliUGVod2RwZEI1dDVzUGZRSG9lN3AzaHBoVXBsR01YckpKUXI5NnRyOHlhT0YtLU9TT0dsRVhPRHhnemNwZU5JRDhEUTVZNk5JaWlpR2NGc2gtRWJCb0ZxVWJPLWRuOVNzd2ljNGVmalJHYXpISXFfVENRN1NXWTFMemF6LXBQUDF5dW1MdEliTmd6aFBLR2hDOVp1UDg?oc=5",
+      "outlet": "Warta Depok",
+      "domain": "news.google.com",
+      "published_at": "2026-11-28T04:55:18+00:00",
+      "language": "Indonesian",
+      "source_country": "ID",
+      "image": "",
+      "description": "Lewat Program Pesisir Lestari, Mahasiswa UI Kolaborasi Tanam Ratusan Lamun di Pulau Pari Warta Depok",
+      "themes": [
+        "General seagrass news"
+      ],
+      "taxa": [],
+      "relevance": 6,
+      "discovery_sources": [
+        "Google News RSS"
+      ],
+      "search_route": "Google News Indonesian (ID)",
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30",
       "baseline": false
     },
     {
@@ -99,7 +243,7 @@
       ],
       "search_route": "Google News English (GB)",
       "first_seen": "2026-11-27",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "baseline": false
     },
     {
@@ -147,7 +291,7 @@
       ],
       "search_route": "Google News German (DE)",
       "first_seen": "2026-11-29",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "baseline": false
     },
     {
@@ -221,7 +365,7 @@
       ],
       "search_route": "Google News Korean (KR)",
       "first_seen": "2026-11-26",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "baseline": false
     },
     {
@@ -245,7 +389,7 @@
       ],
       "search_route": "Google News English (GB)",
       "first_seen": "2026-11-27",
-      "last_seen": "2026-11-27",
+      "last_seen": "2026-11-30",
       "baseline": false
     },
     {
@@ -269,7 +413,7 @@
       ],
       "search_route": "Google News German (DE)",
       "first_seen": "2026-11-26",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "baseline": false
     },
     {
@@ -341,7 +485,7 @@
       ],
       "search_route": "Google News Korean (KR)",
       "first_seen": "2026-11-26",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "baseline": false
     },
     {
@@ -24479,23 +24623,23 @@
     "languages": [
       [
         "English",
-        360
+        361
       ],
       [
         "Indonesian",
-        130
+        131
       ],
       [
-        "German",
+        "Turkish",
         74
       ],
       [
         "Japanese",
-        73
+        74
       ],
       [
-        "Turkish",
-        73
+        "German",
+        74
       ],
       [
         "Korean",
@@ -24515,7 +24659,7 @@
       ],
       [
         "Dutch",
-        22
+        23
       ],
       [
         "Portuguese",
@@ -24523,7 +24667,7 @@
       ],
       [
         "Swahili",
-        11
+        12
       ],
       [
         "Thai",
@@ -24580,6 +24724,14 @@
         77
       ],
       [
+        "TR",
+        74
+      ],
+      [
+        "JP",
+        74
+      ],
+      [
         "DE",
         74
       ],
@@ -24588,32 +24740,24 @@
         73
       ],
       [
-        "JP",
-        73
-      ],
-      [
-        "TR",
-        73
-      ],
-      [
         "KR",
         65
       ],
       [
         "ID",
-        60
+        61
       ],
       [
         "Australia",
         37
       ],
       [
-        "China",
+        "NL",
         23
       ],
       [
-        "NL",
-        22
+        "China",
+        23
       ],
       [
         "CN",
@@ -24641,7 +24785,11 @@
       ],
       [
         "US",
-        13
+        14
+      ],
+      [
+        "KE",
+        12
       ],
       [
         "Spain",
@@ -24649,10 +24797,6 @@
       ],
       [
         "MX",
-        11
-      ],
-      [
-        "KE",
         11
       ],
       [
@@ -25013,11 +25157,11 @@
     "themes": [
       [
         "General seagrass news",
-        760
+        765
       ],
       [
         "Restoration",
-        70
+        71
       ],
       [
         "Conservation & policy",
@@ -25059,7 +25203,7 @@
     "discovery_sources": [
       [
         "Google News RSS",
-        706
+        712
       ],
       [
         "GDELT",
