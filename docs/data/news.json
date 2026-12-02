@@ -1,10 +1,86 @@
 {
-  "generated_at": "2026-11-30T17:25:32.240379+00:00",
+  "generated_at": "2026-12-02T00:19:54.217226+00:00",
   "baseline_complete": true,
-  "article_count": 1018,
-  "new_today": 6,
+  "article_count": 1022,
+  "new_today": 4,
   "lookback_days_this_run": 4,
   "articles": [
+    {
+      "id": "6b8be1e690d31f4aa5",
+      "title": "Quasi 50 ettari di posidonia oceanica dai rilievi nell'area dei lavori per la Darsena Europa: è polemica - Corriere Livornese",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQTDAxVWFFWWNrVVpmWVJ2eHhFZEFaRFZpWUxMOFhlWXEwSHBCNXl2SHR1REdJWHMxaURoU2pGMVVtUENjZkFFaEZOT0pONzl3TFdtYWd3RTlpYjZhMFA1VVpEczdPcTllRXNuS1ZES0RwZXYwVjVBNzRmSy1md01BS25FeUpyQmoybDJDbl9MMnpSUTFwS2IzV2JHaHdJUTRxNXV6QUhfekQxYzI5M05ObnpNcVBXcGNmamZfcE9wNERVdGszYjB1UUJsakZmaUdxbVgyaXhkOUNLTV9WeGdPTjdGZw?oc=5",
+      "outlet": "Corriere Livornese",
+      "domain": "news.google.com",
+      "published_at": "2026-12-01T21:52:03+00:00",
+      "language": "Italian",
+      "source_country": "IT",
+      "image": "",
+      "description": "Quasi 50 ettari di posidonia oceanica dai rilievi nell'area dei lavori per la Darsena Europa: è polemica Corriere Livornese",
+      "themes": [
+        "General seagrass news"
+      ],
+      "taxa": [
+        "Posidonia Oceanica"
+      ],
+      "relevance": 8,
+      "discovery_sources": [
+        "Google News RSS"
+      ],
+      "search_route": "Google News Italian (IT)",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "baseline": false
+    },
+    {
+      "id": "7e130f8c229a850c28",
+      "title": "Nu startar Sveriges största ålgräsrestaurering - Länsstyrelsen",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPXzBGUmlOelh2SnZTLWJ6ckJBd0JjbDljR2NjdnJ6ZjRVN0tYQXJsYUhxalByMFl4cGVQNWM3VU1pRjItYUlvckt1Y3M4YnpBeGFtRms1QlhUbl9WeVlGN0N0LWRCNGFYM09XRURBejZNUDQyclZxOW5FZVNMdmFpUVZHeHFBdW1iZnd3Wm0xYXlNWnVZX3RGbWpwYzRpTzhJT1R3eWxkZm16Y2hMaXllTGZpSTNZSVhSSlp0TUt2QTBHbnN4c2oySzVoeWVsRDhFTmZJbjBzRHRUNGNaaS1MZUZVOTdLSVkwLVNOQzM5aw?oc=5",
+      "outlet": "Länsstyrelsen",
+      "domain": "news.google.com",
+      "published_at": "2026-12-01T08:00:00+00:00",
+      "language": "Swedish",
+      "source_country": "SE",
+      "image": "",
+      "description": "Nu startar Sveriges största ålgräsrestaurering Länsstyrelsen",
+      "themes": [
+        "Restoration"
+      ],
+      "taxa": [],
+      "relevance": 6,
+      "discovery_sources": [
+        "Google News RSS"
+      ],
+      "search_route": "Google News Swedish (SE)",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "baseline": false
+    },
+    {
+      "id": "86b65cb47fda32c573",
+      "title": "克隆构型驱动下海草体内磷梯度季节性重组机制：基于 Halophila stipulacea 的芽分辨率研究 - 生物通",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1ZVGhvd3djOGJpZnpmYXhIWWl3cVc4clUxaVZ3dmtRU2Z5a2FWVGxDdTh5dTd4eE5Ebl9ZRWs3VUtFUk1jMHR5ejJFNXhkdTdlN3BBSHNOclMza25KRUZKbUZtVUlyWHJqYVVPQml3?oc=5",
+      "outlet": "生物通",
+      "domain": "news.google.com",
+      "published_at": "2026-12-01T05:36:50+00:00",
+      "language": "Chinese",
+      "source_country": "CN",
+      "image": "",
+      "description": "克隆构型驱动下海草体内磷梯度季节性重组机制：基于 Halophila stipulacea 的芽分辨率研究 生物通",
+      "themes": [
+        "General seagrass news"
+      ],
+      "taxa": [
+        "Halophila Stipulacea"
+      ],
+      "relevance": 12,
+      "discovery_sources": [
+        "Google News RSS"
+      ],
+      "search_route": "Google News Chinese (CN)",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "baseline": false
+    },
     {
       "id": "39da65fabacfc10b2f",
       "title": "Üniversite öğrencileri deniz çayırlarını korumak amacıyla yapay zeka destekli cihaz geliştirdi - Haber 1",
@@ -26,7 +102,7 @@
       ],
       "search_route": "Google News Turkish (TR)",
       "first_seen": "2026-11-30",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-02",
       "baseline": false
     },
     {
@@ -51,6 +127,30 @@
       "search_route": "Google News Japanese (JP)",
       "first_seen": "2026-11-30",
       "last_seen": "2026-11-30",
+      "baseline": false
+    },
+    {
+      "id": "3ab7666380d23989ff",
+      "title": "フォーバル---東京都の東京港藻場創出活動に参画、アマモ場再生に取り組む - 株探",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE94NWx5Q0taN0VnU0IwS2JnRV9qa2lfNkxTYnNCUXh6ejN0b2dCbEVsRXlLV1drLXloSlhGWXRyc0pNNXV0SVJ5c3JaX3B0N0QzQVE?oc=5",
+      "outlet": "株探",
+      "domain": "news.google.com",
+      "published_at": "2026-11-30T08:45:20+00:00",
+      "language": "Japanese",
+      "source_country": "JP",
+      "image": "",
+      "description": "フォーバル---東京都の東京港藻場創出活動に参画、アマモ場再生に取り組む 株探",
+      "themes": [
+        "General seagrass news"
+      ],
+      "taxa": [],
+      "relevance": 12,
+      "discovery_sources": [
+        "Google News RSS"
+      ],
+      "search_route": "Google News Japanese (JP)",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
       "baseline": false
     },
     {
@@ -98,7 +198,7 @@
       ],
       "search_route": "Google News Dutch (NL)",
       "first_seen": "2026-11-30",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-02",
       "baseline": false
     },
     {
@@ -122,7 +222,7 @@
       ],
       "search_route": "Google News English (US)",
       "first_seen": "2026-11-30",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-02",
       "baseline": false
     },
     {
@@ -146,7 +246,7 @@
       ],
       "search_route": "Google News English (GB)",
       "first_seen": "2026-11-28",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-02",
       "baseline": false
     },
     {
@@ -170,7 +270,7 @@
       ],
       "search_route": "Google News Indonesian (ID)",
       "first_seen": "2026-11-30",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-02",
       "baseline": false
     },
     {
@@ -243,7 +343,7 @@
       ],
       "search_route": "Google News English (GB)",
       "first_seen": "2026-11-27",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-02",
       "baseline": false
     },
     {
@@ -24630,11 +24730,11 @@
         131
       ],
       [
-        "Turkish",
-        74
+        "Japanese",
+        75
       ],
       [
-        "Japanese",
+        "Turkish",
         74
       ],
       [
@@ -24647,7 +24747,7 @@
       ],
       [
         "Chinese",
-        51
+        52
       ],
       [
         "Spanish",
@@ -24655,7 +24755,7 @@
       ],
       [
         "Italian",
-        31
+        32
       ],
       [
         "Dutch",
@@ -24706,12 +24806,12 @@
         3
       ],
       [
-        "Greek",
+        "Swedish",
         2
       ],
       [
-        "Swedish",
-        1
+        "Greek",
+        2
       ]
     ],
     "countries": [
@@ -24724,11 +24824,11 @@
         77
       ],
       [
-        "TR",
-        74
+        "JP",
+        75
       ],
       [
-        "JP",
+        "TR",
         74
       ],
       [
@@ -24752,6 +24852,10 @@
         37
       ],
       [
+        "CN",
+        23
+      ],
+      [
         "NL",
         23
       ],
@@ -24760,12 +24864,12 @@
         23
       ],
       [
-        "CN",
-        22
-      ],
-      [
         "ES",
         19
+      ],
+      [
+        "IT",
+        16
       ],
       [
         "Italy",
@@ -24774,10 +24878,6 @@
       [
         "United Kingdom",
         16
-      ],
-      [
-        "IT",
-        15
       ],
       [
         "PT",
@@ -24848,6 +24948,10 @@
         3
       ],
       [
+        "SE",
+        2
+      ],
+      [
         "BR",
         2
       ],
@@ -24897,10 +25001,6 @@
       ],
       [
         "Cayman Islands",
-        1
-      ],
-      [
-        "SE",
         1
       ],
       [
@@ -25090,6 +25190,10 @@
         4
       ],
       [
+        "生物通",
+        3
+      ],
+      [
         "TBS NEWS DIG",
         3
       ],
@@ -25148,20 +25252,16 @@
       [
         "뉴스탭",
         3
-      ],
-      [
-        "Sohu",
-        3
       ]
     ],
     "themes": [
       [
         "General seagrass news",
-        765
+        768
       ],
       [
         "Restoration",
-        71
+        72
       ],
       [
         "Conservation & policy",
@@ -25203,7 +25303,7 @@
     "discovery_sources": [
       [
         "Google News RSS",
-        712
+        716
       ],
       [
         "GDELT",
