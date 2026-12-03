@@ -1,10 +1,203 @@
 {
-  "generated_at": "2026-12-02T00:19:54.217226+00:00",
+  "generated_at": "2026-12-03T05:34:05.633173+00:00",
   "baseline_complete": true,
-  "article_count": 1022,
-  "new_today": 4,
+  "article_count": 1038,
+  "new_today": 16,
   "lookback_days_this_run": 4,
   "articles": [
+    {
+      "id": "93cde9d2644b4b6a32",
+      "title": "アマモで再び豊かな海を取り戻す！四国水族館と地元漁師・専門家がタッグを組んで挑む“宇多津の海”再生プロジェクト - STRAIGHT PRESS",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBLeTlyN2NFVl9XZkxCNGNuU3FveVVvcENtQ0Q2Y0N4NWRUdkFUQjFpUlpYM2kzV3M1U1NXcmtBbk9BT0VKcHVhVVY2UG1nR3pNNEVF?oc=5",
+      "outlet": "STRAIGHT PRESS",
+      "domain": "news.google.com",
+      "published_at": "2026-12-03T04:35:51+00:00",
+      "language": "Japanese",
+      "source_country": "JP",
+      "image": "",
+      "description": "アマモで再び豊かな海を取り戻す！四国水族館と地元漁師・専門家がタッグを組んで挑む“宇多津の海”再生プロジェクト STRAIGHT PRESS",
+      "themes": [
+        "General seagrass news"
+      ],
+      "taxa": [],
+      "relevance": 6,
+      "discovery_sources": [
+        "Google News RSS"
+      ],
+      "search_route": "Google News Japanese (JP)",
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03",
+      "baseline": false
+    },
+    {
+      "id": "d1074a3df08951c589",
+      "title": "Allen Family Philanthropies Funds WHOI Eelgrass Restoration Among 10 Natural Climate Solutions Projects - environment coastal & offshore",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxObE9MZGJhM1I4dVpMYS1obVdIZ2hsRXdkeGJXdUJvcFFqejd0WGlfTXBnbmVFZ041LVBpbU5YTkVNajlFaWNFYVhad3IxdEdQQ3pEZWhnaENaSk9JZlQ2bHZkNVJWY0dSVDBDbTNSSldGMkZYY180OFVEV25LN19lTXctaUlXVHFOc05KaE1HcHZPWW0wS2lNbldabmxNdEQ2eGhteEhpaUJ6SGVKTW5WRUt2Y3JvbEtseFN2QmtmV01qV2dma2FiRG1hOWtlQTZRcXhIZ2tpREM?oc=5",
+      "outlet": "environment coastal & offshore",
+      "domain": "news.google.com",
+      "published_at": "2026-12-02T17:08:12+00:00",
+      "language": "English",
+      "source_country": "GB",
+      "image": "",
+      "description": "Allen Family Philanthropies Funds WHOI Eelgrass Restoration Among 10 Natural Climate Solutions Projects environment coastal & offshore",
+      "themes": [
+        "Restoration",
+        "Climate & heat"
+      ],
+      "taxa": [],
+      "relevance": 6,
+      "discovery_sources": [
+        "Google News RSS"
+      ],
+      "search_route": "Google News English (GB)",
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03",
+      "baseline": false
+    },
+    {
+      "id": "7095da69fecc220b08",
+      "title": "คณะวิทย์ฯ-นิติศาสตร์ ม.อ. พานักศึกษาจากทั่วประเทศลุยเกาะลิบง เปลี่ยนข้อมูลสนามสู่นโยบายและสื่อ ปกป้องพะยูนและหญ้าทะเล - ผู้จัดการออนไลน์",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5DREZ6TU1keFVHNHpjQWZCUmphaDdEME5UaVlqWXJkTnVpNGltY09iVDI3azFPWTk5QnFiT2MwbEcySXBVcnFLNHAwSVp4ZkE0TzhtenJGZ0tqS1ln?oc=5",
+      "outlet": "ผู้จัดการออนไลน์",
+      "domain": "news.google.com",
+      "published_at": "2026-12-02T14:02:00+00:00",
+      "language": "Thai",
+      "source_country": "TH",
+      "image": "",
+      "description": "คณะวิทย์ฯ-นิติศาสตร์ ม.อ. พานักศึกษาจากทั่วประเทศลุยเกาะลิบง เปลี่ยนข้อมูลสนามสู่นโยบายและสื่อ ปกป้องพะยูนและหญ้าทะเล ผู้จัดการออนไลน์",
+      "themes": [
+        "General seagrass news"
+      ],
+      "taxa": [],
+      "relevance": 6,
+      "discovery_sources": [
+        "Google News RSS"
+      ],
+      "search_route": "Google News Thai (TH)",
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03",
+      "baseline": false
+    },
+    {
+      "id": "fc3b6dfce0bc4c016c",
+      "title": "ฟื้นฟูหญ้าทะเลให้ได้ผลจริง ชู 5 แนวทาง ดึงชุมชนร่วมดูแล สร้างทะเลยั่งยืน - ข่าวสด",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBiUXlMREduMENsNWNJb3lZWllHZ0s4WkZyZVU2dkVGU2YwLUgzeW9rTUljclZqTmdIblNIa0lEQjZVTy1vV1RJWHh6Qm5EZnNHZTlSejlQVFRVRmxjQzgyWkhqR1J0QkNhTDlYYVhWYTd1bkphWnUzRVFR?oc=5",
+      "outlet": "ข่าวสด",
+      "domain": "news.google.com",
+      "published_at": "2026-12-02T09:19:11+00:00",
+      "language": "Thai",
+      "source_country": "TH",
+      "image": "",
+      "description": "ฟื้นฟูหญ้าทะเลให้ได้ผลจริง ชู 5 แนวทาง ดึงชุมชนร่วมดูแล สร้างทะเลยั่งยืน ข่าวสด",
+      "themes": [
+        "General seagrass news"
+      ],
+      "taxa": [],
+      "relevance": 6,
+      "discovery_sources": [
+        "Google News RSS"
+      ],
+      "search_route": "Google News Thai (TH)",
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03",
+      "baseline": false
+    },
+    {
+      "id": "e416d2bbc0af314a2a",
+      "title": "GIZ-ม.รามคำแหง-IUCN ผนึกพลังรัฐ–นักวิชาการ––ชุมชน ลุยฟื้นหญ้าทะเลสู้วิกฤตภูมิอากาศ - ผู้จัดการออนไลน์",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5VWGhvdmRnSjd5ZnJJc2ZPNUtsSF9ZZ3NIZ0h6QXk0RmpEdUdVdk9WelQ1MDZRTEMzbFI5QXNUZ2ZzZGllY1NtSkV6c1RyUm8zR3BDX3hsQWVtMFlhOXVv?oc=5",
+      "outlet": "ผู้จัดการออนไลน์",
+      "domain": "news.google.com",
+      "published_at": "2026-12-02T08:53:00+00:00",
+      "language": "Thai",
+      "source_country": "TH",
+      "image": "",
+      "description": "GIZ-ม.รามคำแหง-IUCN ผนึกพลังรัฐ–นักวิชาการ––ชุมชน ลุยฟื้นหญ้าทะเลสู้วิกฤตภูมิอากาศ ผู้จัดการออนไลน์",
+      "themes": [
+        "General seagrass news"
+      ],
+      "taxa": [],
+      "relevance": 6,
+      "discovery_sources": [
+        "Google News RSS"
+      ],
+      "search_route": "Google News Thai (TH)",
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03",
+      "baseline": false
+    },
+    {
+      "id": "94cef2034acce19a59",
+      "title": "海のゆりかご「アマモ」藻場は減少 種とカキ殻包み”アマモ団子\"作戦で再生に取り組む「継続が大事」 【広島発】 - FNNプライムオンライン",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1hcDNQRE84UFQ1aUNsRVJWbnRHaWFXUko4Sk9mT1JqakdwcUNjdTd3RVdDUGg0M2xLREJqbEI4bUZockNkWkY4UzBVWEVhUQ?oc=5",
+      "outlet": "FNNプライムオンライン",
+      "domain": "news.google.com",
+      "published_at": "2026-12-02T04:58:00+00:00",
+      "language": "Japanese",
+      "source_country": "JP",
+      "image": "",
+      "description": "海のゆりかご「アマモ」藻場は減少 種とカキ殻包み”アマモ団子\"作戦で再生に取り組む「継続が大事」 【広島発】 FNNプライムオンライン",
+      "themes": [
+        "General seagrass news"
+      ],
+      "taxa": [],
+      "relevance": 6,
+      "discovery_sources": [
+        "Google News RSS"
+      ],
+      "search_route": "Google News Japanese (JP)",
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03",
+      "baseline": false
+    },
+    {
+      "id": "259099b9e0d55e8fee",
+      "title": "守护37载 ， 高原明珠 护鸟人 _ 中国网",
+      "url": "http://www.china.com.cn/txt/2026-12/02/content_118797457.shtml",
+      "outlet": "china.com.cn",
+      "domain": "china.com.cn",
+      "published_at": "2026-12-02T03:30:00+00:00",
+      "language": "Chinese",
+      "source_country": "China",
+      "image": "",
+      "description": "",
+      "themes": [
+        "General seagrass news"
+      ],
+      "taxa": [],
+      "relevance": 5,
+      "discovery_sources": [
+        "GDELT"
+      ],
+      "search_route": "GDELT translingual",
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03",
+      "baseline": false
+    },
+    {
+      "id": "5f786885a676c1641c",
+      "title": "小学校の環境学習を通して子どもたちとアマモ場を再生 - Infoseek",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1uWVlhUzN0dmd0bUd6eDdrV1l5cU5LWjFlVTZlQ0NPdXdUVk5vb2ZDNVctbnJSWEw5MzBGZGpsNk5DWGZjYVZmUGxtRUM3VDRBT3Z4bWlxWFhQaWFXMF9JeW9IV09DeWg4b1ZTa0FQN1hZQQ?oc=5",
+      "outlet": "Infoseek",
+      "domain": "news.google.com",
+      "published_at": "2026-12-02T00:00:06+00:00",
+      "language": "Japanese",
+      "source_country": "JP",
+      "image": "",
+      "description": "小学校の環境学習を通して子どもたちとアマモ場を再生 Infoseek",
+      "themes": [
+        "General seagrass news"
+      ],
+      "taxa": [],
+      "relevance": 12,
+      "discovery_sources": [
+        "Google News RSS"
+      ],
+      "search_route": "Google News Japanese (JP)",
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03",
+      "baseline": false
+    },
     {
       "id": "6b8be1e690d31f4aa5",
       "title": "Quasi 50 ettari di posidonia oceanica dai rilievi nell'area dei lavori per la Darsena Europa: è polemica - Corriere Livornese",
@@ -28,7 +221,55 @@
       ],
       "search_route": "Google News Italian (IT)",
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
+      "baseline": false
+    },
+    {
+      "id": "228f2041d61f54f048",
+      "title": "Lawsuit Launched to Push Federal Officials to Finalize Manatee Protections",
+      "url": "https://biologicaldiversity.org/w/news/press-releases/lawsuit-launched-to-push-federal-officials-to-finalize-manatee-protections-2026-12-01",
+      "outlet": "biologicaldiversity.org",
+      "domain": "biologicaldiversity.org",
+      "published_at": "2026-12-01T21:30:00+00:00",
+      "language": "English",
+      "source_country": "United States",
+      "image": "https://s3-us-west-2.amazonaws.com/s3-wagtail.biolgicaldiversity.org/images/RSFloridaManatee_JimReid_USFWS_FPWC-hpr.original.jpg",
+      "description": "",
+      "themes": [
+        "Conservation & policy"
+      ],
+      "taxa": [],
+      "relevance": 5,
+      "discovery_sources": [
+        "GDELT"
+      ],
+      "search_route": "GDELT translingual",
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03",
+      "baseline": false
+    },
+    {
+      "id": "8d0eb5629a849c5130",
+      "title": "Water outage , boil water notice planned for Panama City Beach neighborhoods Thursday",
+      "url": "https://cedarnews.net/newstasks/1223167/boil-water-notice-outage-planned-panama-city",
+      "outlet": "cedarnews.net",
+      "domain": "cedarnews.net",
+      "published_at": "2026-12-01T21:30:00+00:00",
+      "language": "English",
+      "source_country": "Lebanon",
+      "image": "https://cedarnews.net/wp-content/uploads/2026/12/boil-water-notice-1.webp",
+      "description": "",
+      "themes": [
+        "General seagrass news"
+      ],
+      "taxa": [],
+      "relevance": 5,
+      "discovery_sources": [
+        "GDELT"
+      ],
+      "search_route": "GDELT translingual",
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03",
       "baseline": false
     },
     {
@@ -52,7 +293,7 @@
       ],
       "search_route": "Google News Swedish (SE)",
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "baseline": false
     },
     {
@@ -78,7 +319,31 @@
       ],
       "search_route": "Google News Chinese (CN)",
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
+      "baseline": false
+    },
+    {
+      "id": "05970d93bc58169cf0",
+      "title": "Port Provides Update On Grand Caribe Shoreline Park Erosion Mitigation Project",
+      "url": "https://www.coronadonewsca.com/news/coronado_city_news/port-provides-update-on-grand-caribe-shoreline-park-erosion-mitigation-project/article_8871e209-6646-4200-be69-a2811413cbf8.html",
+      "outlet": "coronadonewsca.com",
+      "domain": "coronadonewsca.com",
+      "published_at": "2026-12-01T00:30:00+00:00",
+      "language": "English",
+      "source_country": "United States",
+      "image": "https://bloximages.chicago2.vip.townnews.com/coronadonewsca.com/content/tncms/custom/image/be5ddb64-e660-11e7-b0aa-4ba6c0be85ba.jpg",
+      "description": "",
+      "themes": [
+        "Development & infrastructure"
+      ],
+      "taxa": [],
+      "relevance": 5,
+      "discovery_sources": [
+        "GDELT"
+      ],
+      "search_route": "GDELT translingual",
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03",
       "baseline": false
     },
     {
@@ -102,7 +367,7 @@
       ],
       "search_route": "Google News Turkish (TR)",
       "first_seen": "2026-11-30",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "baseline": false
     },
     {
@@ -150,7 +415,7 @@
       ],
       "search_route": "Google News Japanese (JP)",
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "baseline": false
     },
     {
@@ -202,6 +467,78 @@
       "baseline": false
     },
     {
+      "id": "162c4191eb35bfb99e",
+      "title": "Maitland student wins two awards for smart surfboard fin | The Maitland Mercury",
+      "url": "https://www.maitlandmercury.com.au/story/9400602/maitland-student-wins-two-awards-for-smart-surfboard-fin",
+      "outlet": "maitlandmercury.com.au",
+      "domain": "maitlandmercury.com.au",
+      "published_at": "2026-11-30T05:30:00+00:00",
+      "language": "English",
+      "source_country": "Australia",
+      "image": "https://www.maitlandmercury.com.au/images/transform/v1/crop/frm/144356892/d3599c32-6916-4b09-a56a-058003ce1e45.JPG/r0_639_5712_3638_w1200_h630_fmax.jpg",
+      "description": "",
+      "themes": [
+        "General seagrass news"
+      ],
+      "taxa": [],
+      "relevance": 5,
+      "discovery_sources": [
+        "GDELT"
+      ],
+      "search_route": "GDELT translingual",
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03",
+      "baseline": false
+    },
+    {
+      "id": "417c53bd2e39ab7945",
+      "title": "La pérdida de ecosistemas marinos clave amenaza la biodiversidad , la seguridad alimentaria y las costas ante la crisis planetaria",
+      "url": "https://www.ecoportal.net/mundo/perdida-de-ecosistemas-marinos",
+      "outlet": "ecoportal.net",
+      "domain": "ecoportal.net",
+      "published_at": "2026-11-29T21:45:00+00:00",
+      "language": "Spanish",
+      "source_country": "United States",
+      "image": "https://www.ecoportal.net/wp-content/uploads/2026/11/shutterstock_2654572109-1.jpg",
+      "description": "",
+      "themes": [
+        "General seagrass news"
+      ],
+      "taxa": [],
+      "relevance": 5,
+      "discovery_sources": [
+        "GDELT"
+      ],
+      "search_route": "GDELT translingual",
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03",
+      "baseline": false
+    },
+    {
+      "id": "8f9e378a1445dd4f01",
+      "title": "The Ocean Hates You ! with Forrest Shaw @ The Box 2 . 0",
+      "url": "https://www.hamlethub.com/events/the-ocean-hates-you-with-forrest-shaw-the-box-2-0-2026-11-29",
+      "outlet": "hamlethub.com",
+      "domain": "hamlethub.com",
+      "published_at": "2026-11-29T21:15:00+00:00",
+      "language": "English",
+      "source_country": "United States",
+      "image": "https://www.hamlethub.com/events/the-ocean-hates-you-with-forrest-shaw-the-box-2-0-2026-11-29/opengraph-image?ff5b2b219ed88166",
+      "description": "",
+      "themes": [
+        "General seagrass news"
+      ],
+      "taxa": [],
+      "relevance": 5,
+      "discovery_sources": [
+        "GDELT"
+      ],
+      "search_route": "GDELT translingual",
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03",
+      "baseline": false
+    },
+    {
       "id": "7e739a93c28990c483",
       "title": "Friends of Manatee Lagoon host fifth annual seagrass event - Florida Weekly",
       "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNOFhNWlN0WU9lR0FTRHhYbEZLSzdJcXh5WWF4SkFmQ0puYzFZdkFGT24yU1F2S0lja2ptOG9YRHozamRPamNVWVVNU0VWUFV2Z1JPM09IRlBKSjhjLVFscDdtTFdxeS1VMWlFeVNERzEzeGlVWWVZTHJGc3A5c2lKREtCVlFZUlNmclR1WS1EU0doOUdOY1RJZ1JRbnFwdWROeHJvNmRkdHRKc255OGtnSWlZWlNVbTFrWWNUT1dOM1ZZR3AzMXl6NVFna0JCMC1XZTZRMjIzZ01tWXo2TDkydnRfT1Jjdw?oc=5",
@@ -226,6 +563,54 @@
       "baseline": false
     },
     {
+      "id": "fbe405ed9dd42ca062",
+      "title": "从 不爱来 到 每周约着走 ， 草海畔这片湿地别错过|滇池|水鸟|公园|木栈道",
+      "url": "https://www.163.com/dy/article/LCU89OCL0552SO56.html",
+      "outlet": "163.com",
+      "domain": "163.com",
+      "published_at": "2026-11-29T13:15:00+00:00",
+      "language": "Chinese",
+      "source_country": "China",
+      "image": "",
+      "description": "",
+      "themes": [
+        "General seagrass news"
+      ],
+      "taxa": [],
+      "relevance": 5,
+      "discovery_sources": [
+        "GDELT"
+      ],
+      "search_route": "GDELT translingual",
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03",
+      "baseline": false
+    },
+    {
+      "id": "c4d59ffe85db38775b",
+      "title": "赛动黔景 徒旅贵州 行走乌蒙之巅 · 徒步毕节2026蝴蝶径山地徒步大会鸣枪开赛",
+      "url": "https://www.gzstv.com/a/acef4ee778bc4bd49da0563b563752c2",
+      "outlet": "gzstv.com",
+      "domain": "gzstv.com",
+      "published_at": "2026-11-29T07:15:00+00:00",
+      "language": "Chinese",
+      "source_country": "China",
+      "image": "",
+      "description": "",
+      "themes": [
+        "General seagrass news"
+      ],
+      "taxa": [],
+      "relevance": 5,
+      "discovery_sources": [
+        "GDELT"
+      ],
+      "search_route": "GDELT translingual",
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03",
+      "baseline": false
+    },
+    {
       "id": "f6ac4078f512573930",
       "title": "Camel, Tamar and Falmouth seagrass in line for water fine money - CornishStuff",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdmo3Z1AzbkFSa3JHSkFibVNlSFVMZ1FKM2RRRGhJXzlXM2EyN25aQlNJNV9ONHY1cm1MU0RpbjBmN2w1XzFNLTlkQ2E5OU9YQy14OXF5WXVaUjU0SDVsMnM5YTZSczVJc1Z1dUN2cjJNSW9VeTFuVlFiNHpyNmlqUXdXTEpPOUJuREFJQ0JFc0VMaDVVY0ZiNmw0bV80aVBiSlE?oc=5",
@@ -246,7 +631,7 @@
       ],
       "search_route": "Google News English (GB)",
       "first_seen": "2026-11-28",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "baseline": false
     },
     {
@@ -24723,7 +25108,7 @@
     "languages": [
       [
         "English",
-        361
+        367
       ],
       [
         "Indonesian",
@@ -24731,7 +25116,7 @@
       ],
       [
         "Japanese",
-        75
+        78
       ],
       [
         "Turkish",
@@ -24747,11 +25132,11 @@
       ],
       [
         "Chinese",
-        52
+        55
       ],
       [
         "Spanish",
-        43
+        44
       ],
       [
         "Italian",
@@ -24766,12 +25151,12 @@
         17
       ],
       [
-        "Swahili",
-        12
+        "Thai",
+        14
       ],
       [
-        "Thai",
-        11
+        "Swahili",
+        12
       ],
       [
         "Hindi",
@@ -24817,15 +25202,19 @@
     "countries": [
       [
         "GB",
-        170
+        171
+      ],
+      [
+        "JP",
+        78
+      ],
+      [
+        "United States",
+        77
       ],
       [
         "Indonesia",
         77
-      ],
-      [
-        "JP",
-        75
       ],
       [
         "TR",
@@ -24834,10 +25223,6 @@
       [
         "DE",
         74
-      ],
-      [
-        "United States",
-        73
       ],
       [
         "KR",
@@ -24849,7 +25234,11 @@
       ],
       [
         "Australia",
-        37
+        38
+      ],
+      [
+        "China",
+        26
       ],
       [
         "CN",
@@ -24857,10 +25246,6 @@
       ],
       [
         "NL",
-        23
-      ],
-      [
-        "China",
         23
       ],
       [
@@ -24884,6 +25269,10 @@
         15
       ],
       [
+        "TH",
+        14
+      ],
+      [
         "US",
         14
       ],
@@ -24897,10 +25286,6 @@
       ],
       [
         "MX",
-        11
-      ],
-      [
-        "TH",
         11
       ],
       [
@@ -24990,6 +25375,10 @@
       [
         "Norway",
         2
+      ],
+      [
+        "Lebanon",
+        1
       ],
       [
         "New Zealand",
@@ -25118,8 +25507,16 @@
         6
       ],
       [
+        "163.com",
+        5
+      ],
+      [
         "日テレNEWS NNN",
         5
+      ],
+      [
+        "ecoportal.net",
+        4
       ],
       [
         "Darilaut.id",
@@ -25127,10 +25524,6 @@
       ],
       [
         "timesofindia.indiatimes.com",
-        4
-      ],
-      [
-        "163.com",
         4
       ],
       [
@@ -25190,7 +25583,15 @@
         4
       ],
       [
+        "environment coastal & offshore",
+        3
+      ],
+      [
         "生物通",
+        3
+      ],
+      [
+        "gzstv.com",
         3
       ],
       [
@@ -25240,48 +25641,36 @@
       [
         "수산인신문",
         3
-      ],
-      [
-        "UA.NEWS",
-        3
-      ],
-      [
-        "ecoportal.net",
-        3
-      ],
-      [
-        "뉴스탭",
-        3
       ]
     ],
     "themes": [
       [
         "General seagrass news",
-        768
+        781
       ],
       [
         "Restoration",
-        72
+        73
       ],
       [
         "Conservation & policy",
-        63
+        64
       ],
       [
         "Science & discovery",
         56
       ],
       [
+        "Development & infrastructure",
+        41
+      ],
+      [
         "Wildlife & biodiversity",
         41
       ],
       [
-        "Development & infrastructure",
-        40
-      ],
-      [
         "Climate & heat",
-        29
+        30
       ],
       [
         "Community & culture",
@@ -25303,11 +25692,11 @@
     "discovery_sources": [
       [
         "Google News RSS",
-        716
+        723
       ],
       [
         "GDELT",
-        309
+        318
       ]
     ]
   }
