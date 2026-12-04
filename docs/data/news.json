@@ -1,10 +1,154 @@
 {
-  "generated_at": "2026-12-03T05:34:05.633173+00:00",
+  "generated_at": "2026-12-04T06:19:52.028684+00:00",
   "baseline_complete": true,
-  "article_count": 1038,
-  "new_today": 16,
+  "article_count": 1046,
+  "new_today": 8,
   "lookback_days_this_run": 4,
   "articles": [
+    {
+      "id": "60905960edaa70d5c5",
+      "title": "Nitrogen levels are dropping in West Falmouth Harbor. But is it enough to bring back eelgrass? - Connecticut Public",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOMkM1SFFYQWdXZFBMbV8xV0Q1ZUlMOXlVUlV4VEk0N1NtTUxWeDNqMkstaGJ5NUxwRk84VFJEcWF6YnVvdDdiZllSc3BMbjk4SWQ1THN0eWtjV2M1RGExWGR0elNDcTJkYmJ1aGtsbzluQ0E1OTZmT1RRTVViamRrSmliM1NIY0FCSElCRV9fcHRQTWt6ZGdnQVBsRW42UWRRbHMtNlh0d2tsWEluSGljcy15ajVfRzFtUlBSM3N1Q2hNODNrRDVz?oc=5",
+      "outlet": "Connecticut Public",
+      "domain": "news.google.com",
+      "published_at": "2026-12-03T19:21:00+00:00",
+      "language": "English",
+      "source_country": "GB",
+      "image": "",
+      "description": "Nitrogen levels are dropping in West Falmouth Harbor. But is it enough to bring back eelgrass? Connecticut Public",
+      "themes": [
+        "Development & infrastructure"
+      ],
+      "taxa": [],
+      "relevance": 6,
+      "discovery_sources": [
+        "Google News RSS"
+      ],
+      "search_route": "Google News English (GB)",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "baseline": false
+    },
+    {
+      "id": "733bed53bc57b4dbe1",
+      "title": "Project on seagrass meadows along Iveragh Peninsula to be presented this Friday evening - Radio Kerry",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOdkRkWWpiem9sdk55V1F6VkI1N29KMXhDajRWeWRXcUhSTC1BQnQzOTlPczBzRmtJR1NnbW9UN0xHcVkzbUIyZ21iaGZyNWo3MDFlRXZqc2ptdFNhOHQwa01OYVY1eWRDU2JVaGk3V0lCc25NNzlWUFlNRmZoSEtsbm4wQk1YcmhINmVmMEZpck5LcjZoNzREdzZqQnY5VDcyWFpOallyZ1JzRUpGZkltVDg2N3d4SEJBbmYybkI2WFVxeGc?oc=5",
+      "outlet": "Radio Kerry",
+      "domain": "news.google.com",
+      "published_at": "2026-12-03T17:13:38+00:00",
+      "language": "English",
+      "source_country": "GB",
+      "image": "",
+      "description": "Project on seagrass meadows along Iveragh Peninsula to be presented this Friday evening Radio Kerry",
+      "themes": [
+        "General seagrass news"
+      ],
+      "taxa": [],
+      "relevance": 12,
+      "discovery_sources": [
+        "Google News RSS"
+      ],
+      "search_route": "Google News English (GB)",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "baseline": false
+    },
+    {
+      "id": "c8a83f82976274e372",
+      "title": "Scotland’s First National Seagrass Seed Bank to Launch at SAMS in Oban - environment coastal & offshore",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMXFiS3FIR29LajZZMDBCcEZTZUxUNU9DRnRtN1haNW56X0FiUC1wV25wazBfRUxCeEpiVFZLcm1aOGh1U3NmVUpzeDF0NXVvSVNPVUV0TjEwWFhQZ2Z4QUdEalQzcVQ0NmZpV1dxQUJud1BPaFR1X29CeXctblNBUTRaT1BRTS1qVjBmQkZNNmxTMjN3TWlJWHNaTDZnWDNLUHhvMS1JanB5N28?oc=5",
+      "outlet": "environment coastal & offshore",
+      "domain": "news.google.com",
+      "published_at": "2026-12-03T15:37:26+00:00",
+      "language": "English",
+      "source_country": "GB",
+      "image": "",
+      "description": "Scotland’s First National Seagrass Seed Bank to Launch at SAMS in Oban environment coastal & offshore",
+      "themes": [
+        "Restoration"
+      ],
+      "taxa": [],
+      "relevance": 6,
+      "discovery_sources": [
+        "Google News RSS"
+      ],
+      "search_route": "Google News English (GB)",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "baseline": false
+    },
+    {
+      "id": "317c176b45f55ea018",
+      "title": "海底巡草记：跟随科考队员探秘海草床生态 - 微博",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9ER3dFRnRQNV9wYmJoTUl0Zy0zOWxYTlg3NzVDY050c3U2aGpnMjRfbkIxSFBPZXJKVnhPcnBlRGdiUlp1dGVmOUhWRElMMW51NExxeVlucndsZGVSbnVmdzBBNXI3NFJrQkNVNk5qdw?oc=5",
+      "outlet": "微博",
+      "domain": "news.google.com",
+      "published_at": "2026-12-03T13:20:51+00:00",
+      "language": "Chinese",
+      "source_country": "CN",
+      "image": "",
+      "description": "海底巡草记：跟随科考队员探秘海草床生态 微博",
+      "themes": [
+        "General seagrass news"
+      ],
+      "taxa": [],
+      "relevance": 6,
+      "discovery_sources": [
+        "Google News RSS"
+      ],
+      "search_route": "Google News Chinese (CN)",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "baseline": false
+    },
+    {
+      "id": "97caa36b365a945ce5",
+      "title": "Solent boaters asked to take part in seagrass survey - OnTheWight",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQZW9nN1B0NVljZl93NnMxQVhaZEhTVmx4N0UtaE5YVUZUNFJvZEg3NFdOcDJKSFBqLVZacUlYZ09WZTRUc1NDaEZqbmJuQnJWazJDTjZidWVFbzdzaU9xc25Vd3lBWnZJaHlFV2wxVzlneXlCZy1vR1NSVDNCVDhNTFZR?oc=5",
+      "outlet": "OnTheWight",
+      "domain": "news.google.com",
+      "published_at": "2026-12-03T13:04:05+00:00",
+      "language": "English",
+      "source_country": "GB",
+      "image": "",
+      "description": "Solent boaters asked to take part in seagrass survey OnTheWight",
+      "themes": [
+        "Science & discovery"
+      ],
+      "taxa": [],
+      "relevance": 6,
+      "discovery_sources": [
+        "Google News RSS"
+      ],
+      "search_route": "Google News English (GB)",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "baseline": false
+    },
+    {
+      "id": "dbe9fab67172f9e05a",
+      "title": "Sveriges största restaurering av ålgräs har inletts - Natursidan",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOOHlTM1JkOUhMLVlMS04yUDZIUmxOdkNxdzZRbG14SkQxeWdiY25ULWtDWnhjYjc5MGxKMkhBWU10YzhIa1RTMXBJV1ZUYW1FRFJFb3N1T1pfNGNGTjZCT0hVSFFwNUZ0S0h6Z2JpVnZSeVRhNjlZWWpSbUpoZE5KS1dkczg3NWl5TGdqRTI4Zw?oc=5",
+      "outlet": "Natursidan",
+      "domain": "news.google.com",
+      "published_at": "2026-12-03T12:33:59+00:00",
+      "language": "Swedish",
+      "source_country": "SE",
+      "image": "",
+      "description": "Sveriges största restaurering av ålgräs har inletts Natursidan",
+      "themes": [
+        "Restoration"
+      ],
+      "taxa": [],
+      "relevance": 6,
+      "discovery_sources": [
+        "Google News RSS"
+      ],
+      "search_route": "Google News Swedish (SE)",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "baseline": false
+    },
     {
       "id": "93cde9d2644b4b6a32",
       "title": "アマモで再び豊かな海を取り戻す！四国水族館と地元漁師・専門家がタッグを組んで挑む“宇多津の海”再生プロジェクト - STRAIGHT PRESS",
@@ -51,7 +195,7 @@
       ],
       "search_route": "Google News English (GB)",
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
+      "last_seen": "2026-12-04",
       "baseline": false
     },
     {
@@ -124,6 +268,30 @@
       "search_route": "Google News Thai (TH)",
       "first_seen": "2026-12-03",
       "last_seen": "2026-12-03",
+      "baseline": false
+    },
+    {
+      "id": "f1d9be9cb75ef45f12",
+      "title": "Wiederherstellung von Seegraswiesen und Mooren in Mecklenburg-Vorpommern – Womit speichern wir am meisten Kohlenstoff? - Universität Greifswald",
+      "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxOYVAxXzBmcVBwaTQ4NFhvcldtaWdoY2x1M3JaOWxkdlhOaldlY1VZMmItaDc3WFdOOFdKZnl3NjllS3Fpdy1lb2FUSEF4TVpBLXpsaV9vM0tkZTRPVVJDZ2lnYnBpY0dQU0RQelljWjdyTTFzZmcxZURSN0JRS2gyZ0wzTlBzZF9MeWR4aXd0eVRwdDktZkRzYnktWTVZWGJEbWNiZlBGT2p1elJiSk8yWFc1T1RRZWstZV9TNTlFckxlclFSbjZKT2kxUzB4UDMyUzMyYWQ0b2JDVGVIRTBEa3FhZFhyQ092S0VCd0ZDZG4xMVVMS3IzWHA2UjZvZVRjelpBazRGZDctRWFsdmRrazhaTzE4di0wRUJKX3d1NmhZckF0WnZj?oc=5",
+      "outlet": "Universität Greifswald",
+      "domain": "news.google.com",
+      "published_at": "2026-12-02T05:53:49+00:00",
+      "language": "German",
+      "source_country": "DE",
+      "image": "",
+      "description": "Wiederherstellung von Seegraswiesen und Mooren in Mecklenburg-Vorpommern – Womit speichern wir am meisten Kohlenstoff? Universität Greifswald",
+      "themes": [
+        "General seagrass news"
+      ],
+      "taxa": [],
+      "relevance": 12,
+      "discovery_sources": [
+        "Google News RSS"
+      ],
+      "search_route": "Google News German (DE)",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
       "baseline": false
     },
     {
@@ -221,7 +389,7 @@
       ],
       "search_route": "Google News Italian (IT)",
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-03",
+      "last_seen": "2026-12-04",
       "baseline": false
     },
     {
@@ -273,6 +441,30 @@
       "baseline": false
     },
     {
+      "id": "72a802b596d84f2f5c",
+      "title": "Sweden’s largest eelgrass restoration effort begins - Göteborgs universitet",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNMmpoOXVYOEJGVzRvVG96bGNRZ0Njal9qdWxvaVliT1lNeTVYVmJYZVNyX3AzWFFhNHlyUkZwcUVpSHZpdE9tdFdLcGNSODdYVHFEMi1GV0Q1N1A3ZVVwX0ktOVJ6RmQ4dU9IN0hwdi1UUk9iMUh5NEd2eFctdHdDa2F3?oc=5",
+      "outlet": "Göteborgs universitet",
+      "domain": "news.google.com",
+      "published_at": "2026-12-01T09:48:43+00:00",
+      "language": "English",
+      "source_country": "GB",
+      "image": "",
+      "description": "Sweden’s largest eelgrass restoration effort begins Göteborgs universitet",
+      "themes": [
+        "Restoration"
+      ],
+      "taxa": [],
+      "relevance": 6,
+      "discovery_sources": [
+        "Google News RSS"
+      ],
+      "search_route": "Google News English (GB)",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "baseline": false
+    },
+    {
       "id": "7e130f8c229a850c28",
       "title": "Nu startar Sveriges största ålgräsrestaurering - Länsstyrelsen",
       "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPXzBGUmlOelh2SnZTLWJ6ckJBd0JjbDljR2NjdnJ6ZjRVN0tYQXJsYUhxalByMFl4cGVQNWM3VU1pRjItYUlvckt1Y3M4YnpBeGFtRms1QlhUbl9WeVlGN0N0LWRCNGFYM09XRURBejZNUDQyclZxOW5FZVNMdmFpUVZHeHFBdW1iZnd3Wm0xYXlNWnVZX3RGbWpwYzRpTzhJT1R3eWxkZm16Y2hMaXllTGZpSTNZSVhSSlp0TUt2QTBHbnN4c2oySzVoeWVsRDhFTmZJbjBzRHRUNGNaaS1MZUZVOTdLSVkwLVNOQzM5aw?oc=5",
@@ -293,7 +485,7 @@
       ],
       "search_route": "Google News Swedish (SE)",
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-03",
+      "last_seen": "2026-12-04",
       "baseline": false
     },
     {
@@ -367,7 +559,7 @@
       ],
       "search_route": "Google News Turkish (TR)",
       "first_seen": "2026-11-30",
-      "last_seen": "2026-12-03",
+      "last_seen": "2026-12-04",
       "baseline": false
     },
     {
@@ -25108,7 +25300,7 @@
     "languages": [
       [
         "English",
-        367
+        372
       ],
       [
         "Indonesian",
@@ -25119,11 +25311,11 @@
         78
       ],
       [
-        "Turkish",
-        74
+        "German",
+        75
       ],
       [
-        "German",
+        "Turkish",
         74
       ],
       [
@@ -25132,7 +25324,7 @@
       ],
       [
         "Chinese",
-        55
+        56
       ],
       [
         "Spanish",
@@ -25187,12 +25379,12 @@
         4
       ],
       [
-        "Polish",
+        "Swedish",
         3
       ],
       [
-        "Swedish",
-        2
+        "Polish",
+        3
       ],
       [
         "Greek",
@@ -25202,7 +25394,7 @@
     "countries": [
       [
         "GB",
-        171
+        176
       ],
       [
         "JP",
@@ -25217,11 +25409,11 @@
         77
       ],
       [
-        "TR",
-        74
+        "DE",
+        75
       ],
       [
-        "DE",
+        "TR",
         74
       ],
       [
@@ -25242,7 +25434,7 @@
       ],
       [
         "CN",
-        23
+        24
       ],
       [
         "NL",
@@ -25325,16 +25517,16 @@
         4
       ],
       [
+        "SE",
+        3
+      ],
+      [
         "PL",
         3
       ],
       [
         "NO",
         3
-      ],
-      [
-        "SE",
-        2
       ],
       [
         "BR",
@@ -25515,6 +25707,10 @@
         5
       ],
       [
+        "environment coastal & offshore",
+        4
+      ],
+      [
         "ecoportal.net",
         4
       ],
@@ -25583,10 +25779,6 @@
         4
       ],
       [
-        "environment coastal & offshore",
-        3
-      ],
-      [
         "生物通",
         3
       ],
@@ -25646,11 +25838,11 @@
     "themes": [
       [
         "General seagrass news",
-        781
+        784
       ],
       [
         "Restoration",
-        73
+        76
       ],
       [
         "Conservation & policy",
@@ -25658,11 +25850,11 @@
       ],
       [
         "Science & discovery",
-        56
+        57
       ],
       [
         "Development & infrastructure",
-        41
+        42
       ],
       [
         "Wildlife & biodiversity",
@@ -25692,7 +25884,7 @@
     "discovery_sources": [
       [
         "Google News RSS",
-        723
+        731
       ],
       [
         "GDELT",
