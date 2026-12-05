@@ -1,29 +1,26 @@
 {
-  "generated_at": "2026-12-04T06:19:52.028684+00:00",
+  "generated_at": "2026-12-05T14:41:28.207242+00:00",
   "baseline_mode": false,
   "sources": {
     "gdelt": {
       "name": "GDELT",
       "ok": false,
-      "fetched": 0,
-      "kept": 0,
+      "fetched": 5,
+      "kept": 5,
       "error": "429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22Cymodocea+nodosa%22+OR+%22Cymodocea+serrulata%22+OR+%22Enhalus+acoroides%22+OR+%22Syringodium+filiforme%22+OR+Phyllospadix%29&mode=artlist&format=json&maxrecords=250&timespan=4d&sort=datedesc"
     },
     "google_news_rss": {
       "name": "Google News RSS",
       "ok": false,
-      "fetched": 2055,
-      "kept": 12,
-      "feeds": 50,
+      "fetched": 2771,
+      "kept": 18,
+      "feeds": 53,
       "errors": [
-        "Hindi/IN: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=seagrass+OR+Halophila+OR+Halodule&hl=h",
-        "Malay/MY: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=padang+lamun+OR+lamun&hl=ms&gl=MY&ceid",
-        "Vietnamese/VN: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=seagrass+OR+Halophila&hl=vi&gl=VN&ceid",
-        "Thai/TH: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%E0%B8%AB%E0%B8%8D%E0%B9%89%E0%B8%B2%E",
-        "Japanese/JP: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%E3%82%A2%E3%83%9E%E3%83%A2+OR+%E3%82%",
-        "Chinese/CN: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Zostera+OR+Halophila&hl=zh-CN&gl=CN&ce",
-        "Chinese/TW: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Zostera+OR+Halophila&hl=zh-TW&gl=TW&ce",
-        "Swahili/KE: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=nyasi+bahari&hl=sw&gl=KE&ceid=KE%3Asw"
+        "English/GB: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=seagrass+OR+eelgrass&hl=en-GB&gl=GB&ce",
+        "French/FR: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Zostera+marina%22+OR+%22Posidonia+o",
+        "German/DE: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Seegras+OR+Seegraswiesen&hl=de&gl=DE&c",
+        "Polish/PL: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Zostera&hl=pl&gl=PL&ceid=PL%3Apl",
+        "Swahili/KE: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=seagrass+OR+Thalassia+OR+Halophila&hl="
       ]
     }
   },

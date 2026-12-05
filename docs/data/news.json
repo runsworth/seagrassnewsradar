@@ -1,10 +1,83 @@
 {
-  "generated_at": "2026-12-04T06:19:52.028684+00:00",
+  "generated_at": "2026-12-05T14:41:28.207242+00:00",
   "baseline_complete": true,
-  "article_count": 1046,
-  "new_today": 8,
+  "article_count": 1051,
+  "new_today": 5,
   "lookback_days_this_run": 4,
   "articles": [
+    {
+      "id": "b9d8dc466095d61c01",
+      "title": "Model Estimates Fivefold Seagrass Carbon Restoration Potential Across South West England - Bioengineer.org",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQaUxjX1NtTDQ0UDNVODg2dVRmZVk1bUo2NncySDZmM1lhQjkxWGx4empqMWROX1c5ZUNTeWVscnlDZjVTUnl1c1F2NktYRWVnXzU4aVRjbHplM1B2LUdVNmV0THFDLXAxay1UM2NZN0lkMWtmSlBucEw2R0g1WmcyWkdRZ3ZSdjlQR3hxV3g0c3FTdVdENzkxODhqV0trbjVUMG8wOUlaTm83YzFXQko4YV9STQ?oc=5",
+      "outlet": "Bioengineer.org",
+      "domain": "news.google.com",
+      "published_at": "2026-12-05T07:55:46+00:00",
+      "language": "English",
+      "source_country": "US",
+      "image": "",
+      "description": "Model Estimates Fivefold Seagrass Carbon Restoration Potential Across South West England Bioengineer.org",
+      "themes": [
+        "Restoration"
+      ],
+      "taxa": [],
+      "relevance": 6,
+      "discovery_sources": [
+        "Google News RSS"
+      ],
+      "search_route": "Google News English (US)",
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-05",
+      "baseline": false
+    },
+    {
+      "id": "de330cd44dd21caeaf",
+      "title": "Cant say , do anything ... only watch : Resumption of sand mining adds to Cambodian fisher problems",
+      "url": "https://icsf.net/newss/cant-say-do-anything-only-watch-resumption-of-sand-mining-adds-to-cambodian-fishers-problems",
+      "outlet": "icsf.net",
+      "domain": "icsf.net",
+      "published_at": "2026-12-04T11:00:00+00:00",
+      "language": "English",
+      "source_country": "India",
+      "image": "https://icsf.net/wp-content/themes/ICSF/assets/images/fav-icsf.png",
+      "description": "",
+      "themes": [
+        "Wildlife & biodiversity",
+        "Fisheries & food"
+      ],
+      "taxa": [],
+      "relevance": 5,
+      "discovery_sources": [
+        "GDELT"
+      ],
+      "search_route": "GDELT translingual",
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-05",
+      "baseline": false
+    },
+    {
+      "id": "a01b0ec1b5afb4bafd",
+      "title": "Report confirms excellent environmental quality of China Huangyan Dao waters",
+      "url": "http://www.china.org.cn/2026-12/04/content_118800294.shtml",
+      "outlet": "china.org.cn",
+      "domain": "china.org.cn",
+      "published_at": "2026-12-04T04:30:00+00:00",
+      "language": "English",
+      "source_country": "China",
+      "image": "",
+      "description": "",
+      "themes": [
+        "Development & infrastructure"
+      ],
+      "taxa": [],
+      "relevance": 5,
+      "discovery_sources": [
+        "GDELT"
+      ],
+      "search_route": "GDELT translingual",
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-05",
+      "baseline": false
+    },
     {
       "id": "60905960edaa70d5c5",
       "title": "Nitrogen levels are dropping in West Falmouth Harbor. But is it enough to bring back eelgrass? - Connecticut Public",
@@ -26,7 +99,7 @@
       ],
       "search_route": "Google News English (GB)",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "baseline": false
     },
     {
@@ -74,7 +147,7 @@
       ],
       "search_route": "Google News English (GB)",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "baseline": false
     },
     {
@@ -98,7 +171,7 @@
       ],
       "search_route": "Google News Chinese (CN)",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "baseline": false
     },
     {
@@ -146,7 +219,7 @@
       ],
       "search_route": "Google News Swedish (SE)",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "baseline": false
     },
     {
@@ -170,7 +243,7 @@
       ],
       "search_route": "Google News Japanese (JP)",
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
+      "last_seen": "2026-12-05",
       "baseline": false
     },
     {
@@ -195,7 +268,7 @@
       ],
       "search_route": "Google News English (GB)",
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "baseline": false
     },
     {
@@ -219,7 +292,7 @@
       ],
       "search_route": "Google News Thai (TH)",
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
+      "last_seen": "2026-12-05",
       "baseline": false
     },
     {
@@ -267,7 +340,7 @@
       ],
       "search_route": "Google News Thai (TH)",
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
+      "last_seen": "2026-12-05",
       "baseline": false
     },
     {
@@ -315,7 +388,31 @@
       ],
       "search_route": "Google News Japanese (JP)",
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
+      "last_seen": "2026-12-05",
+      "baseline": false
+    },
+    {
+      "id": "556b6adbce4b9181b9",
+      "title": "‘기후 위기’ 대안 잘피, 동해안은 실태 파악도 ‘걸음마’ - KBS 뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4tMXdrbWpPVnRUWmZZWVhyWFg5aUxRQThzNWNNdXZLTEhmRk5Xd0VEbGtxMVFXdDFCbjNObGVXSEJOUUE3US10VksxNTl3Yk5ZVDdybUwzWkZRYXdmcUE?oc=5",
+      "outlet": "KBS 뉴스",
+      "domain": "news.google.com",
+      "published_at": "2026-12-02T04:26:53+00:00",
+      "language": "Korean",
+      "source_country": "KR",
+      "image": "",
+      "description": "‘기후 위기’ 대안 잘피, 동해안은 실태 파악도 ‘걸음마’ KBS 뉴스",
+      "themes": [
+        "Climate & heat"
+      ],
+      "taxa": [],
+      "relevance": 6,
+      "discovery_sources": [
+        "Google News RSS"
+      ],
+      "search_route": "Google News Korean (KR)",
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-05",
       "baseline": false
     },
     {
@@ -339,7 +436,7 @@
       ],
       "search_route": "GDELT translingual",
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
+      "last_seen": "2026-12-05",
       "baseline": false
     },
     {
@@ -363,7 +460,7 @@
       ],
       "search_route": "Google News Japanese (JP)",
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
+      "last_seen": "2026-12-05",
       "baseline": false
     },
     {
@@ -389,7 +486,7 @@
       ],
       "search_route": "Google News Italian (IT)",
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "baseline": false
     },
     {
@@ -413,7 +510,7 @@
       ],
       "search_route": "GDELT translingual",
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
+      "last_seen": "2026-12-05",
       "baseline": false
     },
     {
@@ -437,7 +534,31 @@
       ],
       "search_route": "GDELT translingual",
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
+      "last_seen": "2026-12-05",
+      "baseline": false
+    },
+    {
+      "id": "bab788911c48a39c47",
+      "title": "Upcoming Water Outage & PBWN for Seagrass, Waterfall, & The Landing - City of Panama City Beach, FL (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQT0l2UWJteHNfRG9Pcl9rTnR2dGhHQVNBLV9Pb1ZseVdXTzRCd3B3TUZnOHlJQ2FrRng3UTg2SVJ2WnprYlF2Ul9LTmt5ZGpzUVhzSENvdGZJQlVNRFVGWVh0Nk0teERPZnplbjRqa0I5a2tWOE80RnpjTmpQRXVxVEoyaEc1Q0tXVloxWXVMRQ?oc=5",
+      "outlet": "City of Panama City Beach, FL (.gov)",
+      "domain": "news.google.com",
+      "published_at": "2026-12-01T20:53:24+00:00",
+      "language": "English",
+      "source_country": "US",
+      "image": "",
+      "description": "Upcoming Water Outage & PBWN for Seagrass, Waterfall, & The Landing City of Panama City Beach, FL (.gov)",
+      "themes": [
+        "General seagrass news"
+      ],
+      "taxa": [],
+      "relevance": 6,
+      "discovery_sources": [
+        "Google News RSS"
+      ],
+      "search_route": "Google News English (US)",
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-05",
       "baseline": false
     },
     {
@@ -485,7 +606,7 @@
       ],
       "search_route": "Google News Swedish (SE)",
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "baseline": false
     },
     {
@@ -607,7 +728,7 @@
       ],
       "search_route": "Google News Japanese (JP)",
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-03",
+      "last_seen": "2026-12-05",
       "baseline": false
     },
     {
@@ -4212,7 +4333,7 @@
       ],
       "search_route": "Google News Japanese (JP)",
       "first_seen": "2026-11-11",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-12-05",
       "baseline": false
     },
     {
@@ -25300,7 +25421,7 @@
     "languages": [
       [
         "English",
-        372
+        376
       ],
       [
         "Indonesian",
@@ -25320,7 +25441,7 @@
       ],
       [
         "Korean",
-        65
+        66
       ],
       [
         "Chinese",
@@ -25418,7 +25539,7 @@
       ],
       [
         "KR",
-        65
+        66
       ],
       [
         "ID",
@@ -25430,7 +25551,7 @@
       ],
       [
         "China",
-        26
+        27
       ],
       [
         "CN",
@@ -25443,6 +25564,10 @@
       [
         "ES",
         19
+      ],
+      [
+        "US",
+        16
       ],
       [
         "IT",
@@ -25465,10 +25590,6 @@
         14
       ],
       [
-        "US",
-        14
-      ],
-      [
         "KE",
         12
       ],
@@ -25482,7 +25603,7 @@
       ],
       [
         "India",
-        9
+        10
       ],
       [
         "IN",
@@ -25644,7 +25765,7 @@
       ],
       [
         "Bioengineer.org",
-        15
+        16
       ],
       [
         "Yahoo!ニュース",
@@ -25838,11 +25959,11 @@
     "themes": [
       [
         "General seagrass news",
-        784
+        785
       ],
       [
         "Restoration",
-        76
+        77
       ],
       [
         "Conservation & policy",
@@ -25854,15 +25975,15 @@
       ],
       [
         "Development & infrastructure",
-        42
+        43
       ],
       [
         "Wildlife & biodiversity",
-        41
+        42
       ],
       [
         "Climate & heat",
-        30
+        31
       ],
       [
         "Community & culture",
@@ -25873,22 +25994,22 @@
         12
       ],
       [
-        "Blue carbon",
+        "Fisheries & food",
         11
       ],
       [
-        "Fisheries & food",
-        10
+        "Blue carbon",
+        11
       ]
     ],
     "discovery_sources": [
       [
         "Google News RSS",
-        731
+        734
       ],
       [
         "GDELT",
-        318
+        320
       ]
     ]
   }
