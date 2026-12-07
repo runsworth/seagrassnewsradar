@@ -1,10 +1,302 @@
 {
-  "generated_at": "2026-12-06T14:40:53.897721+00:00",
+  "generated_at": "2026-12-07T17:31:21.329785+00:00",
   "baseline_complete": true,
-  "article_count": 1054,
-  "new_today": 3,
+  "article_count": 1067,
+  "new_today": 13,
   "lookback_days_this_run": 4,
   "articles": [
+    {
+      "id": "4d87664c19d042ea31",
+      "title": "O Algarve investe 2 milhões de euros na conservação dos leitos de ervas marinhas - The Portugal News",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQa1BONXJRTm1PRnJGdDlkalhNLWc1emp1VERBOWxlY2VPV1UwZEkxc3ZHYjZaNEZqSlNqYnVaLW1HOXY0dVlicDZMNXJOaURFNEpmTGwtelVfeVJJOWNlTG5LQ1RMem9JeDd3OWJheC1kc1IxTHhTU080OHBDU0JmWjJQd1U5eEpjelpOcjlsbDVDR3lpNldRRDZuWHlmMmdoT2RSdjdBd2xGSnBSWXhod0M5aXhyR2ZYRWpWSmJXd28xMXRjdjJxZFZ1TUw5X1Y0a05UQS0zTkx1R28?oc=5",
+      "outlet": "The Portugal News",
+      "domain": "news.google.com",
+      "published_at": "2026-12-07T16:02:49+00:00",
+      "language": "Portuguese",
+      "source_country": "PT",
+      "image": "",
+      "description": "O Algarve investe 2 milhões de euros na conservação dos leitos de ervas marinhas The Portugal News",
+      "themes": [
+        "Conservation & policy",
+        "Development & infrastructure"
+      ],
+      "taxa": [],
+      "relevance": 6,
+      "discovery_sources": [
+        "Google News RSS"
+      ],
+      "search_route": "Google News Portuguese (PT)",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07",
+      "baseline": false
+    },
+    {
+      "id": "3124c3614933612fbd",
+      "title": "De Algarve investeert 2 miljoen euro in het behoud van zeegrasvelden - The Portugal News",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNUWdYdEJIODdsWXpPTTNTTGlTNEstMGlkN1BvOGkxSEJ4Yl9lTEdKbkZKN2lfVnhYMFdtVl9ORkVlNXVjenR0ZkJhZWtOMk5wUy1RNC12S2ZlUXlFeTNEQjExc0FZZVhuUk52Z1JidlotYXZuaUx2YmxIc2ZsRTVTUVFZNkZwMEpERFRGWUxzNzhOSUxpak14UlhiVkkyOWQ2RTN4Z2ZuMEU5QlB0VDF1OEN1OTB3UlFDVnNBai0tS1RsbjZs?oc=5",
+      "outlet": "The Portugal News",
+      "domain": "news.google.com",
+      "published_at": "2026-12-07T15:46:42+00:00",
+      "language": "Dutch",
+      "source_country": "NL",
+      "image": "",
+      "description": "De Algarve investeert 2 miljoen euro in het behoud van zeegrasvelden The Portugal News",
+      "themes": [
+        "Development & infrastructure"
+      ],
+      "taxa": [],
+      "relevance": 12,
+      "discovery_sources": [
+        "Google News RSS"
+      ],
+      "search_route": "Google News Dutch (NL)",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07",
+      "baseline": false
+    },
+    {
+      "id": "ac452a463ae2e4ffad",
+      "title": "Die Algarve investiert 2 Millionen Euro in den Schutz von Seegraswiesen - The Portugal News",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNV281T3VjbjlnT3lDeExsaE5ER1pwSmZvU2t6eURmby1NSk52emV2dGpzajBBS2Y5ZjhiUTdmZWZMUXhWTGJQSTA5VHZXdTRHRlphbFU3aFBTdnhuV3ZyZVRCcExmM1BMclJleUZ0YVhmVXFlcXlvVW5KQ1VibHJDN3pwcHQwNjBvV3hvWFNfX3JjVHdWUmNSNFQtZnEzSHF1S28tcmZQd3V3N3I1N3ZGZkh2VG9ic0MxWTc0QnF3ekVKZ1Fsa0c5T2VyT1Bldw?oc=5",
+      "outlet": "The Portugal News",
+      "domain": "news.google.com",
+      "published_at": "2026-12-07T15:45:00+00:00",
+      "language": "German",
+      "source_country": "DE",
+      "image": "",
+      "description": "Die Algarve investiert 2 Millionen Euro in den Schutz von Seegraswiesen The Portugal News",
+      "themes": [
+        "Conservation & policy",
+        "Development & infrastructure"
+      ],
+      "taxa": [],
+      "relevance": 12,
+      "discovery_sources": [
+        "Google News RSS"
+      ],
+      "search_route": "Google News German (DE)",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07",
+      "baseline": false
+    },
+    {
+      "id": "9ac124e741a9b81167",
+      "title": "Algarve invests €2 million euros in the conservation of seagrass meadows - The Portugal News",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQMGMyNVV1TDc3MVpQOXl3MXlpekQ3Q3loUVFYcGx3UzRvZGJZdWdkclVxOVdkSlhWVHJoNGhJaXJiUnRoaDRwRzFiYlBjS1Y2Sk96YjgxUEl4R2ZRQ2FwOVBfLTZlWGFzZFJVZDNiNkNMbzc3dzJhSTFwWVFlNnhwVnFrUnJrYzd4TmVIeXpwREQ0c040QlZYaFlsWjBlVnNHLTkxbThzdkRFdnpUN2M3ZjNpdDRsNHk0ZEVpd3pETUFLVURkRkE?oc=5",
+      "outlet": "The Portugal News",
+      "domain": "news.google.com",
+      "published_at": "2026-12-07T15:38:41+00:00",
+      "language": "English",
+      "source_country": "GB",
+      "image": "",
+      "description": "Algarve invests €2 million euros in the conservation of seagrass meadows The Portugal News",
+      "themes": [
+        "Conservation & policy",
+        "Development & infrastructure"
+      ],
+      "taxa": [],
+      "relevance": 12,
+      "discovery_sources": [
+        "Google News RSS"
+      ],
+      "search_route": "Google News English (GB)",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07",
+      "baseline": false
+    },
+    {
+      "id": "5e2db230255db3e900",
+      "title": "Algarve investe 2 milhões de euros na conservação de prados de ervas marinhas - The Portugal News",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPZkVuczdZNDVLZUgyekhWdk1VTklaOHJHMW5jY0U1WkdtVU9pem91MExlOWUtQy0wZzJrUm5kV1NKUXh5cjVTVGgtUVc4bEJEZGxObzhIRTI3T1ZDV2x1QmlUVnYzTXFSczkxSy1LelNKNnJpR1M2V3FQYVFvSVhaX29XQUU4bmFnS2xWVWRSakhqR3dCRG4tYTA0b3F1eEswMEg5aUczQTRDOExxWlNSNzBveUZDbUw0eF9KVlZaVVdfUnBFbVdhLVUxalpyN2x5cWI4b3J1bw?oc=5",
+      "outlet": "The Portugal News",
+      "domain": "news.google.com",
+      "published_at": "2026-12-07T15:16:41+00:00",
+      "language": "Portuguese",
+      "source_country": "PT",
+      "image": "",
+      "description": "Algarve investe 2 milhões de euros na conservação de prados de ervas marinhas The Portugal News",
+      "themes": [
+        "Conservation & policy",
+        "Development & infrastructure"
+      ],
+      "taxa": [],
+      "relevance": 6,
+      "discovery_sources": [
+        "Google News RSS"
+      ],
+      "search_route": "Google News Portuguese (PT)",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07",
+      "baseline": false
+    },
+    {
+      "id": "0ac7454fa48bf6cab3",
+      "title": "Governo investe 2 milhões de euros no restauro de pradarias marinhas - OvarNews",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQS3hFSEhKLXJsdVpsVzdTOFV1Wkw1R09FVkFPem5Td2RqbzRsOFdHSjBuZElWNjVLOEJzV0tlRmVxQnl0MEhsdUNCNFNVZTlUbm1lU3lYc1JIMy05RVVIdnFJbDRvZTFrYWtUSFRma3h4MUxQNlh3RmNEQ1FaM1dkTHZWa3hRNDNPcUVpT01pT1B6SFBYazR2Ug?oc=5",
+      "outlet": "OvarNews",
+      "domain": "news.google.com",
+      "published_at": "2026-12-07T10:43:12+00:00",
+      "language": "Portuguese",
+      "source_country": "PT",
+      "image": "",
+      "description": "Governo investe 2 milhões de euros no restauro de pradarias marinhas OvarNews",
+      "themes": [
+        "Restoration"
+      ],
+      "taxa": [],
+      "relevance": 6,
+      "discovery_sources": [
+        "Google News RSS"
+      ],
+      "search_route": "Google News Portuguese (PT)",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07",
+      "baseline": false
+    },
+    {
+      "id": "bd0b2301c34632d7f2",
+      "title": "Governo investe 2 milhões de euros no restauro de pradarias marinhas e a Ria de Aveiro está na lista. - TerraNova |",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZ2QtQnVhenRKMm9pSmFMWC1yRnRXb1VrSWNpUkRCUnZNRExXT2lldzRyc3I4cjlyVE5zMjcyUVVEMFhwN1FQY1JRUUh5cm52VkhpMllfN0lMSnFoVE1Jdnl3VTFVZ0VSMEplT3IyUHRQQnVFdm94dExkRUQwMTZhLTdXdkV5TjdleGg1STg2cTlQUlE3QW9CaFhKRXgzSEFqdXR6dWp2cEZnNTdzVTF1X1VpNGlpdkE3?oc=5",
+      "outlet": "TerraNova |",
+      "domain": "news.google.com",
+      "published_at": "2026-12-07T08:40:00+00:00",
+      "language": "Portuguese",
+      "source_country": "PT",
+      "image": "",
+      "description": "Governo investe 2 milhões de euros no restauro de pradarias marinhas e a Ria de Aveiro está na lista. TerraNova |",
+      "themes": [
+        "Restoration"
+      ],
+      "taxa": [],
+      "relevance": 6,
+      "discovery_sources": [
+        "Google News RSS"
+      ],
+      "search_route": "Google News Portuguese (PT)",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07",
+      "baseline": false
+    },
+    {
+      "id": "362f650feb6b85f9b6",
+      "title": "Rias de Alvor and Formosa, Guadiana and Sapal de Castro Marim will recover seagrass meadows - Sul Informação",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNSC16VGxyLUxNSlMwWjZuelhMNUZQRmZGdFphd3ZRYnNlRlM3VjdFQlZwaTg0bUFrSm9PTS10Q0hzMGtiZGlkU0RTMEotLW5JaC1jUm5OeFkyRXZyQVRFVEhIb1R0VkRoSEdSU2s4YW9ESlc4TWExM2hTZlJFQmJUc0pmY3VkMWRVb1huTTdrdkx4NzZpbDJoV1pHQl9RZ1BBQU9mNVhtT3loV2pfUGJLZVczdmRFUGRDVGNLYXJiVlhDV1k2c3pITjJB?oc=5",
+      "outlet": "Sul Informação",
+      "domain": "news.google.com",
+      "published_at": "2026-12-07T02:00:00+00:00",
+      "language": "Swahili",
+      "source_country": "KE",
+      "image": "",
+      "description": "Rias de Alvor and Formosa, Guadiana and Sapal de Castro Marim will recover seagrass meadows Sul Informação",
+      "themes": [
+        "General seagrass news"
+      ],
+      "taxa": [],
+      "relevance": 12,
+      "discovery_sources": [
+        "Google News RSS"
+      ],
+      "search_route": "Google News Swahili (KE)",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07",
+      "baseline": false
+    },
+    {
+      "id": "24a882d53c34419400",
+      "title": "Estuários do Minho e do Lima abrangidos por investimento de dois milhões de euros no restauro de pradarias marinhas - O Vilaverdense",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNelJMbjdIdVY4TlR3ejJrRnNMUThROC15Mzdma0NMSG1TanNoczI5ckQ2R0pTeEhMOGI5LUlETEtLNkdUMDlsOHJpU0x3Yk95R012MldSZTY0WUZscVVKVTFKQ2kyNzVwVmc3emllX2dKUVBZSkp2QUFIMmgtNFJjbW52M2JsVXhJYTZfOHhYUWI3MGRfZXNnZHNzS25HakE2NkxPMzZLWFNmYXZpWWRrLWVLYUxJMjN1aVFWQ3pwbFZQX3h0blVCbURZVUE1aUNNOEY0ZDRLR3E?oc=5",
+      "outlet": "O Vilaverdense",
+      "domain": "news.google.com",
+      "published_at": "2026-12-06T21:13:00+00:00",
+      "language": "Portuguese",
+      "source_country": "PT",
+      "image": "",
+      "description": "Estuários do Minho e do Lima abrangidos por investimento de dois milhões de euros no restauro de pradarias marinhas O Vilaverdense",
+      "themes": [
+        "Restoration"
+      ],
+      "taxa": [],
+      "relevance": 6,
+      "discovery_sources": [
+        "Google News RSS"
+      ],
+      "search_route": "Google News Portuguese (PT)",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07",
+      "baseline": false
+    },
+    {
+      "id": "994a98881e258b2164",
+      "title": "Governo destina dois milhões de euros à recuperação de pradarias marinhas - Braga TV",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNd1pMYU1DUzJDaG5ja2NFa0NZVjlOQWY1TEVnUlFRejdERFRKVzhxa1FuZTl5UHBDbEJPRjNMOEhUUk0tSnZBMEh0SmVRekdsVk1rR21HRXVDX3NLV01taU5HQUszd2g3eWtvRmZXeHVSbTJkZFNIclM0RTBqZ25NZjFQWlhZWXlUV0dCSlVJV2w2NThUdjBidw?oc=5",
+      "outlet": "Braga TV",
+      "domain": "news.google.com",
+      "published_at": "2026-12-06T21:04:52+00:00",
+      "language": "Portuguese",
+      "source_country": "PT",
+      "image": "",
+      "description": "Governo destina dois milhões de euros à recuperação de pradarias marinhas Braga TV",
+      "themes": [
+        "General seagrass news"
+      ],
+      "taxa": [],
+      "relevance": 6,
+      "discovery_sources": [
+        "Google News RSS"
+      ],
+      "search_route": "Google News Portuguese (PT)",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07",
+      "baseline": false
+    },
+    {
+      "id": "3907c4df6324c60199",
+      "title": "未来へつなぐ江田島の里海。“海のゆりかご”アマモ場を親子37名が観察、生物多様性の豊かさを体感 - 山陽新聞",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5BWks1LXRPVExvd3RWc0t6NVFSVnd4Zk82MGs3MWM1dnJXa2FCX0FWOWdqTzRfTnhyT3BsbWxSckF6anpmaXBjRTEtU2NyemZDUl9Ia1JCZHlpakk?oc=5",
+      "outlet": "山陽新聞",
+      "domain": "news.google.com",
+      "published_at": "2026-12-06T15:58:02+00:00",
+      "language": "Japanese",
+      "source_country": "JP",
+      "image": "",
+      "description": "未来へつなぐ江田島の里海。“海のゆりかご”アマモ場を親子37名が観察、生物多様性の豊かさを体感 山陽新聞",
+      "themes": [
+        "General seagrass news"
+      ],
+      "taxa": [],
+      "relevance": 12,
+      "discovery_sources": [
+        "Google News RSS"
+      ],
+      "search_route": "Google News Japanese (JP)",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07",
+      "baseline": false
+    },
+    {
+      "id": "4300e87c946d7f3c95",
+      "title": "Alghero, Mann stürzt mit Fahrrad von Klippe: Rettung durch Seegras - L'Unione Sarda",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTXhuX3dmWC02cDFvRGZKWU0wTUZ5ZXo0RTVSSExnOWNuNy1zU3BkOVZqUGlOYldlN1V1RWF3bmd3V29UNHRwTGdGaGhsb0JvczZWc3NmUlVwTVJlM01qbEZfVllfMXEtcUtkbU1sRXdSQ1htZVRsQWFobl9QQVhHbm1kdmRXYzBqZTU2OWNGNGlHeHBaQ25HUGZNQVFRdVlQbWpicnU5c0tVZmE0NjdneDR0TdIBuwFBVV95cUxNYm5faHFEWXdlcXhGYWE3NWgyUW1idUZKS1dZNFR5NVhyWlpkN0dLaVZEOHBDellqSHZxZ014U21iUzFKN2lYQjN6R1J2S05QMHVHVF9JTHdaNjRpb2RjS3F5NXlGNXFMaWJJWjZNRGpTeURvblRwckJGbDVqSE8wSmZ0ei1IdDZFSklTaldaRUZQWHVJdVJKcWh4dmVoU1dxWjNOdE5nd3BDQW1Gb2JCSk1ybk9MeVUyYWtF?oc=5",
+      "outlet": "L'Unione Sarda",
+      "domain": "news.google.com",
+      "published_at": "2026-12-06T14:49:13+00:00",
+      "language": "German",
+      "source_country": "DE",
+      "image": "",
+      "description": "Alghero, Mann stürzt mit Fahrrad von Klippe: Rettung durch Seegras L'Unione Sarda",
+      "themes": [
+        "General seagrass news"
+      ],
+      "taxa": [],
+      "relevance": 6,
+      "discovery_sources": [
+        "Google News RSS"
+      ],
+      "search_route": "Google News German (DE)",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07",
+      "baseline": false
+    },
     {
       "id": "17da4adc16e46a7b96",
       "title": "UK conservationists plant nearly 1,000 seagrass cores in the Thames Estuary as a five-year project aims t - The Times of India",
@@ -50,7 +342,7 @@
       ],
       "search_route": "Google News English (GB)",
       "first_seen": "2026-12-06",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-07",
       "baseline": false
     },
     {
@@ -74,7 +366,7 @@
       ],
       "search_route": "Google News English (US)",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-07",
       "baseline": false
     },
     {
@@ -124,6 +416,30 @@
       "search_route": "GDELT translingual",
       "first_seen": "2026-12-05",
       "last_seen": "2026-12-05",
+      "baseline": false
+    },
+    {
+      "id": "e27aa3bfc147c947dd",
+      "title": "消えたアマモの森 笠岡・白石島沖 岡山沿岸各地も、海水高温影響か - 山陽新聞",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9ySVBzLUhzVUZPdU5fNF9pWWZKWWJBT1ZKYk1hZUUxS1RDX09Rc1dMWEk4QllaakFVV0J3WElKUFpQYm5UMUdaOXpOMFl4VEZSdG5ZY3R0WGNvTExJNmhkekROWUZXeU0?oc=5",
+      "outlet": "山陽新聞",
+      "domain": "news.google.com",
+      "published_at": "2026-12-04T08:00:00+00:00",
+      "language": "Japanese",
+      "source_country": "JP",
+      "image": "",
+      "description": "消えたアマモの森 笠岡・白石島沖 岡山沿岸各地も、海水高温影響か 山陽新聞",
+      "themes": [
+        "General seagrass news"
+      ],
+      "taxa": [],
+      "relevance": 6,
+      "discovery_sources": [
+        "Google News RSS"
+      ],
+      "search_route": "Google News Japanese (JP)",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07",
       "baseline": false
     },
     {
@@ -195,7 +511,7 @@
       ],
       "search_route": "Google News English (GB)",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-07",
       "baseline": false
     },
     {
@@ -219,7 +535,7 @@
       ],
       "search_route": "Google News English (GB)",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-07",
       "baseline": false
     },
     {
@@ -291,7 +607,7 @@
       ],
       "search_route": "Google News Swedish (SE)",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-07",
       "baseline": false
     },
     {
@@ -315,7 +631,7 @@
       ],
       "search_route": "Google News Japanese (JP)",
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-07",
       "baseline": false
     },
     {
@@ -4405,7 +4721,7 @@
       ],
       "search_route": "Google News Japanese (JP)",
       "first_seen": "2026-11-11",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-07",
       "baseline": false
     },
     {
@@ -11131,7 +11447,7 @@
       ],
       "search_route": "Google News Spanish (ES)",
       "first_seen": "2026-10-02",
-      "last_seen": "2026-10-02",
+      "last_seen": "2026-12-07",
       "baseline": false
     },
     {
@@ -12026,7 +12342,7 @@
       ],
       "search_route": "Google News English (GB)",
       "first_seen": "2026-09-30",
-      "last_seen": "2026-10-09",
+      "last_seen": "2026-12-07",
       "baseline": false
     },
     {
@@ -25493,7 +25809,7 @@
     "languages": [
       [
         "English",
-        378
+        379
       ],
       [
         "Indonesian",
@@ -25501,11 +25817,11 @@
       ],
       [
         "Japanese",
-        78
+        80
       ],
       [
         "German",
-        75
+        77
       ],
       [
         "Turkish",
@@ -25529,19 +25845,19 @@
       ],
       [
         "Dutch",
-        23
+        24
       ],
       [
         "Portuguese",
-        17
+        23
+      ],
+      [
+        "Swahili",
+        14
       ],
       [
         "Thai",
         14
-      ],
-      [
-        "Swahili",
-        13
       ],
       [
         "Hindi",
@@ -25587,11 +25903,15 @@
     "countries": [
       [
         "GB",
-        178
+        179
       ],
       [
         "JP",
-        78
+        80
+      ],
+      [
+        "DE",
+        77
       ],
       [
         "United States",
@@ -25600,10 +25920,6 @@
       [
         "Indonesia",
         77
-      ],
-      [
-        "DE",
-        75
       ],
       [
         "TR",
@@ -25626,12 +25942,16 @@
         27
       ],
       [
+        "NL",
+        24
+      ],
+      [
         "CN",
         24
       ],
       [
-        "NL",
-        23
+        "PT",
+        21
       ],
       [
         "ES",
@@ -25654,16 +25974,12 @@
         16
       ],
       [
-        "PT",
-        15
+        "KE",
+        14
       ],
       [
         "TH",
         14
-      ],
-      [
-        "KE",
-        13
       ],
       [
         "Spain",
@@ -25848,6 +26164,10 @@
         10
       ],
       [
+        "山陽新聞",
+        9
+      ],
+      [
         "The Times of India",
         9
       ],
@@ -25860,6 +26180,10 @@
         8
       ],
       [
+        "The Portugal News",
+        7
+      ],
+      [
         "Phys.org",
         7
       ],
@@ -25869,10 +26193,6 @@
       ],
       [
         "news.mongabay.com",
-        7
-      ],
-      [
-        "山陽新聞",
         7
       ],
       [
@@ -26022,24 +26342,20 @@
       [
         "jawapos.com",
         3
-      ],
-      [
-        "수산인신문",
-        3
       ]
     ],
     "themes": [
       [
         "General seagrass news",
-        785
+        790
       ],
       [
         "Restoration",
-        77
+        80
       ],
       [
         "Conservation & policy",
-        66
+        70
       ],
       [
         "Science & discovery",
@@ -26047,7 +26363,7 @@
       ],
       [
         "Development & infrastructure",
-        43
+        48
       ],
       [
         "Wildlife & biodiversity",
@@ -26077,7 +26393,7 @@
     "discovery_sources": [
       [
         "Google News RSS",
-        737
+        750
       ],
       [
         "GDELT",

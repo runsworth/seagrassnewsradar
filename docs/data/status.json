@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T14:40:53.897721+00:00",
+  "generated_at": "2026-12-07T17:31:21.329785+00:00",
   "baseline_mode": false,
   "sources": {
     "gdelt": {
@@ -7,17 +7,15 @@
       "ok": false,
       "fetched": 0,
       "kept": 0,
-      "error": "429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22Cymodocea+nodosa%22+OR+%22Cymodocea+serrulata%22+OR+%22Enhalus+acoroides%22+OR+%22Syringodium+filiforme%22+OR+Phyllospadix%29&mode=artlist&format=json&maxrecords=250&timespan=4d&sort=datedesc"
+      "error": "429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22Halophila+ovalis%22+OR+%22Halophila+stipulacea%22+OR+%22Halodule+uninervis%22+OR+%22Thalassia+testudinum%22+OR+%22Thalassia+hemprichii%22%29&mode=artlist&format=json&maxrecords=250&timespan=4d&sort=d"
     },
     "google_news_rss": {
       "name": "Google News RSS",
-      "ok": false,
-      "fetched": 3015,
-      "kept": 19,
-      "feeds": 57,
-      "errors": [
-        "Indonesian/ID: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=padang+lamun+OR+lamun&hl=id&gl=ID&ceid"
-      ]
+      "ok": true,
+      "fetched": 3135,
+      "kept": 22,
+      "feeds": 58,
+      "errors": []
     }
   },
   "coverage": {
