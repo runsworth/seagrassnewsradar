@@ -1,10 +1,230 @@
 {
-  "generated_at": "2026-12-07T17:31:21.329785+00:00",
+  "generated_at": "2026-12-08T17:09:50.601564+00:00",
   "baseline_complete": true,
-  "article_count": 1067,
-  "new_today": 13,
+  "article_count": 1076,
+  "new_today": 9,
   "lookback_days_this_run": 4,
   "articles": [
+    {
+      "id": "3a6148f61368aa6c00",
+      "title": "Snorkelling citizen scientists discover Kerry seagrass meadows the size of 76 GAA pitches - The Irish Times",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOd1BDZG1zRXYzQXd3VkpjNDZJVkwxVWIzX0RSRDczRFJtR2JQbkozZDRPRXJTb09VTVRkUVEtT1JSSzJCdUdxNXFtMVhFR3hWR1EwYnhJbWtycU5hTjMwSXVLUDdOUktDa2FSaUZHVUlCQkZKT2lUTk4zTUFlaVc4czVqbDFKZXhnSG9MaENPcEUxLWN0bnF3X01sQUl6ZDdvWUlMeWwwUUw1dW5uanhUWEM3VzhESVJOaDdCY2haajBQR3Q1amJXUTlaRzdyamF2ZHhCXzNqMA?oc=5",
+      "outlet": "The Irish Times",
+      "domain": "news.google.com",
+      "published_at": "2026-12-08T15:56:15+00:00",
+      "language": "English",
+      "source_country": "GB",
+      "image": "",
+      "description": "Snorkelling citizen scientists discover Kerry seagrass meadows the size of 76 GAA pitches The Irish Times",
+      "themes": [
+        "Science & discovery",
+        "Community & culture"
+      ],
+      "taxa": [],
+      "relevance": 12,
+      "discovery_sources": [
+        "Google News RSS"
+      ],
+      "search_route": "Google News English (GB)",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "baseline": false
+    },
+    {
+      "id": "257361bb98fa9de152",
+      "title": "Met twee kassen is Lauwersoog het centrum van de wereld voor het kweken van zeegras - RTV Noord",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPYS1lT1ZoZXhlNVZucGpqVERJeng1MWdXWG5iSjlON2YtZ2ZyT3FZN2lwQVJuMTFHamVHRmZ3Wmxud3NvbWd4YXBsRXBZUjk4anJPaVJCVEQzbDEzQTVoZnYxMngtcEJYUXVFcEp1WTUzOERKMEkxNG9ZUUlTNFZQMm9TWHFaNnRmRlAyLVNsTXc0YjZpX2VKTFUxQjlHdzQyMmpLcWhMeTJrT0ZobzVtaExzTnhCd1RvbkFDVGZ1MA?oc=5",
+      "outlet": "RTV Noord",
+      "domain": "news.google.com",
+      "published_at": "2026-12-08T14:02:16+00:00",
+      "language": "Dutch",
+      "source_country": "NL",
+      "image": "",
+      "description": "Met twee kassen is Lauwersoog het centrum van de wereld voor het kweken van zeegras RTV Noord",
+      "themes": [
+        "General seagrass news"
+      ],
+      "taxa": [],
+      "relevance": 6,
+      "discovery_sources": [
+        "Google News RSS"
+      ],
+      "search_route": "Google News Dutch (NL)",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "baseline": false
+    },
+    {
+      "id": "48fa632a66392802ff",
+      "title": "Zeegras uit Lauwersoog moet de Waddenzee gaan veroveren. ’Dit is de grootste zeegraskwekerij ter wereld’ - DVHN",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOZk8zdjdzcjBYVTZnenlpNHJ4VU1fOUNBZ3Y4XzlwUmd0dWFESmhXZzhVSjJ2UGFXcW52V3AtOEk1dlJHQ1Z0dGRtQmlIWmFSRnZ4VndBRnBUcy1vbTZmODV4QU95RHZPRWlVOGloUHNyWDdwV0ZfY1lIT0Z5LWVOd0xwRnZfRDB5NU9scUJLUU8tSjBKdHpaTWlVQUpwSVdUVEdXMi1Ib25oZGtveS1ibnRPeV93Mjh1eHRJRk14SksyUWNiQ3hZQkREeEhWeDM2RXVDeWllT2lFcGVRWm81WHJudjNxcUVlc2d0RTZ1eDgzN0ZFQzFwMzRn?oc=5",
+      "outlet": "DVHN",
+      "domain": "news.google.com",
+      "published_at": "2026-12-08T13:41:07+00:00",
+      "language": "Dutch",
+      "source_country": "NL",
+      "image": "",
+      "description": "Zeegras uit Lauwersoog moet de Waddenzee gaan veroveren. ’Dit is de grootste zeegraskwekerij ter wereld’ DVHN",
+      "themes": [
+        "General seagrass news"
+      ],
+      "taxa": [],
+      "relevance": 6,
+      "discovery_sources": [
+        "Google News RSS"
+      ],
+      "search_route": "Google News Dutch (NL)",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "baseline": false
+    },
+    {
+      "id": "8fd7c1e2c405455083",
+      "title": "Roberts Bank Terminal 2 launches Eelgrass Habitat Project - Port Technology",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPemNYSTd5dklvX3JndXd2LXBaeGgtMk5kNklCS3hlRWVnU2RhVm9SblU1RThwdXk2RHNsS2FLQ3ktUC1oYUpiejFsZ2xLYmZOcFJFWEFSZGFJQXNNLVl6VUFQQ2JKZVlRZVdXZWRDTXMtcjJ6M1ExMjNEWVdxT2hnWjdkdHAyaE52bjB2RFFjYw?oc=5",
+      "outlet": "Port Technology",
+      "domain": "news.google.com",
+      "published_at": "2026-12-08T09:17:35+00:00",
+      "language": "English",
+      "source_country": "GB",
+      "image": "",
+      "description": "Roberts Bank Terminal 2 launches Eelgrass Habitat Project Port Technology",
+      "themes": [
+        "Development & infrastructure"
+      ],
+      "taxa": [],
+      "relevance": 6,
+      "discovery_sources": [
+        "Google News RSS"
+      ],
+      "search_route": "Google News English (GB)",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "baseline": false
+    },
+    {
+      "id": "28f67423f00dc167a6",
+      "title": "Zostera marina 中SLAC/SLAH阴离子通道家族介导渗透胁迫响应：ZosmaERF–ZosmaSLAH1模块调控Cl - 生物通",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBQazRJTXNOdnVNY0ZwZGFnMUxmYjUtTFdqN3I5UFV0MzMtcVhwRWRkTVlKSHl5OXo1MUV2NjNxdWZSZFNaTXRCNU90QVkxX2p3TWFtUUtaV25kWlZfaXk0Q1I5NXJ1UVB4Z2laYkR3?oc=5",
+      "outlet": "生物通",
+      "domain": "news.google.com",
+      "published_at": "2026-12-08T08:26:28+00:00",
+      "language": "Chinese",
+      "source_country": "CN",
+      "image": "",
+      "description": "Zostera marina 中SLAC/SLAH阴离子通道家族介导渗透胁迫响应：ZosmaERF–ZosmaSLAH1模块调控Cl 生物通",
+      "themes": [
+        "General seagrass news"
+      ],
+      "taxa": [
+        "Zostera Marina"
+      ],
+      "relevance": 12,
+      "discovery_sources": [
+        "Google News RSS"
+      ],
+      "search_route": "Google News Chinese (CN)",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "baseline": false
+    },
+    {
+      "id": "b47de6642c1416b625",
+      "title": "RAMOGE presents new guide to protecting Mediterranean Posidonia seagrass in Monaco - Riviera Radio",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNLUYxSjF2emhLYnFVTEY2dXNqQnR6WjJiN3MtTVZaRmtOWnIwMjJlS0FmSHVYMWJ0eUFjTzZ5bXRQV3NzdTh0QlI1elpyZU15R3E1clEtc3dFZnFFYS12RFl0UjdiTVJaeXdoWUUxSnZtZmxIN09TVnMtcTRRZ240MUxUUm52dVRhR0pzZG1vUFVBUkQ0WDI0bTdSSjdoT2JFbkRmTTF0YTRNb3R3UkdBUmJqX0s4dFBZTklyM0JDYWdGX3pxdnc?oc=5",
+      "outlet": "Riviera Radio",
+      "domain": "news.google.com",
+      "published_at": "2026-12-08T06:44:05+00:00",
+      "language": "English",
+      "source_country": "GB",
+      "image": "",
+      "description": "RAMOGE presents new guide to protecting Mediterranean Posidonia seagrass in Monaco Riviera Radio",
+      "themes": [
+        "Conservation & policy"
+      ],
+      "taxa": [],
+      "relevance": 6,
+      "discovery_sources": [
+        "Google News RSS"
+      ],
+      "search_route": "Google News English (GB)",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "baseline": false
+    },
+    {
+      "id": "d9e93de8ac9bf2b43e",
+      "title": "Major push to restore Western Port’s seagrass - Melbourne Water",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOdmdRRkJxS2hUNHZmUWF3TU5ES3pDaDJyRklsaWEybkFhT2ZqaUc4R01tY2p1dkZ0b1lLTS05MTFQX2xVVVZjanhENjJGMWNjeVBMOXQ3eWlreWJub2x1Nm9WajVCV1A0aW5KQV9ZNE5uQUxDTG05ZzVHT0lWY2lVZWhKNlZyZmFrckZBWXZxQVZ2NlFhMUYwVWFBcW91WDVJRFE?oc=5",
+      "outlet": "Melbourne Water",
+      "domain": "news.google.com",
+      "published_at": "2026-12-08T03:55:06+00:00",
+      "language": "English",
+      "source_country": "GB",
+      "image": "",
+      "description": "Major push to restore Western Port’s seagrass Melbourne Water",
+      "themes": [
+        "Restoration",
+        "Development & infrastructure"
+      ],
+      "taxa": [],
+      "relevance": 6,
+      "discovery_sources": [
+        "Google News RSS"
+      ],
+      "search_route": "Google News English (GB)",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "baseline": false
+    },
+    {
+      "id": "59d113817cd5a1e9db",
+      "title": "Onderwaternatuur Waddenzee: Testkwekerij Zeegras Lauwersoog - Rijkswaterstaat",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOaEdRZkFzSTlXeFlkT3RaNkwyWHFpU2sxZHlibnlWWGJzZkR3emNfelZOckRuWTY2amE1dHVERld5Z2VpaElqd2lWUDdrMHZMWldLZkJpWUpkdDZESkhqR0NzMUdBZUd4YWdENEtkUC1PcWwwM0t5d3M1dkRMTWxvWU9YRkZrTHRhYVBreS1JSDVkeXlNZl9iNHUyeEhNNGVWZDFTdkFTUnA1NVh6RVpmdzF6V2o?oc=5",
+      "outlet": "Rijkswaterstaat",
+      "domain": "news.google.com",
+      "published_at": "2026-12-07T18:15:14+00:00",
+      "language": "Dutch",
+      "source_country": "NL",
+      "image": "",
+      "description": "Onderwaternatuur Waddenzee: Testkwekerij Zeegras Lauwersoog Rijkswaterstaat",
+      "themes": [
+        "General seagrass news"
+      ],
+      "taxa": [],
+      "relevance": 6,
+      "discovery_sources": [
+        "Google News RSS"
+      ],
+      "search_route": "Google News Dutch (NL)",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "baseline": false
+    },
+    {
+      "id": "df870a8cc84c36a155",
+      "title": "โพสต์ทั้งหมด | เปิด 4 มาตรการ แก้วิกฤต พะยูนเกยตื้น-หญ้าทะเลเสื่อมโทรม - LINE TODAY",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5lOTI5MjZFQzV0WEpHX3JRM1ViZE1RMURzZTZkNnQ2SHV6ZVplUHFOeEV1WnkzMjVobUptbldudVFxdEJYUWVCSU85TzhMOERRU01LYkhoR1RXWVhPbS1wcnEyQ24?oc=5",
+      "outlet": "LINE TODAY",
+      "domain": "news.google.com",
+      "published_at": "2026-12-07T16:31:55+00:00",
+      "language": "Thai",
+      "source_country": "TH",
+      "image": "",
+      "description": "โพสต์ทั้งหมด | เปิด 4 มาตรการ แก้วิกฤต พะยูนเกยตื้น-หญ้าทะเลเสื่อมโทรม LINE TODAY",
+      "themes": [
+        "General seagrass news"
+      ],
+      "taxa": [],
+      "relevance": 6,
+      "discovery_sources": [
+        "Google News RSS"
+      ],
+      "search_route": "Google News Thai (TH)",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "baseline": false
+    },
     {
       "id": "4d87664c19d042ea31",
       "title": "O Algarve investe 2 milhões de euros na conservação dos leitos de ervas marinhas - The Portugal News",
@@ -27,7 +247,7 @@
       ],
       "search_route": "Google News Portuguese (PT)",
       "first_seen": "2026-12-07",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-08",
       "baseline": false
     },
     {
@@ -51,7 +271,7 @@
       ],
       "search_route": "Google News Dutch (NL)",
       "first_seen": "2026-12-07",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-08",
       "baseline": false
     },
     {
@@ -76,7 +296,7 @@
       ],
       "search_route": "Google News German (DE)",
       "first_seen": "2026-12-07",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-08",
       "baseline": false
     },
     {
@@ -126,7 +346,7 @@
       ],
       "search_route": "Google News Portuguese (PT)",
       "first_seen": "2026-12-07",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-08",
       "baseline": false
     },
     {
@@ -150,7 +370,7 @@
       ],
       "search_route": "Google News Portuguese (PT)",
       "first_seen": "2026-12-07",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-08",
       "baseline": false
     },
     {
@@ -174,7 +394,7 @@
       ],
       "search_route": "Google News Portuguese (PT)",
       "first_seen": "2026-12-07",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-08",
       "baseline": false
     },
     {
@@ -222,7 +442,7 @@
       ],
       "search_route": "Google News Portuguese (PT)",
       "first_seen": "2026-12-07",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-08",
       "baseline": false
     },
     {
@@ -246,7 +466,7 @@
       ],
       "search_route": "Google News Portuguese (PT)",
       "first_seen": "2026-12-07",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-08",
       "baseline": false
     },
     {
@@ -270,7 +490,7 @@
       ],
       "search_route": "Google News Japanese (JP)",
       "first_seen": "2026-12-07",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-08",
       "baseline": false
     },
     {
@@ -294,7 +514,7 @@
       ],
       "search_route": "Google News German (DE)",
       "first_seen": "2026-12-07",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-08",
       "baseline": false
     },
     {
@@ -318,7 +538,7 @@
       ],
       "search_route": "Google News English (GB)",
       "first_seen": "2026-12-06",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-08",
       "baseline": false
     },
     {
@@ -366,7 +586,7 @@
       ],
       "search_route": "Google News English (US)",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-08",
       "baseline": false
     },
     {
@@ -511,7 +731,7 @@
       ],
       "search_route": "Google News English (GB)",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-08",
       "baseline": false
     },
     {
@@ -1453,7 +1673,7 @@
       ],
       "search_route": "Google News English (GB)",
       "first_seen": "2026-11-27",
-      "last_seen": "2026-11-28",
+      "last_seen": "2026-12-08",
       "baseline": false
     },
     {
@@ -4721,7 +4941,7 @@
       ],
       "search_route": "Google News Japanese (JP)",
       "first_seen": "2026-11-11",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-08",
       "baseline": false
     },
     {
@@ -12342,7 +12562,7 @@
       ],
       "search_route": "Google News English (GB)",
       "first_seen": "2026-09-30",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-08",
       "baseline": false
     },
     {
@@ -25809,7 +26029,7 @@
     "languages": [
       [
         "English",
-        379
+        383
       ],
       [
         "Indonesian",
@@ -25833,7 +26053,7 @@
       ],
       [
         "Chinese",
-        56
+        57
       ],
       [
         "Spanish",
@@ -25845,18 +26065,18 @@
       ],
       [
         "Dutch",
-        24
+        27
       ],
       [
         "Portuguese",
         23
       ],
       [
-        "Swahili",
-        14
+        "Thai",
+        15
       ],
       [
-        "Thai",
+        "Swahili",
         14
       ],
       [
@@ -25903,7 +26123,7 @@
     "countries": [
       [
         "GB",
-        179
+        183
       ],
       [
         "JP",
@@ -25938,16 +26158,16 @@
         38
       ],
       [
+        "NL",
+        27
+      ],
+      [
         "China",
         27
       ],
       [
-        "NL",
-        24
-      ],
-      [
         "CN",
-        24
+        25
       ],
       [
         "PT",
@@ -25974,11 +26194,11 @@
         16
       ],
       [
-        "KE",
-        14
+        "TH",
+        15
       ],
       [
-        "TH",
+        "KE",
         14
       ],
       [
@@ -26220,6 +26440,10 @@
         5
       ],
       [
+        "生物通",
+        4
+      ],
+      [
         "environment coastal & offshore",
         4
       ],
@@ -26292,10 +26516,6 @@
         4
       ],
       [
-        "生物通",
-        3
-      ],
-      [
         "gzstv.com",
         3
       ],
@@ -26347,23 +26567,23 @@
     "themes": [
       [
         "General seagrass news",
-        790
+        795
       ],
       [
         "Restoration",
-        80
+        81
       ],
       [
         "Conservation & policy",
-        70
+        71
       ],
       [
         "Science & discovery",
-        58
+        59
       ],
       [
         "Development & infrastructure",
-        48
+        50
       ],
       [
         "Wildlife & biodiversity",
@@ -26375,7 +26595,7 @@
       ],
       [
         "Community & culture",
-        18
+        19
       ],
       [
         "Pollution & water quality",
@@ -26393,7 +26613,7 @@
     "discovery_sources": [
       [
         "Google News RSS",
-        750
+        759
       ],
       [
         "GDELT",
