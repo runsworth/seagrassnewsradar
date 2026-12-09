@@ -1,10 +1,229 @@
 {
-  "generated_at": "2026-12-08T17:09:50.601564+00:00",
+  "generated_at": "2026-12-09T19:25:09.482039+00:00",
   "baseline_complete": true,
-  "article_count": 1076,
-  "new_today": 9,
+  "article_count": 1086,
+  "new_today": 10,
   "lookback_days_this_run": 4,
   "articles": [
+    {
+      "id": "31150e8608664bdbd5",
+      "title": "NIOZ Researcher Wins Grant to Study How Seagrass Meadows Fight Disease - eco magazine",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPYzRUMnVCZ2hCUlRIUFhnTkdYY3ZkMVdDdmZxa1MwNEVVM2ZVSVM2b3ZTMXFaWE0yUVpRV0FlOW83VGQ0ZW5UNjRKdVp2UEc4SE8wLUk3QU5kVGd0bVZ5YURNQU94cXg0Q2R4NEgyWks5N1U4SHNXSE13Mzd0TGhYeWNFNm50WmUzYWx0VmJicmpxTmZSR3pHdEZCUWhJYVRPbUFIb0ZXOXYzcGFK?oc=5",
+      "outlet": "eco magazine",
+      "domain": "news.google.com",
+      "published_at": "2026-12-09T15:31:24+00:00",
+      "language": "English",
+      "source_country": "GB",
+      "image": "",
+      "description": "NIOZ Researcher Wins Grant to Study How Seagrass Meadows Fight Disease eco magazine",
+      "themes": [
+        "Science & discovery"
+      ],
+      "taxa": [],
+      "relevance": 12,
+      "discovery_sources": [
+        "Google News RSS"
+      ],
+      "search_route": "Google News English (GB)",
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09",
+      "baseline": false
+    },
+    {
+      "id": "20d295082857fc97e0",
+      "title": "Marine biologists flew drones over Koh Libong to study the last 50 dugongs in Thailand. Then the maps showed what had killed the seagrass - A-Z Animals",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPMVc3ajlRdmF1eTROVnNNby1XMi1tWTM1T2NhU2JOa0tubTBHOVJSdDlIbUtndlRhZ2JFSGZFWkg0UVhTcE1naE9RQnRjNzV6RExsam44M096YnVqcVZ6LTRKdy04Ulo5cElxSFpzejBNcXc0aXl5N1RfS1ZYblRSRkFROXJnal96VElYMy16WHVnaDJXVDZkRzYwYld5NHhCQjh0N1hDVkROOG9hMzlzcEcxZzdzSXBBWkp0cHpaTjRNbk1GdDlzdVh4ZDJpSkFIYnRTUl8xekd0NzUxYl9EQlRvRTBtQTFoYkZ2cTdPZTJYUzJkZ2dmN1VR?oc=5",
+      "outlet": "A-Z Animals",
+      "domain": "news.google.com",
+      "published_at": "2026-12-09T14:38:00+00:00",
+      "language": "English",
+      "source_country": "GB",
+      "image": "",
+      "description": "Marine biologists flew drones over Koh Libong to study the last 50 dugongs in Thailand. Then the maps showed what had killed the seagrass A-Z Animals",
+      "themes": [
+        "Wildlife & biodiversity",
+        "Science & discovery"
+      ],
+      "taxa": [],
+      "relevance": 6,
+      "discovery_sources": [
+        "Google News RSS"
+      ],
+      "search_route": "Google News English (GB)",
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09",
+      "baseline": false
+    },
+    {
+      "id": "11aaf1003a00675198",
+      "title": "VIMS Uses Sonar Cameras to Track Fish Response to Eelgrass Restoration in Burtons Bay - eco magazine",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNQm1nMnVCUnNjSTk0NGNjakVZWGJGSUhDTkFKWGdRU2tzdVlSZWhJTXROSDNxaU5NUHdnamxwWllxb0VOaTFJWHNVeXVDb05xeTY3MzhWSy0tb2ZJSzFPNVhEQkcwWEdZQXM4c3BMUnQ5Qkw2bnN3ZFliald0eTJqLXlrOEs4U2dIS05HN3d0T3NuTFNlS0ltRGN5RFdkM3RRSGZ0MHgybHNFUFJOZFJHYlBObktTb2dTb2JTSUpQUUY1MkoyRVdBV1ZhN3Y1NjhVdU1F?oc=5",
+      "outlet": "eco magazine",
+      "domain": "news.google.com",
+      "published_at": "2026-12-09T14:25:36+00:00",
+      "language": "English",
+      "source_country": "GB",
+      "image": "",
+      "description": "VIMS Uses Sonar Cameras to Track Fish Response to Eelgrass Restoration in Burtons Bay eco magazine",
+      "themes": [
+        "Restoration",
+        "Wildlife & biodiversity"
+      ],
+      "taxa": [],
+      "relevance": 6,
+      "discovery_sources": [
+        "Google News RSS"
+      ],
+      "search_route": "Google News English (GB)",
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09",
+      "baseline": false
+    },
+    {
+      "id": "e26160ec4a7a00d272",
+      "title": "Kerry Seagrass Survey Calls for Wildlife-Friendly Moorings - Afloat",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZExlMEd0T0pFdmZ1YWhmVXBoUW40TGowbmYzbU11Y0tsSjhCN0w0S0s1VnRIS0pMR05WMG9xU0lFbWRBWlNGZXBVMzQ1aUM5a0hoQzdTeXBRdEJMa093cXlXM21XYWkxclJ2bkZBT1dDVmVUa19PQVg4VEdzME5hWEh2YzNoWjY5aXcwUlVXZ0NtNURuQVFqbzRnQzNjRHRFcll2RW5rejhtdHNhVE05U0NLaC1DTlNuelh0VXpCbEMtRzQ?oc=5",
+      "outlet": "Afloat",
+      "domain": "news.google.com",
+      "published_at": "2026-12-09T11:55:53+00:00",
+      "language": "English",
+      "source_country": "GB",
+      "image": "",
+      "description": "Kerry Seagrass Survey Calls for Wildlife-Friendly Moorings Afloat",
+      "themes": [
+        "Wildlife & biodiversity",
+        "Science & discovery"
+      ],
+      "taxa": [],
+      "relevance": 6,
+      "discovery_sources": [
+        "Google News RSS"
+      ],
+      "search_route": "Google News English (GB)",
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09",
+      "baseline": false
+    },
+    {
+      "id": "3cd6a9fe9f9483f17d",
+      "title": "RAMOGE guide charts new dangers for Mediterranean seagrass - Monaco Life",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQVTEydXNlaURydjkzdkxYUkFDWENsUG9sUWF2WnVtMk9reWRRU0VJLTVEeGVESmR4QXhHZVF1blVNZWxBZHpqTjhraFJzRUZuRWJqeXR3bF9XTzB5SW1pbVhZdGFOU0JQRlZmZm5xRkFkaWM2MHlaZjlmemhqWjkxdTdMX3IzYklmRUE?oc=5",
+      "outlet": "Monaco Life",
+      "domain": "news.google.com",
+      "published_at": "2026-12-09T10:53:22+00:00",
+      "language": "English",
+      "source_country": "GB",
+      "image": "",
+      "description": "RAMOGE guide charts new dangers for Mediterranean seagrass Monaco Life",
+      "themes": [
+        "General seagrass news"
+      ],
+      "taxa": [],
+      "relevance": 6,
+      "discovery_sources": [
+        "Google News RSS"
+      ],
+      "search_route": "Google News English (GB)",
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09",
+      "baseline": false
+    },
+    {
+      "id": "32dff97cae7a9bbf57",
+      "title": "江田島でアマモの藻場復活へ 大柿高校の生徒ら育苗ポット作り 来春干潟に移植 - 中国新聞デジタル",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE05SjRTNDA5V1Z2Qmxqbk8ycVExRC1lRmFhZEdwd3VLYkFfbUVoQkgzRm9Hd0JibGZTaWFwcjJpT2RfeVNkNmlwZVBFS0djeDlER3RhS05fSkFVdw?oc=5",
+      "outlet": "中国新聞デジタル",
+      "domain": "news.google.com",
+      "published_at": "2026-12-09T05:30:42+00:00",
+      "language": "Japanese",
+      "source_country": "JP",
+      "image": "",
+      "description": "江田島でアマモの藻場復活へ 大柿高校の生徒ら育苗ポット作り 来春干潟に移植 中国新聞デジタル",
+      "themes": [
+        "General seagrass news"
+      ],
+      "taxa": [],
+      "relevance": 6,
+      "discovery_sources": [
+        "Google News RSS"
+      ],
+      "search_route": "Google News Japanese (JP)",
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09",
+      "baseline": false
+    },
+    {
+      "id": "4c7bb4ae11752aed1b",
+      "title": "Wortels en zeegras: Groningse onderzoekers ontvangen Biodiversa+-financiering voor ecosysteemherstel - Rijksuniversiteit Groningen",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5yNWJQZGNXd2NiNUQ5OFhycV8tdy1oUFlJaXppNTlWT0libHExN21WRkkteGFpNHNfMjBLZXUyYUlnOHdmOFNpckU5SG1USUhpYXphS2xkUEtvNV9VMkZnQzA4OHVaNlhZWFI0dA?oc=5",
+      "outlet": "Rijksuniversiteit Groningen",
+      "domain": "news.google.com",
+      "published_at": "2026-12-09T00:48:13+00:00",
+      "language": "Dutch",
+      "source_country": "NL",
+      "image": "",
+      "description": "Wortels en zeegras: Groningse onderzoekers ontvangen Biodiversa+-financiering voor ecosysteemherstel Rijksuniversiteit Groningen",
+      "themes": [
+        "General seagrass news"
+      ],
+      "taxa": [],
+      "relevance": 6,
+      "discovery_sources": [
+        "Google News RSS"
+      ],
+      "search_route": "Google News Dutch (NL)",
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09",
+      "baseline": false
+    },
+    {
+      "id": "6b821ca660c8fbdd04",
+      "title": "アマモ。 - 選挙ドットコム",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE00ZlNHX2JibEJ4TDBXVkhzeHhFYjlhSmRaNGF3SE5HMW1Lc3JkRmotaVBsMmhCOWpyakVPTVZaR25VTjZKQnRFRElrZFNCdVhLaTU4cFB5R1Q1VndlOE13?oc=5",
+      "outlet": "選挙ドットコム",
+      "domain": "news.google.com",
+      "published_at": "2026-12-08T23:03:29+00:00",
+      "language": "Japanese",
+      "source_country": "JP",
+      "image": "",
+      "description": "アマモ。 選挙ドットコム",
+      "themes": [
+        "General seagrass news"
+      ],
+      "taxa": [],
+      "relevance": 6,
+      "discovery_sources": [
+        "Google News RSS"
+      ],
+      "search_route": "Google News Japanese (JP)",
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09",
+      "baseline": false
+    },
+    {
+      "id": "a32cfab12dfecc473b",
+      "title": "みらい建設など、アマモ育成に規格外瓦 港湾の環境保全実証 - 日刊工業新聞",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9lZkM2WERQek93Rm1YY1FkaTZBX1BZdUp6TFVXTG1Idi1XRGZ1R3ZuMEkzM0JCTXJpcjJHeHFMUE82M1U4NVNlcVBSM19BVkZtd1pwNlJYSmQ?oc=5",
+      "outlet": "日刊工業新聞",
+      "domain": "news.google.com",
+      "published_at": "2026-12-08T20:00:00+00:00",
+      "language": "Japanese",
+      "source_country": "JP",
+      "image": "",
+      "description": "みらい建設など、アマモ育成に規格外瓦 港湾の環境保全実証 日刊工業新聞",
+      "themes": [
+        "General seagrass news"
+      ],
+      "taxa": [],
+      "relevance": 6,
+      "discovery_sources": [
+        "Google News RSS"
+      ],
+      "search_route": "Google News Japanese (JP)",
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09",
+      "baseline": false
+    },
     {
       "id": "3a6148f61368aa6c00",
       "title": "Snorkelling citizen scientists discover Kerry seagrass meadows the size of 76 GAA pitches - The Irish Times",
@@ -27,7 +246,7 @@
       ],
       "search_route": "Google News English (GB)",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-09",
       "baseline": false
     },
     {
@@ -51,7 +270,7 @@
       ],
       "search_route": "Google News Dutch (NL)",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-09",
       "baseline": false
     },
     {
@@ -75,7 +294,7 @@
       ],
       "search_route": "Google News Dutch (NL)",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-09",
       "baseline": false
     },
     {
@@ -99,7 +318,7 @@
       ],
       "search_route": "Google News English (GB)",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-09",
       "baseline": false
     },
     {
@@ -125,7 +344,7 @@
       ],
       "search_route": "Google News Chinese (CN)",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-09",
       "baseline": false
     },
     {
@@ -149,7 +368,7 @@
       ],
       "search_route": "Google News English (GB)",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-09",
       "baseline": false
     },
     {
@@ -174,7 +393,7 @@
       ],
       "search_route": "Google News English (GB)",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-09",
       "baseline": false
     },
     {
@@ -198,7 +417,7 @@
       ],
       "search_route": "Google News Dutch (NL)",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-09",
       "baseline": false
     },
     {
@@ -222,7 +441,7 @@
       ],
       "search_route": "Google News Thai (TH)",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-09",
       "baseline": false
     },
     {
@@ -247,7 +466,7 @@
       ],
       "search_route": "Google News Portuguese (PT)",
       "first_seen": "2026-12-07",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-09",
       "baseline": false
     },
     {
@@ -271,7 +490,7 @@
       ],
       "search_route": "Google News Dutch (NL)",
       "first_seen": "2026-12-07",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-09",
       "baseline": false
     },
     {
@@ -296,7 +515,7 @@
       ],
       "search_route": "Google News German (DE)",
       "first_seen": "2026-12-07",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-09",
       "baseline": false
     },
     {
@@ -346,7 +565,7 @@
       ],
       "search_route": "Google News Portuguese (PT)",
       "first_seen": "2026-12-07",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-09",
       "baseline": false
     },
     {
@@ -370,7 +589,7 @@
       ],
       "search_route": "Google News Portuguese (PT)",
       "first_seen": "2026-12-07",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-09",
       "baseline": false
     },
     {
@@ -394,7 +613,7 @@
       ],
       "search_route": "Google News Portuguese (PT)",
       "first_seen": "2026-12-07",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-09",
       "baseline": false
     },
     {
@@ -422,6 +641,30 @@
       "baseline": false
     },
     {
+      "id": "2555dac09cbd35c73c",
+      "title": "Rias de Alvor e Formosa, Guadiana e Sapal de Castro Marim vão recuperar pradarias marinhas - Sul Informação",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOT3duSjVvTEVON0ZFXzU1ZkVlYjhtbUNoMjJiaS1oX2NfQTFGdkltelJBREhLUTJRaDNPYTdnNE9qNEM0Nzg3WndmeTBrX3pyV3pMbXptN255dWhzZXJRMExjSG1SVC1hRXFaeFBibUpneDEzb3ljdGY5Qk9veC1VTTVDdE5ydUZQcndfWk53SU15eC1YS1U0MERlMEp3d2J4RldfdV95ZzRDYTBfdHVQNkNWclpXRTlIVUJubEJDVnpETEtoR3c?oc=5",
+      "outlet": "Sul Informação",
+      "domain": "news.google.com",
+      "published_at": "2026-12-07T02:00:00+00:00",
+      "language": "Portuguese",
+      "source_country": "PT",
+      "image": "",
+      "description": "Rias de Alvor e Formosa, Guadiana e Sapal de Castro Marim vão recuperar pradarias marinhas Sul Informação",
+      "themes": [
+        "General seagrass news"
+      ],
+      "taxa": [],
+      "relevance": 6,
+      "discovery_sources": [
+        "Google News RSS"
+      ],
+      "search_route": "Google News Portuguese (PT)",
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09",
+      "baseline": false
+    },
+    {
       "id": "24a882d53c34419400",
       "title": "Estuários do Minho e do Lima abrangidos por investimento de dois milhões de euros no restauro de pradarias marinhas - O Vilaverdense",
       "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNelJMbjdIdVY4TlR3ejJrRnNMUThROC15Mzdma0NMSG1TanNoczI5ckQ2R0pTeEhMOGI5LUlETEtLNkdUMDlsOHJpU0x3Yk95R012MldSZTY0WUZscVVKVTFKQ2kyNzVwVmc3emllX2dKUVBZSkp2QUFIMmgtNFJjbW52M2JsVXhJYTZfOHhYUWI3MGRfZXNnZHNzS25HakE2NkxPMzZLWFNmYXZpWWRrLWVLYUxJMjN1aVFWQ3pwbFZQX3h0blVCbURZVUE1aUNNOEY0ZDRLR3E?oc=5",
@@ -442,7 +685,7 @@
       ],
       "search_route": "Google News Portuguese (PT)",
       "first_seen": "2026-12-07",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-09",
       "baseline": false
     },
     {
@@ -466,7 +709,7 @@
       ],
       "search_route": "Google News Portuguese (PT)",
       "first_seen": "2026-12-07",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-09",
       "baseline": false
     },
     {
@@ -490,7 +733,7 @@
       ],
       "search_route": "Google News Japanese (JP)",
       "first_seen": "2026-12-07",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-09",
       "baseline": false
     },
     {
@@ -514,7 +757,7 @@
       ],
       "search_route": "Google News German (DE)",
       "first_seen": "2026-12-07",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-09",
       "baseline": false
     },
     {
@@ -4941,7 +5184,7 @@
       ],
       "search_route": "Google News Japanese (JP)",
       "first_seen": "2026-11-11",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-09",
       "baseline": false
     },
     {
@@ -12562,7 +12805,7 @@
       ],
       "search_route": "Google News English (GB)",
       "first_seen": "2026-09-30",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-09",
       "baseline": false
     },
     {
@@ -26029,7 +26272,7 @@
     "languages": [
       [
         "English",
-        383
+        388
       ],
       [
         "Indonesian",
@@ -26037,7 +26280,7 @@
       ],
       [
         "Japanese",
-        80
+        83
       ],
       [
         "German",
@@ -26065,11 +26308,11 @@
       ],
       [
         "Dutch",
-        27
+        28
       ],
       [
         "Portuguese",
-        23
+        24
       ],
       [
         "Thai",
@@ -26123,11 +26366,11 @@
     "countries": [
       [
         "GB",
-        183
+        188
       ],
       [
         "JP",
-        80
+        83
       ],
       [
         "DE",
@@ -26159,7 +26402,7 @@
       ],
       [
         "NL",
-        27
+        28
       ],
       [
         "China",
@@ -26171,7 +26414,7 @@
       ],
       [
         "PT",
-        21
+        22
       ],
       [
         "ES",
@@ -26567,11 +26810,11 @@
     "themes": [
       [
         "General seagrass news",
-        795
+        801
       ],
       [
         "Restoration",
-        81
+        82
       ],
       [
         "Conservation & policy",
@@ -26579,7 +26822,7 @@
       ],
       [
         "Science & discovery",
-        59
+        62
       ],
       [
         "Development & infrastructure",
@@ -26587,7 +26830,7 @@
       ],
       [
         "Wildlife & biodiversity",
-        42
+        45
       ],
       [
         "Climate & heat",
@@ -26613,7 +26856,7 @@
     "discovery_sources": [
       [
         "Google News RSS",
-        759
+        769
       ],
       [
         "GDELT",
