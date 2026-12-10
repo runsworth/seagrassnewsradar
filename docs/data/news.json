@@ -1,10 +1,130 @@
 {
-  "generated_at": "2026-12-09T19:25:09.482039+00:00",
+  "generated_at": "2026-12-10T21:19:37.150637+00:00",
   "baseline_complete": true,
-  "article_count": 1086,
-  "new_today": 10,
+  "article_count": 1091,
+  "new_today": 5,
   "lookback_days_this_run": 4,
   "articles": [
+    {
+      "id": "034d52b6801cf5fe3b",
+      "title": "Scientists deploy $1.1 million to bring Florida’s vanishing seagrass back to life - FOX 13 Tampa Bay",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxORWhoZ3JSQUpkZ24xa0JoSVdjRmpSZVZRVnVQcEZpRWRXS0ZtbERZdGFobF9YZjdCWkxTM3hTMjY4VFRWQzJDaHcwZ0ZOS1JoQlNEdjhJRWVFRWV6c3RFUXpjU2xqRmt3RG5Ocm94eHlkbllxcUt2MnlkbUZqM19EekpMZ2k1cG5NelVJVkI0cWNhZEVoRlhqc3Nxc0Myd3ZPQnY5aWZCSdIBrAFBVV95cUxNT3hKVFhvX202VEZ2ZWMxaVk5Y0FaVHhadlpqUkV0ZVpMWGVmOS1EUkJmdExIWEk2TUp6Y25RRnJQQndDZmN2S3NaQmYwQlMwMEdLNXRiSnMwMDVxNzZhSFdSTFJ2VnJ5cGxLQmt5Z1pRR1FHbHhyZVJGZ3RRLTVnaGlkU3RmclhWdHpQd1lYcU95S3RhXzA3Z3ktd3E3U19tTTlPbjJXRzZROE1t?oc=5",
+      "outlet": "FOX 13 Tampa Bay",
+      "domain": "news.google.com",
+      "published_at": "2026-12-10T20:48:41+00:00",
+      "language": "English",
+      "source_country": "GB",
+      "image": "",
+      "description": "Scientists deploy $1.1 million to bring Florida’s vanishing seagrass back to life FOX 13 Tampa Bay",
+      "themes": [
+        "Science & discovery"
+      ],
+      "taxa": [],
+      "relevance": 6,
+      "discovery_sources": [
+        "Google News RSS"
+      ],
+      "search_route": "Google News English (GB)",
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "baseline": false
+    },
+    {
+      "id": "2b459b4cb8f5237c6c",
+      "title": "MOTE Marine awards $1.1 million to help restore Florida’s disappearing seagrass - WFLA",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNYjhfUlI0eDBQa3Z3QnFOWTlBd1BBOC1qaUZRQjRaZU9VaGNDMzBqbFlnVEJVeXR2TXhvdlNXRmlGUUpYOHEwaDNDOTZzelRkbnZLTHpfY3B6aUpDb1JETkVxWTBCU1A3aXdiMHBWREt0TmRIa21PZTN3cG9WN0gzeXl2ZHYyS0pmMGlBSUJkbHV1ek5ZalRkNU9QYXRVNVBZMEFaOVZGSGdkSE9peWJMWGZGTVc?oc=5",
+      "outlet": "WFLA",
+      "domain": "news.google.com",
+      "published_at": "2026-12-10T20:02:00+00:00",
+      "language": "English",
+      "source_country": "GB",
+      "image": "",
+      "description": "MOTE Marine awards $1.1 million to help restore Florida’s disappearing seagrass WFLA",
+      "themes": [
+        "Restoration"
+      ],
+      "taxa": [],
+      "relevance": 6,
+      "discovery_sources": [
+        "Google News RSS"
+      ],
+      "search_route": "Google News English (GB)",
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "baseline": false
+    },
+    {
+      "id": "1b136571dfbb0e790b",
+      "title": "Mote awards more than $1.1M to 10 seagrass restoration projects - ABC7 WWSB",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNR21IU1J6aFJZQ3ptTXE5ZV9Lb3FEQ1ZaMFFablFPQml3WWNvVnZYSE92U29yd09XVllkMVFTcTdfRTZfV1VwOUpyTW1YMUNmc1plMzlGeGhxdnE1VmFsMi1lTDRuRUFmVy11RHh3bHF1OWJROThObGNONU9qTFdZX0pyOWRSenVUZmI3MTRrbEpYa3JIMEx5VGZFN1h0cDU1NlloTEJn?oc=5",
+      "outlet": "ABC7 WWSB",
+      "domain": "news.google.com",
+      "published_at": "2026-12-10T15:03:00+00:00",
+      "language": "English",
+      "source_country": "GB",
+      "image": "",
+      "description": "Mote awards more than $1.1M to 10 seagrass restoration projects ABC7 WWSB",
+      "themes": [
+        "Restoration"
+      ],
+      "taxa": [],
+      "relevance": 6,
+      "discovery_sources": [
+        "Google News RSS"
+      ],
+      "search_route": "Google News English (GB)",
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "baseline": false
+    },
+    {
+      "id": "75fd8889bd9adef9f4",
+      "title": "Padang Lamun Maluku Jadi Target Karbon Biru, Gubernur Minta Hak Masyarakat Pesisir Dijamin - spektrumonline.com",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOSjJiVXFoQVE4UTFpT3BEUHFhWjFNMm4tNkR5NEdjVnZleHJCV1BRSFNCZ3c3ZFpuS1ktNEtiNk9NTDdKcnB6ZGtYS0FmeU1Hek1VMkp3aGZXUC1lcTNPcjNlNjhoNjFnN0ZidXIxdFpwUXctZU9ocFkxMjFtNEhWVjA0V1RPWEJ3eTBoU05wbDhPeWswVWhzTmFnWENUUmxkZjZZUzJoZHNOVGJFcDNWcU5NUlU4N1lG?oc=5",
+      "outlet": "spektrumonline.com",
+      "domain": "news.google.com",
+      "published_at": "2026-12-10T10:57:29+00:00",
+      "language": "Indonesian",
+      "source_country": "ID",
+      "image": "",
+      "description": "Padang Lamun Maluku Jadi Target Karbon Biru, Gubernur Minta Hak Masyarakat Pesisir Dijamin spektrumonline.com",
+      "themes": [
+        "General seagrass news"
+      ],
+      "taxa": [],
+      "relevance": 12,
+      "discovery_sources": [
+        "Google News RSS"
+      ],
+      "search_route": "Google News Indonesian (ID)",
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "baseline": false
+    },
+    {
+      "id": "40e3fafc5bd19c5d30",
+      "title": "Deze Nederlander haalde de prestigieuze klimaatlijst van Time met het zaaien van zeegras - MT/Sprout",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQYWEyYXljMlIzcGNlUldWOWlncDNhX2FhdU16R3NqdXhrb2tqOUkzMVVSQktYUURTOVBJeUk2Y2NReHM1U1REaGxpcnZhRFNMaUE1MGpEMFZxa09tckZoZl9mRnoxbG95U1BHRTlXUlFpWVlhaW5zQWlMYXBrSWd1aXhFM3NhRlNMYjE3Wk5NbjhMQTFMZTZzNTNQRDh5elpyamc?oc=5",
+      "outlet": "MT/Sprout",
+      "domain": "news.google.com",
+      "published_at": "2026-12-10T05:39:19+00:00",
+      "language": "Dutch",
+      "source_country": "NL",
+      "image": "",
+      "description": "Deze Nederlander haalde de prestigieuze klimaatlijst van Time met het zaaien van zeegras MT/Sprout",
+      "themes": [
+        "Climate & heat"
+      ],
+      "taxa": [],
+      "relevance": 6,
+      "discovery_sources": [
+        "Google News RSS"
+      ],
+      "search_route": "Google News Dutch (NL)",
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "baseline": false
+    },
     {
       "id": "31150e8608664bdbd5",
       "title": "NIOZ Researcher Wins Grant to Study How Seagrass Meadows Fight Disease - eco magazine",
@@ -26,7 +146,7 @@
       ],
       "search_route": "Google News English (GB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "baseline": false
     },
     {
@@ -51,7 +171,7 @@
       ],
       "search_route": "Google News English (GB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "baseline": false
     },
     {
@@ -76,7 +196,7 @@
       ],
       "search_route": "Google News English (GB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "baseline": false
     },
     {
@@ -125,7 +245,7 @@
       ],
       "search_route": "Google News English (GB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "baseline": false
     },
     {
@@ -149,7 +269,7 @@
       ],
       "search_route": "Google News Japanese (JP)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "baseline": false
     },
     {
@@ -173,7 +293,7 @@
       ],
       "search_route": "Google News Dutch (NL)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "baseline": false
     },
     {
@@ -197,7 +317,7 @@
       ],
       "search_route": "Google News Japanese (JP)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "baseline": false
     },
     {
@@ -221,7 +341,7 @@
       ],
       "search_route": "Google News Japanese (JP)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "baseline": false
     },
     {
@@ -270,7 +390,7 @@
       ],
       "search_route": "Google News Dutch (NL)",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "baseline": false
     },
     {
@@ -294,7 +414,7 @@
       ],
       "search_route": "Google News Dutch (NL)",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "baseline": false
     },
     {
@@ -318,7 +438,7 @@
       ],
       "search_route": "Google News English (GB)",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "baseline": false
     },
     {
@@ -344,7 +464,7 @@
       ],
       "search_route": "Google News Chinese (CN)",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "baseline": false
     },
     {
@@ -368,7 +488,7 @@
       ],
       "search_route": "Google News English (GB)",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "baseline": false
     },
     {
@@ -393,7 +513,7 @@
       ],
       "search_route": "Google News English (GB)",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "baseline": false
     },
     {
@@ -417,7 +537,7 @@
       ],
       "search_route": "Google News Dutch (NL)",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "baseline": false
     },
     {
@@ -441,7 +561,7 @@
       ],
       "search_route": "Google News Thai (TH)",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "baseline": false
     },
     {
@@ -466,7 +586,7 @@
       ],
       "search_route": "Google News Portuguese (PT)",
       "first_seen": "2026-12-07",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "baseline": false
     },
     {
@@ -490,7 +610,7 @@
       ],
       "search_route": "Google News Dutch (NL)",
       "first_seen": "2026-12-07",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "baseline": false
     },
     {
@@ -515,7 +635,7 @@
       ],
       "search_route": "Google News German (DE)",
       "first_seen": "2026-12-07",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "baseline": false
     },
     {
@@ -565,7 +685,7 @@
       ],
       "search_route": "Google News Portuguese (PT)",
       "first_seen": "2026-12-07",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "baseline": false
     },
     {
@@ -589,7 +709,7 @@
       ],
       "search_route": "Google News Portuguese (PT)",
       "first_seen": "2026-12-07",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "baseline": false
     },
     {
@@ -613,7 +733,7 @@
       ],
       "search_route": "Google News Portuguese (PT)",
       "first_seen": "2026-12-07",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "baseline": false
     },
     {
@@ -661,7 +781,7 @@
       ],
       "search_route": "Google News Portuguese (PT)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "baseline": false
     },
     {
@@ -709,7 +829,7 @@
       ],
       "search_route": "Google News Portuguese (PT)",
       "first_seen": "2026-12-07",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "baseline": false
     },
     {
@@ -733,7 +853,7 @@
       ],
       "search_route": "Google News Japanese (JP)",
       "first_seen": "2026-12-07",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "baseline": false
     },
     {
@@ -757,7 +877,7 @@
       ],
       "search_route": "Google News German (DE)",
       "first_seen": "2026-12-07",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "baseline": false
     },
     {
@@ -902,7 +1022,7 @@
       ],
       "search_route": "Google News Japanese (JP)",
       "first_seen": "2026-12-07",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-10",
       "baseline": false
     },
     {
@@ -5184,7 +5304,7 @@
       ],
       "search_route": "Google News Japanese (JP)",
       "first_seen": "2026-11-11",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "baseline": false
     },
     {
@@ -12805,7 +12925,7 @@
       ],
       "search_route": "Google News English (GB)",
       "first_seen": "2026-09-30",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "baseline": false
     },
     {
@@ -26272,11 +26392,11 @@
     "languages": [
       [
         "English",
-        388
+        391
       ],
       [
         "Indonesian",
-        131
+        132
       ],
       [
         "Japanese",
@@ -26308,7 +26428,7 @@
       ],
       [
         "Dutch",
-        28
+        29
       ],
       [
         "Portuguese",
@@ -26366,7 +26486,7 @@
     "countries": [
       [
         "GB",
-        188
+        191
       ],
       [
         "JP",
@@ -26394,7 +26514,7 @@
       ],
       [
         "ID",
-        61
+        62
       ],
       [
         "Australia",
@@ -26402,7 +26522,7 @@
       ],
       [
         "NL",
-        28
+        29
       ],
       [
         "China",
@@ -26810,11 +26930,11 @@
     "themes": [
       [
         "General seagrass news",
-        801
+        802
       ],
       [
         "Restoration",
-        82
+        84
       ],
       [
         "Conservation & policy",
@@ -26822,7 +26942,7 @@
       ],
       [
         "Science & discovery",
-        62
+        63
       ],
       [
         "Development & infrastructure",
@@ -26834,7 +26954,7 @@
       ],
       [
         "Climate & heat",
-        31
+        32
       ],
       [
         "Community & culture",
@@ -26856,7 +26976,7 @@
     "discovery_sources": [
       [
         "Google News RSS",
-        769
+        774
       ],
       [
         "GDELT",

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T19:25:09.482039+00:00",
+  "generated_at": "2026-12-10T21:19:37.150637+00:00",
   "baseline_mode": false,
   "sources": {
     "gdelt": {
@@ -11,14 +11,11 @@
     },
     "google_news_rss": {
       "name": "Google News RSS",
-      "ok": false,
-      "fetched": 3139,
-      "kept": 34,
-      "feeds": 56,
-      "errors": [
-        "Japanese/JP: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Zostera+marina%22&hl=ja&gl=JP&ceid=",
-        "Chinese/TW: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Zostera+OR+Halophila&hl=zh-TW&gl=TW&ce"
-      ]
+      "ok": true,
+      "fetched": 3149,
+      "kept": 38,
+      "feeds": 58,
+      "errors": []
     }
   },
   "coverage": {
