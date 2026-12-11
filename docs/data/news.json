@@ -1,10 +1,179 @@
 {
-  "generated_at": "2026-12-10T21:19:37.150637+00:00",
+  "generated_at": "2026-12-11T22:23:23.721419+00:00",
   "baseline_complete": true,
-  "article_count": 1091,
-  "new_today": 5,
+  "article_count": 1100,
+  "new_today": 9,
   "lookback_days_this_run": 4,
   "articles": [
+    {
+      "id": "856cd526b7b41c512c",
+      "title": "한국수산자원공단, 부안군 위도 연안에 잘피숲 성공적으로 안착 - 부산일보",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNYURXRUVLbVhsMW5xRzYxNlU1R2puRF9QNTYwMlJBb0lKdGliOTZYWGV4OS03R1BmaThoQUozUXdTUkFIR3FjY2h2a2lLajJRa1FkZzIyc0lNdnN4WTZqNnJUR0lxQk5VRVZ4NEFONHQxRUpwajNYUEQ4NDM4YWVxQV9R?oc=5",
+      "outlet": "부산일보",
+      "domain": "news.google.com",
+      "published_at": "2026-12-11T06:24:36+00:00",
+      "language": "Korean",
+      "source_country": "KR",
+      "image": "",
+      "description": "한국수산자원공단, 부안군 위도 연안에 잘피숲 성공적으로 안착 부산일보",
+      "themes": [
+        "General seagrass news"
+      ],
+      "taxa": [],
+      "relevance": 6,
+      "discovery_sources": [
+        "Google News RSS"
+      ],
+      "search_route": "Google News Korean (KR)",
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "baseline": false
+    },
+    {
+      "id": "b9b1cf812845490b75",
+      "title": "위도 앞바다 ‘잘피숲’ 93.5% 활착…바다숲 복원 청신호 - 데일리안",
+      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQLUEwazNNMjl2NFZFcFZEcW0tdmk2dVhGM09PMTVtOF9CV0xNSVdxUFhubjZ1dVF2a3BoTFZuOWdtZlB4WWkwMnYzRWlRc3JOUldLU3N3MzJsMV9TZkpoWVRCNTdLTE5JUGd2QmhYb2RBWEZmeUk2Tzd6VXVmT21fYVdiczlLVWxPRWFjU1MxTzdIRWRpX0hMcUVlUmVQU2VxVFVXXzVnbTl3NHdnMW1xeXc3VkZqaUl5SEpLenRkZmVOZUQ3c002dFBHcGFuWVRIN2Y3REJVLTdGRng3RnVBR01zanVrSG9vd3JBWlg1S0x1eVR0NEExb0tvLVVmMmlPT3Zn?oc=5",
+      "outlet": "데일리안",
+      "domain": "news.google.com",
+      "published_at": "2026-12-11T04:39:00+00:00",
+      "language": "Korean",
+      "source_country": "KR",
+      "image": "",
+      "description": "위도 앞바다 ‘잘피숲’ 93.5% 활착…바다숲 복원 청신호 데일리안",
+      "themes": [
+        "General seagrass news"
+      ],
+      "taxa": [],
+      "relevance": 6,
+      "discovery_sources": [
+        "Google News RSS"
+      ],
+      "search_route": "Google News Korean (KR)",
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "baseline": false
+    },
+    {
+      "id": "b7fb32ae82a2174b24",
+      "title": "Seegrasflut im Zürichsee: Wer bezahlt die teuren Aufräumaktionen? - Südostschweiz",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZk9rN3I3TlpfYXROb2J3SzZVeWY2TGtLX2VrQnJ0STBLWTdJR0VGbDNNVThScHRsUUMtaThjanhMNEJRUXpoQ3h0Ql9uUENyUG9fdEZlS0tKaGFQeENvbk56c08xNGIwTjZJTDFSU3R0cnl1enpWY1M2U2ZFRl9hUHRzemw5MjhVZ3puUklDS0IyMWdobXo4TmlEUDUyc3Z2VE55TXFJei0tZThaWVE?oc=5",
+      "outlet": "Südostschweiz",
+      "domain": "news.google.com",
+      "published_at": "2026-12-11T04:30:00+00:00",
+      "language": "German",
+      "source_country": "DE",
+      "image": "",
+      "description": "Seegrasflut im Zürichsee: Wer bezahlt die teuren Aufräumaktionen? Südostschweiz",
+      "themes": [
+        "General seagrass news"
+      ],
+      "taxa": [],
+      "relevance": 6,
+      "discovery_sources": [
+        "Google News RSS"
+      ],
+      "search_route": "Google News German (DE)",
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "baseline": false
+    },
+    {
+      "id": "12b5de79f47a417d08",
+      "title": "TVA plans expanded eelgrass treatment at Lake Guntersville in 2027 - rocketcitynow.com",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQaWNSdk4xcWV4Z2MtSl9ZMFNVZFRKWmMzSldiYmdOeV9kMWRGalFxSlE5LXN6TGZkWHhydGh6ckdDc1pXZ09ITGM3aFJBZndBQWtVZU9UZ05CNmJkNEpHRUhqSlR0SHlBa1hYMGt4LXBER1pDVUlfTDhBVXVzVG9kSjF4SVlkVnpFMFJtc3ltNW1pbnc5aGN3OUJSU3UzVVRMLTJPaTNwRldxX203RkpQNGxMTngzcExUUUp5ODlseE83TmRvRnZQcXNseDRuYW9KLW1ENVJEZWNQbnE3c20xRlBB?oc=5",
+      "outlet": "rocketcitynow.com",
+      "domain": "news.google.com",
+      "published_at": "2026-12-11T04:10:57+00:00",
+      "language": "English",
+      "source_country": "GB",
+      "image": "",
+      "description": "TVA plans expanded eelgrass treatment at Lake Guntersville in 2027 rocketcitynow.com",
+      "themes": [
+        "General seagrass news"
+      ],
+      "taxa": [],
+      "relevance": 6,
+      "discovery_sources": [
+        "Google News RSS"
+      ],
+      "search_route": "Google News English (GB)",
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "baseline": false
+    },
+    {
+      "id": "19339e0b95dc5cc08f",
+      "title": "Invasive eelgrass creates challenges for Lake Guntersville - rocketcitynow.com",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQSF9XcFA2MlBPeVl4cC1EaXNCczF6V0VYUFdOT0wxX3RGWFZ4cVA2aUJFSXJ0N2NteGh6R2J3ZDdYS2U2a0FoOUlLWkJHYUZZY1hnNXk0eGxqdzFzNVREYmg4a2x4SnlGQi1nZjFtWjFUQ2NPcm1wRWQ3N0ZJSmo3WTk0MXRxZmtqcmNGRnpPRVpRT0NsZ0xSSklQTlZ1WEVUaVNfbW1DMmEtaXd4MFY3Qk9LdEhtazR1dnBmb1NEZlNHZkZFVHJGSUgxbnZPM3NxZVhSLW5KRGNfRFpWcm04?oc=5",
+      "outlet": "rocketcitynow.com",
+      "domain": "news.google.com",
+      "published_at": "2026-12-11T03:47:02+00:00",
+      "language": "English",
+      "source_country": "GB",
+      "image": "",
+      "description": "Invasive eelgrass creates challenges for Lake Guntersville rocketcitynow.com",
+      "themes": [
+        "General seagrass news"
+      ],
+      "taxa": [],
+      "relevance": 6,
+      "discovery_sources": [
+        "Google News RSS"
+      ],
+      "search_route": "Google News English (GB)",
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "baseline": false
+    },
+    {
+      "id": "3fa304733553b1e9eb",
+      "title": "Saving Florida's seagrass: $1.1M research boost - FOX 13 Tampa Bay",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1UaFZKMGc5bmRPRFl6WXE5SU05MEd1XzlXNUwzN0UwUGtIa2lab1pfN3JVaFBsOWY5emxydkVyME0wUF9WcG5vZEwzNDhSLV9iQ3dxNlJETVJKeXZwM0NjSGZB0gFnQVVfeXFMTlk3Q0hVSkNHYk1UR09lbUg2NUV5blRDWjU1dFFHbE5DNlVkUjZidW54SVhjU0VxSHkwUXdDWDR0R2E3OU5rS1BUQnBTRHBQNzNnelRBRGFOekpEUkFyR3h1MGs3Q0IyUQ?oc=5",
+      "outlet": "FOX 13 Tampa Bay",
+      "domain": "news.google.com",
+      "published_at": "2026-12-10T23:34:29+00:00",
+      "language": "English",
+      "source_country": "GB",
+      "image": "",
+      "description": "Saving Florida's seagrass: $1.1M research boost FOX 13 Tampa Bay",
+      "themes": [
+        "Science & discovery"
+      ],
+      "taxa": [],
+      "relevance": 6,
+      "discovery_sources": [
+        "Google News RSS"
+      ],
+      "search_route": "Google News English (GB)",
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "baseline": false
+    },
+    {
+      "id": "0417555f5ef1f7648f",
+      "title": "Mote Marine awards researchers $1.1M to help restore Florida’s disappearing seagrass - WFLA",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUGhXWEw2RTJuc0k4TWhNN0s5OW52cU1sMktKYXNCaGduSzBoRWNHdWs0SENSVGNTQnlzTmgySmRNWFdBbk5FemVPLVc5NWluYmR2cHBvZnVaWkVSZmJGRnppLThEQzFsbzV5d0ZTd3RKU1ZRdk9xZDNtTjlmVUZwbVllYXR0X041TWg5M2Q4OWpwOG0xWmwzWkszMDFleU1SVDlpTFpaSGdTWUllZUI1TGJ3SWV2dnZOZVg0WllOc1M2bDjSAcgBQVVfeXFMT1lPalRDajB4UTNmcmJKbXQ3NDR2ZGFlMkVGc2h4c2hXdnd2UDhFODZudVg2UUtnWlRqR1ZzOWdHMnVLbWRrZV9mUmhGcXBaTXptZC1uMkY5NnRGSXdWRnl0bjNfZWFVNXEyUGhSdVhHTmpDS1kwZW9DMlNHOWpRVGtheTl4ZUZPNV9oZUVuTmtfclNRa2lEQVp3bjR5djhieTF0MWRXYlVDRjczZ3pNLTA4X3JmRUkyaHlMYWdqd1VqZm9iOFpuakw?oc=5",
+      "outlet": "WFLA",
+      "domain": "news.google.com",
+      "published_at": "2026-12-10T21:33:56+00:00",
+      "language": "English",
+      "source_country": "GB",
+      "image": "",
+      "description": "Mote Marine awards researchers $1.1M to help restore Florida’s disappearing seagrass WFLA",
+      "themes": [
+        "Restoration",
+        "Science & discovery"
+      ],
+      "taxa": [],
+      "relevance": 6,
+      "discovery_sources": [
+        "Google News RSS"
+      ],
+      "search_route": "Google News English (GB)",
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "baseline": false
+    },
     {
       "id": "034d52b6801cf5fe3b",
       "title": "Scientists deploy $1.1 million to bring Florida’s vanishing seagrass back to life - FOX 13 Tampa Bay",
@@ -26,7 +195,7 @@
       ],
       "search_route": "Google News English (GB)",
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "baseline": false
     },
     {
@@ -50,7 +219,31 @@
       ],
       "search_route": "Google News English (GB)",
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
+      "baseline": false
+    },
+    {
+      "id": "8c173bf0e0bfac4b7b",
+      "title": "Mote Marine Laboratory Awards Grants to Ten Seagrass Restoration Projects in Florida - eco magazine",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPRkNrOTk2VU9VcmJxcGR2NG1YNEZEZzJZNi1DV01OMXBVNG01OXpobEZfMXNVc3Z3ZFFzZUg4a3ByQkVGc2NNRE01cFVNb3FkZ0FHcVpjY2ZaRy1rN2dIMFA3RTQwVmV6RUlLWlBFQk5MZ1RsNVUzSG9NeEt1SnM4Mmd2b0RpX0lYYjJ1YTB2QnhWczgxQUdtNjNyTTVhSzhobW4wUTkxZTdhQ0Roa28wM29WSmN1Vm4weDZhOWMwYw?oc=5",
+      "outlet": "eco magazine",
+      "domain": "news.google.com",
+      "published_at": "2026-12-10T15:24:21+00:00",
+      "language": "English",
+      "source_country": "GB",
+      "image": "",
+      "description": "Mote Marine Laboratory Awards Grants to Ten Seagrass Restoration Projects in Florida eco magazine",
+      "themes": [
+        "Restoration"
+      ],
+      "taxa": [],
+      "relevance": 6,
+      "discovery_sources": [
+        "Google News RSS"
+      ],
+      "search_route": "Google News English (GB)",
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
       "baseline": false
     },
     {
@@ -74,7 +267,7 @@
       ],
       "search_route": "Google News English (GB)",
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "baseline": false
     },
     {
@@ -98,7 +291,7 @@
       ],
       "search_route": "Google News Indonesian (ID)",
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "baseline": false
     },
     {
@@ -122,7 +315,7 @@
       ],
       "search_route": "Google News Dutch (NL)",
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "baseline": false
     },
     {
@@ -146,7 +339,7 @@
       ],
       "search_route": "Google News English (GB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "baseline": false
     },
     {
@@ -171,7 +364,7 @@
       ],
       "search_route": "Google News English (GB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "baseline": false
     },
     {
@@ -196,7 +389,7 @@
       ],
       "search_route": "Google News English (GB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "baseline": false
     },
     {
@@ -269,7 +462,7 @@
       ],
       "search_route": "Google News Japanese (JP)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "baseline": false
     },
     {
@@ -293,7 +486,7 @@
       ],
       "search_route": "Google News Dutch (NL)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "baseline": false
     },
     {
@@ -317,7 +510,7 @@
       ],
       "search_route": "Google News Japanese (JP)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "baseline": false
     },
     {
@@ -341,7 +534,7 @@
       ],
       "search_route": "Google News Japanese (JP)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "baseline": false
     },
     {
@@ -390,7 +583,7 @@
       ],
       "search_route": "Google News Dutch (NL)",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "baseline": false
     },
     {
@@ -414,7 +607,7 @@
       ],
       "search_route": "Google News Dutch (NL)",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "baseline": false
     },
     {
@@ -464,7 +657,31 @@
       ],
       "search_route": "Google News Chinese (CN)",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
+      "baseline": false
+    },
+    {
+      "id": "d973e4fa413411bfb9",
+      "title": "수산자원공단, 효성그룹과 잘피숲 보전 활동 - 수산인신문",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1EWHVia29iWjktXzF6ckVmYnJjb0psb1ZYb204VU5FazBYWkhzUklZWnlIUUpWeVRIWEVWSXdiQk5qQy1JRkdmemIxdTBJMTBSZ0ZnMXNzMDRDUEU1QTdDejd1ZVRQekg1VWc?oc=5",
+      "outlet": "수산인신문",
+      "domain": "news.google.com",
+      "published_at": "2026-12-08T08:00:00+00:00",
+      "language": "Korean",
+      "source_country": "KR",
+      "image": "",
+      "description": "수산자원공단, 효성그룹과 잘피숲 보전 활동 수산인신문",
+      "themes": [
+        "General seagrass news"
+      ],
+      "taxa": [],
+      "relevance": 6,
+      "discovery_sources": [
+        "Google News RSS"
+      ],
+      "search_route": "Google News Korean (KR)",
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
       "baseline": false
     },
     {
@@ -513,7 +730,7 @@
       ],
       "search_route": "Google News English (GB)",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "baseline": false
     },
     {
@@ -586,7 +803,7 @@
       ],
       "search_route": "Google News Portuguese (PT)",
       "first_seen": "2026-12-07",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "baseline": false
     },
     {
@@ -610,7 +827,7 @@
       ],
       "search_route": "Google News Dutch (NL)",
       "first_seen": "2026-12-07",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "baseline": false
     },
     {
@@ -635,7 +852,7 @@
       ],
       "search_route": "Google News German (DE)",
       "first_seen": "2026-12-07",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "baseline": false
     },
     {
@@ -685,7 +902,7 @@
       ],
       "search_route": "Google News Portuguese (PT)",
       "first_seen": "2026-12-07",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "baseline": false
     },
     {
@@ -709,7 +926,7 @@
       ],
       "search_route": "Google News Portuguese (PT)",
       "first_seen": "2026-12-07",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "baseline": false
     },
     {
@@ -733,7 +950,7 @@
       ],
       "search_route": "Google News Portuguese (PT)",
       "first_seen": "2026-12-07",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "baseline": false
     },
     {
@@ -781,7 +998,7 @@
       ],
       "search_route": "Google News Portuguese (PT)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "baseline": false
     },
     {
@@ -12925,7 +13142,7 @@
       ],
       "search_route": "Google News English (GB)",
       "first_seen": "2026-09-30",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "baseline": false
     },
     {
@@ -23985,7 +24202,7 @@
       ],
       "search_route": "Google News Korean (KR)",
       "first_seen": "2026-08-23",
-      "last_seen": "2026-09-04",
+      "last_seen": "2026-12-11",
       "baseline": false
     },
     {
@@ -25703,7 +25920,7 @@
       ],
       "search_route": "Google News Japanese (JP)",
       "first_seen": "2026-08-22",
-      "last_seen": "2026-08-22",
+      "last_seen": "2026-12-11",
       "baseline": true
     },
     {
@@ -26392,7 +26609,7 @@
     "languages": [
       [
         "English",
-        391
+        396
       ],
       [
         "Indonesian",
@@ -26404,7 +26621,7 @@
       ],
       [
         "German",
-        77
+        78
       ],
       [
         "Turkish",
@@ -26412,7 +26629,7 @@
       ],
       [
         "Korean",
-        66
+        69
       ],
       [
         "Chinese",
@@ -26486,7 +26703,7 @@
     "countries": [
       [
         "GB",
-        191
+        196
       ],
       [
         "JP",
@@ -26494,7 +26711,7 @@
       ],
       [
         "DE",
-        77
+        78
       ],
       [
         "United States",
@@ -26510,7 +26727,7 @@
       ],
       [
         "KR",
-        66
+        69
       ],
       [
         "ID",
@@ -26807,6 +27024,10 @@
         4
       ],
       [
+        "수산인신문",
+        4
+      ],
+      [
         "environment coastal & offshore",
         4
       ],
@@ -26879,6 +27100,18 @@
         4
       ],
       [
+        "부산일보",
+        3
+      ],
+      [
+        "Südostschweiz",
+        3
+      ],
+      [
+        "eco magazine",
+        3
+      ],
+      [
         "gzstv.com",
         3
       ],
@@ -26909,32 +27142,16 @@
       [
         "yoursun.com",
         3
-      ],
-      [
-        "miragenews.com",
-        3
-      ],
-      [
-        "PR TIMES",
-        3
-      ],
-      [
-        "Haberler",
-        3
-      ],
-      [
-        "jawapos.com",
-        3
       ]
     ],
     "themes": [
       [
         "General seagrass news",
-        802
+        808
       ],
       [
         "Restoration",
-        84
+        86
       ],
       [
         "Conservation & policy",
@@ -26942,7 +27159,7 @@
       ],
       [
         "Science & discovery",
-        63
+        65
       ],
       [
         "Development & infrastructure",
@@ -26976,7 +27193,7 @@
     "discovery_sources": [
       [
         "Google News RSS",
-        774
+        783
       ],
       [
         "GDELT",
