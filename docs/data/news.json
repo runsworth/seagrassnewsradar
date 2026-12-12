@@ -1,10 +1,58 @@
 {
-  "generated_at": "2026-12-11T22:23:23.721419+00:00",
+  "generated_at": "2026-12-12T21:01:26.694613+00:00",
   "baseline_complete": true,
-  "article_count": 1100,
-  "new_today": 9,
+  "article_count": 1102,
+  "new_today": 2,
   "lookback_days_this_run": 4,
   "articles": [
+    {
+      "id": "ec25c6d9c3018fa263",
+      "title": "해달의 게 사냥이 캘리포니아 잘피숲에 미친 영향 - 비건뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5jWW1rbkM1Tnd4b0J4bTAtcnVOSDdlTlJibVowMmpaWllrcGh2eVkwX2NkVXlqbGhveEVBNVRqZlFtUUVRSUZ3MWdCalQ2eGk2Z05tQUVVM0Fjc0RGaXAzTFRGQk16UQ?oc=5",
+      "outlet": "비건뉴스",
+      "domain": "news.google.com",
+      "published_at": "2026-12-12T16:44:43+00:00",
+      "language": "Korean",
+      "source_country": "KR",
+      "image": "",
+      "description": "해달의 게 사냥이 캘리포니아 잘피숲에 미친 영향 비건뉴스",
+      "themes": [
+        "General seagrass news"
+      ],
+      "taxa": [],
+      "relevance": 6,
+      "discovery_sources": [
+        "Google News RSS"
+      ],
+      "search_route": "Google News Korean (KR)",
+      "first_seen": "2026-12-12",
+      "last_seen": "2026-12-12",
+      "baseline": false
+    },
+    {
+      "id": "5010f216f79a2b82fc",
+      "title": "Clumped Eelgrass Planting Boosted Early Shoots, but Not Final Density - Bioengineer.org",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUjNNY1BZTXg0SkdGMmdPZWVlODhwMDVkX2pmU1VqRGNZQzJrdHZPaVNFdERoWWJIMmZpc19CV2Z5dVlOemtWNi1zSUJQS2RxenZBNmUyZ2xyVEJteHdzLVRMSUViakNyMV96SEdObGcyZ24zdVF0UUQ0ZmZDd2xxV0hBNzJCcWoxUTdvRXRIeHRqeTRTMGQ0MQ?oc=5",
+      "outlet": "Bioengineer.org",
+      "domain": "news.google.com",
+      "published_at": "2026-12-12T02:51:13+00:00",
+      "language": "English",
+      "source_country": "GB",
+      "image": "",
+      "description": "Clumped Eelgrass Planting Boosted Early Shoots, but Not Final Density Bioengineer.org",
+      "themes": [
+        "General seagrass news"
+      ],
+      "taxa": [],
+      "relevance": 6,
+      "discovery_sources": [
+        "Google News RSS"
+      ],
+      "search_route": "Google News English (GB)",
+      "first_seen": "2026-12-12",
+      "last_seen": "2026-12-12",
+      "baseline": false
+    },
     {
       "id": "856cd526b7b41c512c",
       "title": "한국수산자원공단, 부안군 위도 연안에 잘피숲 성공적으로 안착 - 부산일보",
@@ -26,7 +74,7 @@
       ],
       "search_route": "Google News Korean (KR)",
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "baseline": false
     },
     {
@@ -50,7 +98,7 @@
       ],
       "search_route": "Google News Korean (KR)",
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "baseline": false
     },
     {
@@ -74,7 +122,7 @@
       ],
       "search_route": "Google News German (DE)",
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "baseline": false
     },
     {
@@ -98,7 +146,7 @@
       ],
       "search_route": "Google News English (GB)",
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "baseline": false
     },
     {
@@ -171,7 +219,7 @@
       ],
       "search_route": "Google News English (GB)",
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "baseline": false
     },
     {
@@ -195,7 +243,7 @@
       ],
       "search_route": "Google News English (GB)",
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "baseline": false
     },
     {
@@ -219,7 +267,7 @@
       ],
       "search_route": "Google News English (GB)",
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "baseline": false
     },
     {
@@ -267,7 +315,7 @@
       ],
       "search_route": "Google News English (GB)",
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "baseline": false
     },
     {
@@ -291,7 +339,7 @@
       ],
       "search_route": "Google News Indonesian (ID)",
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "baseline": false
     },
     {
@@ -315,7 +363,7 @@
       ],
       "search_route": "Google News Dutch (NL)",
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "baseline": false
     },
     {
@@ -339,7 +387,7 @@
       ],
       "search_route": "Google News English (GB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "baseline": false
     },
     {
@@ -364,7 +412,7 @@
       ],
       "search_route": "Google News English (GB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "baseline": false
     },
     {
@@ -462,7 +510,7 @@
       ],
       "search_route": "Google News Japanese (JP)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "baseline": false
     },
     {
@@ -486,7 +534,7 @@
       ],
       "search_route": "Google News Dutch (NL)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "baseline": false
     },
     {
@@ -510,7 +558,7 @@
       ],
       "search_route": "Google News Japanese (JP)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "baseline": false
     },
     {
@@ -534,7 +582,7 @@
       ],
       "search_route": "Google News Japanese (JP)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "baseline": false
     },
     {
@@ -583,7 +631,7 @@
       ],
       "search_route": "Google News Dutch (NL)",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "baseline": false
     },
     {
@@ -607,7 +655,7 @@
       ],
       "search_route": "Google News Dutch (NL)",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "baseline": false
     },
     {
@@ -657,7 +705,7 @@
       ],
       "search_route": "Google News Chinese (CN)",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "baseline": false
     },
     {
@@ -681,7 +729,7 @@
       ],
       "search_route": "Google News Korean (KR)",
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "baseline": false
     },
     {
@@ -730,7 +778,7 @@
       ],
       "search_route": "Google News English (GB)",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "baseline": false
     },
     {
@@ -24106,7 +24154,7 @@
       ],
       "search_route": "Google News English (GB)",
       "first_seen": "2026-08-22",
-      "last_seen": "2026-09-14",
+      "last_seen": "2026-12-12",
       "baseline": true
     },
     {
@@ -24202,7 +24250,7 @@
       ],
       "search_route": "Google News Korean (KR)",
       "first_seen": "2026-08-23",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "baseline": false
     },
     {
@@ -25920,7 +25968,7 @@
       ],
       "search_route": "Google News Japanese (JP)",
       "first_seen": "2026-08-22",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "baseline": true
     },
     {
@@ -26609,7 +26657,7 @@
     "languages": [
       [
         "English",
-        396
+        397
       ],
       [
         "Indonesian",
@@ -26629,7 +26677,7 @@
       ],
       [
         "Korean",
-        69
+        70
       ],
       [
         "Chinese",
@@ -26703,7 +26751,7 @@
     "countries": [
       [
         "GB",
-        196
+        197
       ],
       [
         "JP",
@@ -26727,7 +26775,7 @@
       ],
       [
         "KR",
-        69
+        70
       ],
       [
         "ID",
@@ -26953,7 +27001,7 @@
       ],
       [
         "Bioengineer.org",
-        16
+        17
       ],
       [
         "Yahoo!ニュース",
@@ -27012,6 +27060,10 @@
         6
       ],
       [
+        "비건뉴스",
+        5
+      ],
+      [
         "163.com",
         5
       ],
@@ -27049,10 +27101,6 @@
       ],
       [
         "Palawan News",
-        4
-      ],
-      [
-        "비건뉴스",
         4
       ],
       [
@@ -27147,7 +27195,7 @@
     "themes": [
       [
         "General seagrass news",
-        808
+        810
       ],
       [
         "Restoration",
@@ -27193,7 +27241,7 @@
     "discovery_sources": [
       [
         "Google News RSS",
-        783
+        785
       ],
       [
         "GDELT",
