@@ -1,10 +1,34 @@
 {
-  "generated_at": "2026-12-12T21:01:26.694613+00:00",
+  "generated_at": "2026-12-13T20:20:13.134151+00:00",
   "baseline_complete": true,
-  "article_count": 1102,
-  "new_today": 2,
+  "article_count": 1105,
+  "new_today": 3,
   "lookback_days_this_run": 4,
   "articles": [
+    {
+      "id": "9dfeea500bd67399e5",
+      "title": "부안 위도에 잘피숲 10만주 이식…생존율 93.5% 달성 - 신아일보",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5vUWNGckpkZ2E1NF9iRkRkSFpNWmdqWUY1WVpNeTFQUDJVLUppMFF1dVRKV253QUJXLTdRcDZ1cmRzMGprUVVjWWpQc19McWdNb1dKRmppNi1rQmRDNDlSaURjNUlROG14NHZ0OW1uYTk?oc=5",
+      "outlet": "신아일보",
+      "domain": "news.google.com",
+      "published_at": "2026-12-13T00:41:18+00:00",
+      "language": "Korean",
+      "source_country": "KR",
+      "image": "",
+      "description": "부안 위도에 잘피숲 10만주 이식…생존율 93.5% 달성 신아일보",
+      "themes": [
+        "General seagrass news"
+      ],
+      "taxa": [],
+      "relevance": 6,
+      "discovery_sources": [
+        "Google News RSS"
+      ],
+      "search_route": "Google News Korean (KR)",
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-13",
+      "baseline": false
+    },
     {
       "id": "ec25c6d9c3018fa263",
       "title": "해달의 게 사냥이 캘리포니아 잘피숲에 미친 영향 - 비건뉴스",
@@ -26,7 +50,7 @@
       ],
       "search_route": "Google News Korean (KR)",
       "first_seen": "2026-12-12",
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-13",
       "baseline": false
     },
     {
@@ -74,7 +98,7 @@
       ],
       "search_route": "Google News Korean (KR)",
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-13",
       "baseline": false
     },
     {
@@ -98,7 +122,7 @@
       ],
       "search_route": "Google News Korean (KR)",
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-13",
       "baseline": false
     },
     {
@@ -174,6 +198,30 @@
       "baseline": false
     },
     {
+      "id": "02844e17367fabbc9c",
+      "title": "한국수산자원공단, 부안군 위도에 잘피 10만주 성공적 안착 - 경남포스트",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBiby1pbDhmOElNY3hWa0U5X252ejFDX29tWmNtNjNKRHFXanBLSHJLQUF3UHQ3clQ3cFpHVkNta0hFaWwyeWpTTmw3WXdmVzVz?oc=5",
+      "outlet": "경남포스트",
+      "domain": "news.google.com",
+      "published_at": "2026-12-11T02:33:00+00:00",
+      "language": "Korean",
+      "source_country": "KR",
+      "image": "",
+      "description": "한국수산자원공단, 부안군 위도에 잘피 10만주 성공적 안착 경남포스트",
+      "themes": [
+        "General seagrass news"
+      ],
+      "taxa": [],
+      "relevance": 6,
+      "discovery_sources": [
+        "Google News RSS"
+      ],
+      "search_route": "Google News Korean (KR)",
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-13",
+      "baseline": false
+    },
+    {
       "id": "3fa304733553b1e9eb",
       "title": "Saving Florida's seagrass: $1.1M research boost - FOX 13 Tampa Bay",
       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1UaFZKMGc5bmRPRFl6WXE5SU05MEd1XzlXNUwzN0UwUGtIa2lab1pfN3JVaFBsOWY5emxydkVyME0wUF9WcG5vZEwzNDhSLV9iQ3dxNlJETVJKeXZwM0NjSGZB0gFnQVVfeXFMTlk3Q0hVSkNHYk1UR09lbUg2NUV5blRDWjU1dFFHbE5DNlVkUjZidW54SVhjU0VxSHkwUXdDWDR0R2E3OU5rS1BUQnBTRHBQNzNnelRBRGFOekpEUkFyR3h1MGs3Q0IyUQ?oc=5",
@@ -194,7 +242,7 @@
       ],
       "search_route": "Google News English (GB)",
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-13",
       "baseline": false
     },
     {
@@ -219,7 +267,7 @@
       ],
       "search_route": "Google News English (GB)",
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-13",
       "baseline": false
     },
     {
@@ -243,7 +291,7 @@
       ],
       "search_route": "Google News English (GB)",
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-13",
       "baseline": false
     },
     {
@@ -315,7 +363,7 @@
       ],
       "search_route": "Google News English (GB)",
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-13",
       "baseline": false
     },
     {
@@ -339,7 +387,31 @@
       ],
       "search_route": "Google News Indonesian (ID)",
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-13",
+      "baseline": false
+    },
+    {
+      "id": "ee5f51e5fffca81b59",
+      "title": "Indonesia's blue carbon: a globally significant and vulnerable sink for seagrass and mangrove carbon - Landscape Alliance",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE14SFM3S3VrLXdmVXVOWkNpaDRVMWRSSHExXzBIdDlzbUFTM3c3bDFpczhnUVhxWFJjZlJNNHNpa0tRc0taNjc4bkEzRE5MLWs0SHFaWkVrSzhFS1pYWE1zbHBBQlUtNjZPSUdibWtB?oc=5",
+      "outlet": "Landscape Alliance",
+      "domain": "news.google.com",
+      "published_at": "2026-12-10T10:04:04+00:00",
+      "language": "Swahili",
+      "source_country": "KE",
+      "image": "",
+      "description": "Indonesia's blue carbon: a globally significant and vulnerable sink for seagrass and mangrove carbon Landscape Alliance",
+      "themes": [
+        "Blue carbon"
+      ],
+      "taxa": [],
+      "relevance": 6,
+      "discovery_sources": [
+        "Google News RSS"
+      ],
+      "search_route": "Google News Swahili (KE)",
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-13",
       "baseline": false
     },
     {
@@ -387,7 +459,7 @@
       ],
       "search_route": "Google News English (GB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-13",
       "baseline": false
     },
     {
@@ -412,7 +484,7 @@
       ],
       "search_route": "Google News English (GB)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-13",
       "baseline": false
     },
     {
@@ -510,7 +582,7 @@
       ],
       "search_route": "Google News Japanese (JP)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-13",
       "baseline": false
     },
     {
@@ -558,7 +630,7 @@
       ],
       "search_route": "Google News Japanese (JP)",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-13",
       "baseline": false
     },
     {
@@ -24154,7 +24226,7 @@
       ],
       "search_route": "Google News English (GB)",
       "first_seen": "2026-08-22",
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-13",
       "baseline": true
     },
     {
@@ -25968,7 +26040,7 @@
       ],
       "search_route": "Google News Japanese (JP)",
       "first_seen": "2026-08-22",
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-13",
       "baseline": true
     },
     {
@@ -26677,7 +26749,7 @@
       ],
       [
         "Korean",
-        70
+        72
       ],
       [
         "Chinese",
@@ -26700,12 +26772,12 @@
         24
       ],
       [
-        "Thai",
+        "Swahili",
         15
       ],
       [
-        "Swahili",
-        14
+        "Thai",
+        15
       ],
       [
         "Hindi",
@@ -26775,7 +26847,7 @@
       ],
       [
         "KR",
-        70
+        72
       ],
       [
         "ID",
@@ -26822,12 +26894,12 @@
         16
       ],
       [
-        "TH",
+        "KE",
         15
       ],
       [
-        "KE",
-        14
+        "TH",
+        15
       ],
       [
         "Spain",
@@ -27195,7 +27267,7 @@
     "themes": [
       [
         "General seagrass news",
-        810
+        812
       ],
       [
         "Restoration",
@@ -27226,22 +27298,22 @@
         19
       ],
       [
+        "Blue carbon",
+        12
+      ],
+      [
         "Pollution & water quality",
         12
       ],
       [
         "Fisheries & food",
         11
-      ],
-      [
-        "Blue carbon",
-        11
       ]
     ],
     "discovery_sources": [
       [
         "Google News RSS",
-        785
+        788
       ],
       [
         "GDELT",
