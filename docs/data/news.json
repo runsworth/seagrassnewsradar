@@ -1,10 +1,179 @@
 {
-  "generated_at": "2026-12-13T20:20:13.134151+00:00",
+  "generated_at": "2026-12-14T23:23:54.695405+00:00",
   "baseline_complete": true,
-  "article_count": 1105,
-  "new_today": 3,
+  "article_count": 1112,
+  "new_today": 7,
   "lookback_days_this_run": 4,
   "articles": [
+    {
+      "id": "5a3091247df5aa307f",
+      "title": "Mahasiswa UNDIP Raih Juara 1, SEANEST Inovasi Restorasi Lamun Pesisir - Kompasiana.com",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOcFY5N1FTbURNYUJGbE5kWTRWd1Vjd0FNcG80OEdVMVdSdTVzR2pZY0NSWER1M3ZmcEhmbkl0UWZfVjJGNjRqblh1bktORkV0cU52UG94UWJCTnB4aFRabUFSS3BKRmZKZURDZEpvZ09GazktSnBnNlVYUFJPR09WSlkyb0FmcVlfRDJFR01ZUmFwVzhZbWh1dTBmM240eE9fSzVDb3MyNEg3ekZIT1dpbThhOTdvWGhNWmE2YnRKdnhVM1ItVFB2Yzl0ZmNzU3Utb1d4ZExLOVBNVzN5?oc=5",
+      "outlet": "Kompasiana.com",
+      "domain": "news.google.com",
+      "published_at": "2026-12-14T21:55:00+00:00",
+      "language": "Indonesian",
+      "source_country": "ID",
+      "image": "",
+      "description": "Mahasiswa UNDIP Raih Juara 1, SEANEST Inovasi Restorasi Lamun Pesisir Kompasiana.com",
+      "themes": [
+        "Restoration"
+      ],
+      "taxa": [],
+      "relevance": 6,
+      "discovery_sources": [
+        "Google News RSS"
+      ],
+      "search_route": "Google News Indonesian (ID)",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "baseline": false
+    },
+    {
+      "id": "8280f6b54e0fc7c054",
+      "title": "Where and when seagrass restoration can deliver lasting coastal carbon benefits - EurekAlert!",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB2RTU4dzZvcFFMTm1nXzN3S1Nfb3QwZVEtN1lKcGNMemNxcWt5NF9xZWpGMzluMGtZckZQcDA2c2x6U1BaaXdkOURtYmtlckI2ME1EUXNTSXA4MXpX?oc=5",
+      "outlet": "EurekAlert!",
+      "domain": "news.google.com",
+      "published_at": "2026-12-14T20:57:35+00:00",
+      "language": "Swahili",
+      "source_country": "KE",
+      "image": "",
+      "description": "Where and when seagrass restoration can deliver lasting coastal carbon benefits EurekAlert!",
+      "themes": [
+        "Restoration"
+      ],
+      "taxa": [],
+      "relevance": 6,
+      "discovery_sources": [
+        "Google News RSS"
+      ],
+      "search_route": "Google News Swahili (KE)",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "baseline": false
+    },
+    {
+      "id": "faeeaee596d593f8a1",
+      "title": "Seegrasflut im Obersee: Wer bezahlt die teuren Aufräumarbeiten? - Tages-Anzeiger",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPOFZ6Sm5NYUJWcW5ianRkSDh4Q3pIeF9MZlZwME1yUnkya0ZyUXI5TURVeFhKeUJKSEJkZjhESjdMbVJMYzFScnYzb043ZDZKT2ZNSlFqbmkwMVo3QXpjOU40UlMzdUhNQm5MUGE5eTJsRHJsVG1sY0swbVRienZBMmhfSlVHV2lZaV9wQzMxNFVwMlE?oc=5",
+      "outlet": "Tages-Anzeiger",
+      "domain": "news.google.com",
+      "published_at": "2026-12-14T15:00:00+00:00",
+      "language": "German",
+      "source_country": "DE",
+      "image": "",
+      "description": "Seegrasflut im Obersee: Wer bezahlt die teuren Aufräumarbeiten? Tages-Anzeiger",
+      "themes": [
+        "General seagrass news"
+      ],
+      "taxa": [],
+      "relevance": 6,
+      "discovery_sources": [
+        "Google News RSS"
+      ],
+      "search_route": "Google News German (DE)",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "baseline": false
+    },
+    {
+      "id": "3c88dd80ab575a1ced",
+      "title": "4 places to fish on the Texas coast, from seagrass flats to Gulf surf - NewsBreak: Local News & Alerts",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNTmZVQnktRTJURjgyM3ZxeV9XODVNQUdLWVBPN0FZdWVKOUVFMURZSWh6ajRVMUp1MkdLTV9Iekd5RGlWRldtcHltcFByNzJlbjl1TFZPTmNTR1pSNTZ3elNuVnZUb1ZqV0NNdnJRT1hXTEVIbUloTXFDVEJEVDRsd2QzbFlycHpJOWRyd3gwcm9tZ1dQOHlRdEtRN0IteEFheGwzVmRjamRodFFNckMxakktZjFVYUZyOHFVY2VIRzZnTmlreVUweDBGc1VsaDZ4?oc=5",
+      "outlet": "NewsBreak: Local News & Alerts",
+      "domain": "news.google.com",
+      "published_at": "2026-12-14T14:51:18+00:00",
+      "language": "English",
+      "source_country": "US",
+      "image": "",
+      "description": "4 places to fish on the Texas coast, from seagrass flats to Gulf surf NewsBreak: Local News & Alerts",
+      "themes": [
+        "Wildlife & biodiversity"
+      ],
+      "taxa": [],
+      "relevance": 6,
+      "discovery_sources": [
+        "Google News RSS"
+      ],
+      "search_route": "Google News English (US)",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "baseline": false
+    },
+    {
+      "id": "c7e6a361a0e42424c4",
+      "title": "ULPGC research on fish diversity in seagrass meadows - La Voz Canaria",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPbTh6ODRnZE9LeEQwSmljSV9jUmtWZ0w2TTNtdTBQNnVVemJaVHNsaFo1SDd6eWN5TUsyYlRoZnVjblJPeGdMTmNXZ3hZa2ppbnNjNGpFbzJiSkFEVEtJcG9XaUY3SEp5MS1fQ0hBOENmZkNEdUgxdUFaQk1SLWQtZ1NNQWdabl9TNE9iWkR0S2p3MXpNV0JleHIyc3g4NFhVN04yd3NoVk9Qc0F3d0FTQWVxR0oxN1ZHRDdyUGxXOHY?oc=5",
+      "outlet": "La Voz Canaria",
+      "domain": "news.google.com",
+      "published_at": "2026-12-14T14:15:27+00:00",
+      "language": "Spanish",
+      "source_country": "MX",
+      "image": "",
+      "description": "ULPGC research on fish diversity in seagrass meadows La Voz Canaria",
+      "themes": [
+        "Wildlife & biodiversity",
+        "Science & discovery"
+      ],
+      "taxa": [],
+      "relevance": 12,
+      "discovery_sources": [
+        "Google News RSS"
+      ],
+      "search_route": "Google News Spanish (MX)",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "baseline": false
+    },
+    {
+      "id": "e91e057addeb7184bf",
+      "title": "Zeegras uit Lauwersoog moet de Waddenzee gaan veroveren. ‘Dit is de grootste zeegraskwekerij ter wereld’ - Leeuwarder Courant",
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQcDJKWkJzajB3UzlqMndoYzM0U2FqaUc5aE5pY3dkZXQ0N3FmRnhkZk8zQ0dNb1R2ajQ0UDg5Ym1XcnNrZHI2NGl6Z3ZGd0Q3YkhLSWxycW5KZ2prMElfRUJMN3F3UXJweXZPdHNmZGdNOWNuVEFuM3lWTlBLWTE2ZV9CQUhqa1hOQkF6cWNVa1pDT2g1UTE0R09UNU9XcEV0UE9lUWt3TEx5NGhybVBualhaNmdER1NrSV9WQ1RRcUM1am92a3hNSUdkNlhJa0VabWV5ZzAtNmlUSlpNUXMyR1pTRGVBdTRBNHNCSzM1NDk3WlRobE5Z?oc=5",
+      "outlet": "Leeuwarder Courant",
+      "domain": "news.google.com",
+      "published_at": "2026-12-14T09:38:00+00:00",
+      "language": "Dutch",
+      "source_country": "NL",
+      "image": "",
+      "description": "Zeegras uit Lauwersoog moet de Waddenzee gaan veroveren. ‘Dit is de grootste zeegraskwekerij ter wereld’ Leeuwarder Courant",
+      "themes": [
+        "General seagrass news"
+      ],
+      "taxa": [],
+      "relevance": 6,
+      "discovery_sources": [
+        "Google News RSS"
+      ],
+      "search_route": "Google News Dutch (NL)",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "baseline": false
+    },
+    {
+      "id": "91347136223f3c30b9",
+      "title": "Ποσειδωνία: Τα υποθαλάσσια λιβάδια που προστατεύουν τις ακτές και τη θαλάσσια ζωή - News 24/7",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOcWFMQjMwNlR1ckJjaWFvRTR2QkQ1Q2ZLaU9uNm1nQ2hMWF9qOU82ZXhYVDNZYWhSR01DVHBuV2hRQTIwcThMWXE1MUY2czI1WWMtV2VrcG1GTlNjMzZUZXdCNUF5NENnVmxNV3dvb0lJUW82LUdKN2g0d3UwNzFJczNJdVQwWGpnWEV0LUdnbDBaMFg5TUJMT0Jsd3h1QnNPakxBbDBkY2pIMERwM0x3LWg1NUZ3WHBGTkR4WDNNMHVJNlNnZTZFN2J5aE9JZy0zLVpuOE03N0F3M0RsR2fSAeMBQVVfeXFMT21HLUlfSU1kZGNFWmxkU01QNVBwN1hlekpPbWUxN0VnMzFMdDRLOVJFcFZhNVRYZmhmZVhnVDhFRFM0TzdCc3R5REVMQUpxbWFrZHNuNWJkTEdYZDhubFVzTUhlczVscUVXT0Z2cVpJQll4VE8xbUJuRXZzV1Uzb28zeUJzdFN0aU9aaF9zZVFtZHBJUXlFT3Jmc294WGVtQ21KbHh6akdHT3ZxTy1LeV9yQWMxYXlxN1V6ci16Z3lhZ193b0QwSWUzSlQzWTdDMC1ZREdMWk9DemM0MjdSSTRIbHc?oc=5",
+      "outlet": "News 24/7",
+      "domain": "news.google.com",
+      "published_at": "2026-12-14T08:15:00+00:00",
+      "language": "Greek",
+      "source_country": "GR",
+      "image": "",
+      "description": "Ποσειδωνία: Τα υποθαλάσσια λιβάδια που προστατεύουν τις ακτές και τη θαλάσσια ζωή News 24/7",
+      "themes": [
+        "General seagrass news"
+      ],
+      "taxa": [],
+      "relevance": 6,
+      "discovery_sources": [
+        "Google News RSS"
+      ],
+      "search_route": "Google News Greek (GR)",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "baseline": false
+    },
     {
       "id": "9dfeea500bd67399e5",
       "title": "부안 위도에 잘피숲 10만주 이식…생존율 93.5% 달성 - 신아일보",
@@ -26,7 +195,7 @@
       ],
       "search_route": "Google News Korean (KR)",
       "first_seen": "2026-12-13",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "baseline": false
     },
     {
@@ -50,7 +219,7 @@
       ],
       "search_route": "Google News Korean (KR)",
       "first_seen": "2026-12-12",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "baseline": false
     },
     {
@@ -98,7 +267,7 @@
       ],
       "search_route": "Google News Korean (KR)",
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "baseline": false
     },
     {
@@ -122,7 +291,7 @@
       ],
       "search_route": "Google News Korean (KR)",
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "baseline": false
     },
     {
@@ -146,7 +315,7 @@
       ],
       "search_route": "Google News German (DE)",
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-14",
       "baseline": false
     },
     {
@@ -218,7 +387,7 @@
       ],
       "search_route": "Google News Korean (KR)",
       "first_seen": "2026-12-13",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "baseline": false
     },
     {
@@ -291,7 +460,7 @@
       ],
       "search_route": "Google News English (GB)",
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "baseline": false
     },
     {
@@ -363,7 +532,7 @@
       ],
       "search_route": "Google News English (GB)",
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "baseline": false
     },
     {
@@ -387,7 +556,7 @@
       ],
       "search_route": "Google News Indonesian (ID)",
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "baseline": false
     },
     {
@@ -411,7 +580,7 @@
       ],
       "search_route": "Google News Swahili (KE)",
       "first_seen": "2026-12-13",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "baseline": false
     },
     {
@@ -435,7 +604,7 @@
       ],
       "search_route": "Google News Dutch (NL)",
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-14",
       "baseline": false
     },
     {
@@ -11492,7 +11661,7 @@
       ],
       "search_route": "Google News Korean (KR)",
       "first_seen": "2026-10-12",
-      "last_seen": "2026-10-15",
+      "last_seen": "2026-12-14",
       "baseline": false
     },
     {
@@ -26040,7 +26209,7 @@
       ],
       "search_route": "Google News Japanese (JP)",
       "first_seen": "2026-08-22",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "baseline": true
     },
     {
@@ -26729,11 +26898,11 @@
     "languages": [
       [
         "English",
-        397
+        398
       ],
       [
         "Indonesian",
-        132
+        133
       ],
       [
         "Japanese",
@@ -26741,7 +26910,7 @@
       ],
       [
         "German",
-        78
+        79
       ],
       [
         "Turkish",
@@ -26757,7 +26926,7 @@
       ],
       [
         "Spanish",
-        44
+        45
       ],
       [
         "Italian",
@@ -26765,7 +26934,7 @@
       ],
       [
         "Dutch",
-        29
+        30
       ],
       [
         "Portuguese",
@@ -26773,7 +26942,7 @@
       ],
       [
         "Swahili",
-        15
+        16
       ],
       [
         "Thai",
@@ -26808,16 +26977,16 @@
         4
       ],
       [
+        "Greek",
+        3
+      ],
+      [
         "Swedish",
         3
       ],
       [
         "Polish",
         3
-      ],
-      [
-        "Greek",
-        2
       ]
     ],
     "countries": [
@@ -26831,7 +27000,7 @@
       ],
       [
         "DE",
-        78
+        79
       ],
       [
         "United States",
@@ -26851,7 +27020,7 @@
       ],
       [
         "ID",
-        62
+        63
       ],
       [
         "Australia",
@@ -26859,7 +27028,7 @@
       ],
       [
         "NL",
-        29
+        30
       ],
       [
         "China",
@@ -26879,6 +27048,10 @@
       ],
       [
         "US",
+        17
+      ],
+      [
+        "KE",
         16
       ],
       [
@@ -26894,20 +27067,16 @@
         16
       ],
       [
-        "KE",
-        15
-      ],
-      [
         "TH",
         15
       ],
       [
-        "Spain",
+        "MX",
         12
       ],
       [
-        "MX",
-        11
+        "Spain",
+        12
       ],
       [
         "India",
@@ -26944,6 +27113,10 @@
       [
         "RU",
         4
+      ],
+      [
+        "GR",
+        3
       ],
       [
         "SE",
@@ -26987,10 +27160,6 @@
       ],
       [
         "Sri Lanka",
-        2
-      ],
-      [
-        "GR",
         2
       ],
       [
@@ -27220,6 +27389,10 @@
         4
       ],
       [
+        "Kompasiana.com",
+        3
+      ],
+      [
         "부산일보",
         3
       ],
@@ -27258,20 +27431,16 @@
       [
         "ライブドアニュース",
         3
-      ],
-      [
-        "yoursun.com",
-        3
       ]
     ],
     "themes": [
       [
         "General seagrass news",
-        812
+        815
       ],
       [
         "Restoration",
-        86
+        88
       ],
       [
         "Conservation & policy",
@@ -27279,7 +27448,7 @@
       ],
       [
         "Science & discovery",
-        65
+        66
       ],
       [
         "Development & infrastructure",
@@ -27287,7 +27456,7 @@
       ],
       [
         "Wildlife & biodiversity",
-        45
+        47
       ],
       [
         "Climate & heat",
@@ -27313,7 +27482,7 @@
     "discovery_sources": [
       [
         "Google News RSS",
-        788
+        795
       ],
       [
         "GDELT",
