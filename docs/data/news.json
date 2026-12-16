@@ -1,10 +1,82 @@
 {
-  "generated_at": "2026-12-14T23:23:54.695405+00:00",
+  "generated_at": "2026-12-16T01:31:33.827237+00:00",
   "baseline_complete": true,
-  "article_count": 1112,
-  "new_today": 7,
+  "article_count": 1115,
+  "new_today": 3,
   "lookback_days_this_run": 4,
   "articles": [
+    {
+      "id": "e090e4e2340543c249",
+      "title": "Cyanobacteria found among Trang seagrass raises concerns for dugongs - Khaosod English",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOYWdIUERuWFJEOHJUZHgyeE9PMnJYYU53ZTR0dW5ObmIzNDlONG9KTnhYVGxhUkM1Q1p3ZFBkbEpSMmlkWnpYb1hZelJqSlJ3RXl2LWV3aGJPcjJXalZKUHktMlBPci1oUUxFSUNieUEyWTNXRWZfNm45M2VuQmVmLVFlMkVJRG5mTW14ODNaU2doZnkxa2h3V1RRcjk4MkFEUzQ1RVpMQnZiWDE2b2ZLRElUYUVpLTTSAbwBQVVfeXFMTnVfR3djLXlZSkRzcTRlT0FlZHQtLWFQc1dWZzJIUmYzM0RFNnR6NzBTODM3d1hteGxRRHBZU0FhRk1USnpIbWJXcmpGNDNHUlBWdG9IVlVBOFplSXNDRVJNczk5V0lrQ1VaRjU5M2M1RWdUOHdmdm5rajNZUXF4WDhSWmt2WGoxMWt1YlFOT2huR21WdXlGR3lMOWZ1Yl9qakI2UmRpeXRnTDlrRFpPUkhOT3ZEVkhWVDNGclQ?oc=5",
+      "outlet": "Khaosod English",
+      "domain": "news.google.com",
+      "published_at": "2026-12-15T10:34:24+00:00",
+      "language": "English",
+      "source_country": "GB",
+      "image": "",
+      "description": "Cyanobacteria found among Trang seagrass raises concerns for dugongs Khaosod English",
+      "themes": [
+        "Wildlife & biodiversity"
+      ],
+      "taxa": [],
+      "relevance": 6,
+      "discovery_sources": [
+        "Google News RSS"
+      ],
+      "search_route": "Google News English (GB)",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "baseline": false
+    },
+    {
+      "id": "cfbf14afc28667abb7",
+      "title": "동해 잘피숲 연구 2027년 착수…침식 완화 효과 살핀다 - 비건뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0xTEpMZUpyTElza2hjcHBDLWdaenpSaGVfaURxY1REOV9FTDI0SUFlREdhcU5mQ09mTHFzTnlqYWNwRWgwU1g2OWdhY1dQNGNSSTJSMlRKUDZYSmR3M3BaRGxibV9KUQ?oc=5",
+      "outlet": "비건뉴스",
+      "domain": "news.google.com",
+      "published_at": "2026-12-15T03:22:08+00:00",
+      "language": "Korean",
+      "source_country": "KR",
+      "image": "",
+      "description": "동해 잘피숲 연구 2027년 착수…침식 완화 효과 살핀다 비건뉴스",
+      "themes": [
+        "General seagrass news"
+      ],
+      "taxa": [],
+      "relevance": 6,
+      "discovery_sources": [
+        "Google News RSS"
+      ],
+      "search_route": "Google News Korean (KR)",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "baseline": false
+    },
+    {
+      "id": "c4aad128ae372b8501",
+      "title": "TVA to increase eelgrass removal on Lake Guntersville next summer - WAFF",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOeTQ3YzRRZ0ljNUJ0dUQyRzdBMWpQdjlfd010QklJY0pQUU5Obk5lYmhYYlNXNlZhTjBRUS0zWUdfRDhMV2ZIRE5PVFhXalN4RXAzeVR4Y1dLdHpjNlNYUi1oN2ZmZHYwNTdsQnpac3pURm9Xb0hITVFUemRZeWNpN0h1cTBkTTFLU2N5UkpZX0RpdUFKUkRF?oc=5",
+      "outlet": "WAFF",
+      "domain": "news.google.com",
+      "published_at": "2026-12-14T23:42:00+00:00",
+      "language": "English",
+      "source_country": "US",
+      "image": "",
+      "description": "TVA to increase eelgrass removal on Lake Guntersville next summer WAFF",
+      "themes": [
+        "General seagrass news"
+      ],
+      "taxa": [],
+      "relevance": 6,
+      "discovery_sources": [
+        "Google News RSS"
+      ],
+      "search_route": "Google News English (US)",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "baseline": false
+    },
     {
       "id": "5a3091247df5aa307f",
       "title": "Mahasiswa UNDIP Raih Juara 1, SEANEST Inovasi Restorasi Lamun Pesisir - Kompasiana.com",
@@ -26,7 +98,7 @@
       ],
       "search_route": "Google News Indonesian (ID)",
       "first_seen": "2026-12-14",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-16",
       "baseline": false
     },
     {
@@ -50,7 +122,7 @@
       ],
       "search_route": "Google News Swahili (KE)",
       "first_seen": "2026-12-14",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-16",
       "baseline": false
     },
     {
@@ -74,7 +146,7 @@
       ],
       "search_route": "Google News German (DE)",
       "first_seen": "2026-12-14",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-16",
       "baseline": false
     },
     {
@@ -123,7 +195,7 @@
       ],
       "search_route": "Google News Spanish (MX)",
       "first_seen": "2026-12-14",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-16",
       "baseline": false
     },
     {
@@ -147,7 +219,7 @@
       ],
       "search_route": "Google News Dutch (NL)",
       "first_seen": "2026-12-14",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-16",
       "baseline": false
     },
     {
@@ -171,7 +243,7 @@
       ],
       "search_route": "Google News Greek (GR)",
       "first_seen": "2026-12-14",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-16",
       "baseline": false
     },
     {
@@ -195,7 +267,7 @@
       ],
       "search_route": "Google News Korean (KR)",
       "first_seen": "2026-12-13",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-16",
       "baseline": false
     },
     {
@@ -219,7 +291,7 @@
       ],
       "search_route": "Google News Korean (KR)",
       "first_seen": "2026-12-12",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-16",
       "baseline": false
     },
     {
@@ -267,7 +339,7 @@
       ],
       "search_route": "Google News Korean (KR)",
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-16",
       "baseline": false
     },
     {
@@ -291,7 +363,7 @@
       ],
       "search_route": "Google News Korean (KR)",
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-16",
       "baseline": false
     },
     {
@@ -315,7 +387,7 @@
       ],
       "search_route": "Google News German (DE)",
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-16",
       "baseline": false
     },
     {
@@ -387,7 +459,7 @@
       ],
       "search_route": "Google News Korean (KR)",
       "first_seen": "2026-12-13",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-16",
       "baseline": false
     },
     {
@@ -11661,7 +11733,7 @@
       ],
       "search_route": "Google News Korean (KR)",
       "first_seen": "2026-10-12",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-16",
       "baseline": false
     },
     {
@@ -26898,7 +26970,7 @@
     "languages": [
       [
         "English",
-        398
+        400
       ],
       [
         "Indonesian",
@@ -26918,7 +26990,7 @@
       ],
       [
         "Korean",
-        72
+        73
       ],
       [
         "Chinese",
@@ -26992,7 +27064,7 @@
     "countries": [
       [
         "GB",
-        197
+        198
       ],
       [
         "JP",
@@ -27016,7 +27088,7 @@
       ],
       [
         "KR",
-        72
+        73
       ],
       [
         "ID",
@@ -27048,7 +27120,7 @@
       ],
       [
         "US",
-        17
+        18
       ],
       [
         "KE",
@@ -27285,6 +27357,10 @@
         7
       ],
       [
+        "비건뉴스",
+        6
+      ],
+      [
         "RRI.co.id",
         6
       ],
@@ -27299,10 +27375,6 @@
       [
         "ANTARA News",
         6
-      ],
-      [
-        "비건뉴스",
-        5
       ],
       [
         "163.com",
@@ -27436,7 +27508,7 @@
     "themes": [
       [
         "General seagrass news",
-        815
+        817
       ],
       [
         "Restoration",
@@ -27456,7 +27528,7 @@
       ],
       [
         "Wildlife & biodiversity",
-        47
+        48
       ],
       [
         "Climate & heat",
@@ -27482,7 +27554,7 @@
     "discovery_sources": [
       [
         "Google News RSS",
-        795
+        798
       ],
       [
         "GDELT",
