@@ -1,10 +1,34 @@
 {
-  "generated_at": "2026-12-16T16:18:13.779341+00:00",
+  "generated_at": "2026-12-17T11:54:30.012195+00:00",
   "baseline_complete": true,
-  "article_count": 1121,
-  "new_today": 9,
+  "article_count": 1123,
+  "new_today": 2,
   "lookback_days_this_run": 4,
   "articles": [
+    {
+      "id": "7d4e4f0eb3d83a6a39",
+      "title": "호주 샤크만, 4800㎢ 잘피밭과 현생 미생물 구조 - 비건뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBCb2FiWGJlOE9rS1JwbDZNa213TXF0Wmp3WTlNbTgxcFZObjFsQTZPMG5GdUNzTUJyeFZIVVhFelg2bVFBMjlBQXhVeHFkQkljdndKaFppSDYtV3o0cTBSRFZXejYyUQ?oc=5",
+      "outlet": "비건뉴스",
+      "domain": "news.google.com",
+      "published_at": "2026-12-16T22:59:42+00:00",
+      "language": "Korean",
+      "source_country": "KR",
+      "image": "",
+      "description": "호주 샤크만, 4800㎢ 잘피밭과 현생 미생물 구조 비건뉴스",
+      "themes": [
+        "General seagrass news"
+      ],
+      "taxa": [],
+      "relevance": 12,
+      "discovery_sources": [
+        "Google News RSS"
+      ],
+      "search_route": "Google News Korean (KR)",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "baseline": false
+    },
     {
       "id": "71b202977a5f9e9916",
       "title": "Maldives Seagrass Transplants Expanded Across Three Sites in Two Years - Bioengineer.org",
@@ -26,7 +50,7 @@
       ],
       "search_route": "Google News English (GB)",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "baseline": false
     },
     {
@@ -50,7 +74,7 @@
       ],
       "search_route": "Google News German (DE)",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "baseline": false
     },
     {
@@ -74,7 +98,7 @@
       ],
       "search_route": "Google News English (GB)",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "baseline": false
     },
     {
@@ -98,7 +122,7 @@
       ],
       "search_route": "Google News German (DE)",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "baseline": false
     },
     {
@@ -122,7 +146,7 @@
       ],
       "search_route": "Google News Thai (TH)",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "baseline": false
     },
     {
@@ -146,7 +170,7 @@
       ],
       "search_route": "Google News English (GB)",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "baseline": false
     },
     {
@@ -170,7 +194,7 @@
       ],
       "search_route": "Google News English (GB)",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "baseline": false
     },
     {
@@ -194,7 +218,7 @@
       ],
       "search_route": "Google News Korean (KR)",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "baseline": false
     },
     {
@@ -218,7 +242,7 @@
       ],
       "search_route": "Google News English (US)",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "baseline": false
     },
     {
@@ -242,7 +266,7 @@
       ],
       "search_route": "Google News Indonesian (ID)",
       "first_seen": "2026-12-14",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "baseline": false
     },
     {
@@ -266,7 +290,7 @@
       ],
       "search_route": "Google News Swahili (KE)",
       "first_seen": "2026-12-14",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "baseline": false
     },
     {
@@ -290,7 +314,7 @@
       ],
       "search_route": "Google News German (DE)",
       "first_seen": "2026-12-14",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "baseline": false
     },
     {
@@ -363,7 +387,7 @@
       ],
       "search_route": "Google News Dutch (NL)",
       "first_seen": "2026-12-14",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "baseline": false
     },
     {
@@ -387,7 +411,31 @@
       ],
       "search_route": "Google News Greek (GR)",
       "first_seen": "2026-12-14",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
+      "baseline": false
+    },
+    {
+      "id": "c5159b0cd2219f5e43",
+      "title": "수산자원공단, 부안군 위도에 잘피 10만주 안착 - 환경일보",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5hUUtLdEhDb1lDWUFDS0NVTXRRd21yS09FUU83em83b3U5WWVINGNPZmxibXpxOE1kekpTTVBYWHRTOENXQU5tYWNlekRfYk9JZUF3a3lHNFNUMmg0cXN0aTJYdldscHhK?oc=5",
+      "outlet": "환경일보",
+      "domain": "news.google.com",
+      "published_at": "2026-12-14T06:12:53+00:00",
+      "language": "Korean",
+      "source_country": "KR",
+      "image": "",
+      "description": "수산자원공단, 부안군 위도에 잘피 10만주 안착 환경일보",
+      "themes": [
+        "General seagrass news"
+      ],
+      "taxa": [],
+      "relevance": 6,
+      "discovery_sources": [
+        "Google News RSS"
+      ],
+      "search_route": "Google News Korean (KR)",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
       "baseline": false
     },
     {
@@ -411,7 +459,7 @@
       ],
       "search_route": "Google News Korean (KR)",
       "first_seen": "2026-12-13",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "baseline": false
     },
     {
@@ -435,7 +483,7 @@
       ],
       "search_route": "Google News Korean (KR)",
       "first_seen": "2026-12-12",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "baseline": false
     },
     {
@@ -1575,7 +1623,7 @@
       ],
       "search_route": "Google News Japanese (JP)",
       "first_seen": "2026-12-07",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "baseline": false
     },
     {
@@ -27129,12 +27177,12 @@
         81
       ],
       [
-        "Turkish",
-        74
+        "Korean",
+        75
       ],
       [
-        "Korean",
-        73
+        "Turkish",
+        74
       ],
       [
         "Chinese",
@@ -27227,12 +27275,12 @@
         77
       ],
       [
-        "TR",
-        74
+        "KR",
+        75
       ],
       [
-        "KR",
-        73
+        "TR",
+        74
       ],
       [
         "ID",
@@ -27489,6 +27537,10 @@
         8
       ],
       [
+        "비건뉴스",
+        7
+      ],
+      [
         "The Portugal News",
         7
       ],
@@ -27499,10 +27551,6 @@
       [
         "news.mongabay.com",
         7
-      ],
-      [
-        "비건뉴스",
-        6
       ],
       [
         "RRI.co.id",
@@ -27652,7 +27700,7 @@
     "themes": [
       [
         "General seagrass news",
-        820
+        822
       ],
       [
         "Restoration",
@@ -27698,7 +27746,7 @@
     "discovery_sources": [
       [
         "Google News RSS",
-        804
+        806
       ],
       [
         "GDELT",
