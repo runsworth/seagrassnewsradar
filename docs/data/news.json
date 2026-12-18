@@ -1,10 +1,226 @@
 {
-  "generated_at": "2026-12-17T11:54:30.012195+00:00",
+  "generated_at": "2026-12-18T11:36:37.284167+00:00",
   "baseline_complete": true,
-  "article_count": 1123,
-  "new_today": 2,
+  "article_count": 1133,
+  "new_today": 10,
   "lookback_days_this_run": 4,
   "articles": [
+    {
+      "id": "41f09c7d52506985b1",
+      "title": "Mooring technology put to the test in Welsh seagrass conservation trial - Marine Industry News",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQaWhZSTFPR3F6UlRSNndXSnhDQ1RzYUNwYnJMNklnTlZTMUVpZ2lVZm5SX1JoNm1Yd0MxSy01Q0Jhckx6SEJUZDdHTGF1dVVyZ2x1RHF4Vnl0dXpwTjZNdlplalhTQ0RwT2dBcEZoT1JaS1lpMi12anFGYi1aaHlLYg?oc=5",
+      "outlet": "Marine Industry News",
+      "domain": "news.google.com",
+      "published_at": "2026-12-18T10:55:32+00:00",
+      "language": "English",
+      "source_country": "GB",
+      "image": "",
+      "description": "Mooring technology put to the test in Welsh seagrass conservation trial Marine Industry News",
+      "themes": [
+        "Conservation & policy"
+      ],
+      "taxa": [],
+      "relevance": 6,
+      "discovery_sources": [
+        "Google News RSS"
+      ],
+      "search_route": "Google News English (GB)",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "baseline": false
+    },
+    {
+      "id": "bf609e63f74e8c34d7",
+      "title": "一条河豚“游”出全产业链、海草床重现生机……曹妃甸向海洋要发展新空间_社会新闻 - 大众网",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBtR0kyWmxqUmd6TldUSEZhSGVjT3o5ZklwaHNtZGhXb2Y0ZzhUQzZDeHhHaF9acmlYa0hwRnQ1dGFmTWh0MWtYMmJtQ2pzRkR0NnhBZUFaRVBjQWlMcmc3VHJrb1JFWDZMVEhRb2ZZM2o4RGsyV1l1V3d2VQ?oc=5",
+      "outlet": "大众网",
+      "domain": "news.google.com",
+      "published_at": "2026-12-18T07:56:00+00:00",
+      "language": "Chinese",
+      "source_country": "CN",
+      "image": "",
+      "description": "一条河豚“游”出全产业链、海草床重现生机……曹妃甸向海洋要发展新空间_社会新闻 大众网",
+      "themes": [
+        "General seagrass news"
+      ],
+      "taxa": [],
+      "relevance": 6,
+      "discovery_sources": [
+        "Google News RSS"
+      ],
+      "search_route": "Google News Chinese (CN)",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "baseline": false
+    },
+    {
+      "id": "e2a94b2d84fdbc4ab8",
+      "title": "ทะเลอันดามันเสื่อมสะสม ปะการังมีชีวิตเหลือ 35% หญ้าทะเลเกาะลิบงลดต่อเนื่อง - Thansettakij",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE81bnlzUFlreGxRTGMtMzFYWW1RSTZUNk0xMHRfS0lUMS1EUUh2YkRRN2VRWVRPZlJEcnlRV2ZySEtNbU04b25HMlJibFlZd3RMRlQ1YmpINGpiNUVKRklsYS1IbVUtbk5mQktJ?oc=5",
+      "outlet": "Thansettakij",
+      "domain": "news.google.com",
+      "published_at": "2026-12-18T05:17:00+00:00",
+      "language": "Thai",
+      "source_country": "TH",
+      "image": "",
+      "description": "ทะเลอันดามันเสื่อมสะสม ปะการังมีชีวิตเหลือ 35% หญ้าทะเลเกาะลิบงลดต่อเนื่อง Thansettakij",
+      "themes": [
+        "General seagrass news"
+      ],
+      "taxa": [],
+      "relevance": 6,
+      "discovery_sources": [
+        "Google News RSS"
+      ],
+      "search_route": "Google News Thai (TH)",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "baseline": false
+    },
+    {
+      "id": "63f8839c41d94110a1",
+      "title": "This is when the plan to restore Mediterranean seagrass beds on the eastern Costa del Sol will start - Sur in English",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQclFrMXdlR3ZEcVBzeEpHbUJQRlRmVzMzMWhhR1hrdWZ0bFhOVm9YMXItZGxNZ1djMXRuXzdSSUdEaVF6OFhpeFphcTdkSW1GUmVLQU5nTUhFYlVsR1J4TDYyMXJQaEt6QTBlaXZCWFk3b2czamFDME1XV3JSV1hLcmdWWTRXc1ZBX0E?oc=5",
+      "outlet": "Sur in English",
+      "domain": "news.google.com",
+      "published_at": "2026-12-18T05:11:00+00:00",
+      "language": "English",
+      "source_country": "GB",
+      "image": "",
+      "description": "This is when the plan to restore Mediterranean seagrass beds on the eastern Costa del Sol will start Sur in English",
+      "themes": [
+        "Restoration"
+      ],
+      "taxa": [],
+      "relevance": 12,
+      "discovery_sources": [
+        "Google News RSS"
+      ],
+      "search_route": "Google News English (GB)",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "baseline": false
+    },
+    {
+      "id": "ff2bfa4c2e9978a99c",
+      "title": "Romblon Sea Turtle Deaths Pass 200 as Investigators Test Water and Seagrass for Toxins - Nature World News",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQMnREQjlNRTdMTUJQWk9DYnB3OHZ1Rll3WEhQRk1wZXhzOW16ck9iMG9KRENtV25idk42RlhaU05NcXFBYXJhR09yZjRWMXNEdm5kZHMzRks0MHNGazFuNDJRckc2QjVyNDhGcS1DTlJ4STlnYTM0Tmd3NEpYUlNmbjhRTUhqWHpOM2VsTXJldW85Z2V1b1FNeGFvbDNlNUluVkREU1J2SXJGbEIyR3oxMzhfTjJwUG9meFpwYWQzRWpNbHBXOFM0aWhPeFdJZjF0?oc=5",
+      "outlet": "Nature World News",
+      "domain": "news.google.com",
+      "published_at": "2026-12-18T03:25:59+00:00",
+      "language": "English",
+      "source_country": "GB",
+      "image": "",
+      "description": "Romblon Sea Turtle Deaths Pass 200 as Investigators Test Water and Seagrass for Toxins Nature World News",
+      "themes": [
+        "Wildlife & biodiversity"
+      ],
+      "taxa": [],
+      "relevance": 6,
+      "discovery_sources": [
+        "Google News RSS"
+      ],
+      "search_route": "Google News English (GB)",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "baseline": false
+    },
+    {
+      "id": "f3a42667b51e6bf88a",
+      "title": "人工基质：过度放牧海草床的新型管理工具——混凝土四脚块（tetrapods）模拟红藻石（rhodoliths）抑制绿海龟（Chelonia mydas）采食并促进海草恢复 - 生物通",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE96ODdsV0xidlhZdUZEeXdMVnJsamNNMUpuMktxWnhQYmxnQVFfYU9tRlllVFkzZndjZlBqaG1CWEdlUEpaZkk0WjV2UWtvM0dMY3BkeUZTODdLajVxa3lzVnl1WEMyQ3djNEdBakt3?oc=5",
+      "outlet": "生物通",
+      "domain": "news.google.com",
+      "published_at": "2026-12-18T02:11:56+00:00",
+      "language": "Chinese",
+      "source_country": "CN",
+      "image": "",
+      "description": "人工基质：过度放牧海草床的新型管理工具——混凝土四脚块（tetrapods）模拟红藻石（rhodoliths）抑制绿海龟（Chelonia mydas）采食并促进海草恢复 生物通",
+      "themes": [
+        "General seagrass news"
+      ],
+      "taxa": [],
+      "relevance": 6,
+      "discovery_sources": [
+        "Google News RSS"
+      ],
+      "search_route": "Google News Chinese (CN)",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "baseline": false
+    },
+    {
+      "id": "69545e155966c047f2",
+      "title": "잘피 군락, 물살 늦춰 바닷속 퇴적물 재부유 줄인다 - 비건뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE13dk1XY1lJY05INmhSVmd0dzVJdDRRRUxNZXNhVjdVSno0OUd3S25nZW1TZXJ5WmRSTlNVWGVBTWhCQng0Y09lenp5cTRPVENVYjdBNjVkcF9hRkNWZ0RZSTdvdndhZw?oc=5",
+      "outlet": "비건뉴스",
+      "domain": "news.google.com",
+      "published_at": "2026-12-17T22:01:54+00:00",
+      "language": "Korean",
+      "source_country": "KR",
+      "image": "",
+      "description": "잘피 군락, 물살 늦춰 바닷속 퇴적물 재부유 줄인다 비건뉴스",
+      "themes": [
+        "General seagrass news"
+      ],
+      "taxa": [],
+      "relevance": 6,
+      "discovery_sources": [
+        "Google News RSS"
+      ],
+      "search_route": "Google News Korean (KR)",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "baseline": false
+    },
+    {
+      "id": "b044790bd4733d286e",
+      "title": "Ecocoast Ecomoor Lines Deployed in Wales to Protect Seagrass Habitats - eco magazine",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQT1NOYTRUdHdjQ3VvbEE4a2VGRlBkWDkyNUFNaDRoVkZyMkpFeWd0ZHRwV0dTM2pxVEx2aGs0dnktQ19PWVV3MzlMZmh3MEQtSjZ2dU4tMVU4TVF5MDhMVlo5azF0SUpvLTZfYkYteXRNVWNJemJZZWZOOEpEbVJxOUZVWDhXZnlyWnRxbVB1VDZaWDQ1UHp6RG15Nm9ma2Q0VzlESFY0Um0wRXI1?oc=5",
+      "outlet": "eco magazine",
+      "domain": "news.google.com",
+      "published_at": "2026-12-17T16:27:03+00:00",
+      "language": "English",
+      "source_country": "GB",
+      "image": "",
+      "description": "Ecocoast Ecomoor Lines Deployed in Wales to Protect Seagrass Habitats eco magazine",
+      "themes": [
+        "Conservation & policy"
+      ],
+      "taxa": [],
+      "relevance": 6,
+      "discovery_sources": [
+        "Google News RSS"
+      ],
+      "search_route": "Google News English (GB)",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "baseline": false
+    },
+    {
+      "id": "0ec92d105b2ccba03d",
+      "title": "Jeremy Irons narrates Solent animation on seagrass, oyster reefs - Oceanographic Magazine",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNUkR5ejk5OU1JeUVzZDdvVXg5SzVPSlJ2SVBROXkwbU9MaXlCcHNtSjJ0anBfSklfaFk5WThFR1hqSzdNcDBPMF9nRTN6VUtsZFhZTno4NGFzbUdZZGRkZmVnUFBMNTYwdXc2MkNnVTJ0NzM4NklCQVBLWm05ZUxsSHduSmhMSkp4YjAwT19vVVFST0ZtZ0tFZ0pYS3hZN3dwMWJqQ3l3?oc=5",
+      "outlet": "Oceanographic Magazine",
+      "domain": "news.google.com",
+      "published_at": "2026-12-17T13:53:18+00:00",
+      "language": "English",
+      "source_country": "GB",
+      "image": "",
+      "description": "Jeremy Irons narrates Solent animation on seagrass, oyster reefs Oceanographic Magazine",
+      "themes": [
+        "General seagrass news"
+      ],
+      "taxa": [],
+      "relevance": 6,
+      "discovery_sources": [
+        "Google News RSS"
+      ],
+      "search_route": "Google News English (GB)",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "baseline": false
+    },
     {
       "id": "7d4e4f0eb3d83a6a39",
       "title": "호주 샤크만, 4800㎢ 잘피밭과 현생 미생물 구조 - 비건뉴스",
@@ -26,7 +242,7 @@
       ],
       "search_route": "Google News Korean (KR)",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "baseline": false
     },
     {
@@ -74,7 +290,7 @@
       ],
       "search_route": "Google News German (DE)",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "baseline": false
     },
     {
@@ -122,7 +338,7 @@
       ],
       "search_route": "Google News German (DE)",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "baseline": false
     },
     {
@@ -146,7 +362,7 @@
       ],
       "search_route": "Google News Thai (TH)",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "baseline": false
     },
     {
@@ -198,6 +414,30 @@
       "baseline": false
     },
     {
+      "id": "e49c25eed751408778",
+      "title": "อันตราย เผยผลสำรวจ พบสาหร่ายพิษ ขยายพันธุ์ปกคลุมทะเลตรัง ปะปน หญ้าทะเล หวั่น พะยูน เสียชีวิต - ข่าวสด",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA3bmQzM0JJOGdTVU5uRzI2VDgyNjltcHZvTmo2b252c0E0ZmJlUmFVSThKSjdLSi1YcVNlNk9SOVB5a0didlBnY0JKWlpRQVJvZXF3RUQybGJWT2txN0h4aHFOYXJxZw?oc=5",
+      "outlet": "ข่าวสด",
+      "domain": "news.google.com",
+      "published_at": "2026-12-15T08:38:00+00:00",
+      "language": "Thai",
+      "source_country": "TH",
+      "image": "",
+      "description": "อันตราย เผยผลสำรวจ พบสาหร่ายพิษ ขยายพันธุ์ปกคลุมทะเลตรัง ปะปน หญ้าทะเล หวั่น พะยูน เสียชีวิต ข่าวสด",
+      "themes": [
+        "General seagrass news"
+      ],
+      "taxa": [],
+      "relevance": 6,
+      "discovery_sources": [
+        "Google News RSS"
+      ],
+      "search_route": "Google News Thai (TH)",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "baseline": false
+    },
+    {
       "id": "cfbf14afc28667abb7",
       "title": "동해 잘피숲 연구 2027년 착수…침식 완화 효과 살핀다 - 비건뉴스",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0xTEpMZUpyTElza2hjcHBDLWdaenpSaGVfaURxY1REOV9FTDI0SUFlREdhcU5mQ09mTHFzTnlqYWNwRWgwU1g2OWdhY1dQNGNSSTJSMlRKUDZYSmR3M3BaRGxibV9KUQ?oc=5",
@@ -218,7 +458,7 @@
       ],
       "search_route": "Google News Korean (KR)",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "baseline": false
     },
     {
@@ -242,7 +482,7 @@
       ],
       "search_route": "Google News English (US)",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "baseline": false
     },
     {
@@ -266,7 +506,7 @@
       ],
       "search_route": "Google News Indonesian (ID)",
       "first_seen": "2026-12-14",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "baseline": false
     },
     {
@@ -290,7 +530,7 @@
       ],
       "search_route": "Google News Swahili (KE)",
       "first_seen": "2026-12-14",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "baseline": false
     },
     {
@@ -314,7 +554,7 @@
       ],
       "search_route": "Google News German (DE)",
       "first_seen": "2026-12-14",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "baseline": false
     },
     {
@@ -387,7 +627,7 @@
       ],
       "search_route": "Google News Dutch (NL)",
       "first_seen": "2026-12-14",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "baseline": false
     },
     {
@@ -411,7 +651,7 @@
       ],
       "search_route": "Google News Greek (GR)",
       "first_seen": "2026-12-14",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "baseline": false
     },
     {
@@ -435,7 +675,7 @@
       ],
       "search_route": "Google News Korean (KR)",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "baseline": false
     },
     {
@@ -1623,7 +1863,7 @@
       ],
       "search_route": "Google News Japanese (JP)",
       "first_seen": "2026-12-07",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "baseline": false
     },
     {
@@ -27162,7 +27402,7 @@
     "languages": [
       [
         "English",
-        403
+        408
       ],
       [
         "Indonesian",
@@ -27178,7 +27418,7 @@
       ],
       [
         "Korean",
-        75
+        76
       ],
       [
         "Turkish",
@@ -27186,7 +27426,7 @@
       ],
       [
         "Chinese",
-        57
+        59
       ],
       [
         "Spanish",
@@ -27206,7 +27446,7 @@
       ],
       [
         "Thai",
-        16
+        18
       ],
       [
         "Swahili",
@@ -27256,7 +27496,7 @@
     "countries": [
       [
         "GB",
-        201
+        206
       ],
       [
         "JP",
@@ -27276,7 +27516,7 @@
       ],
       [
         "KR",
-        75
+        76
       ],
       [
         "TR",
@@ -27295,12 +27535,12 @@
         30
       ],
       [
-        "China",
+        "CN",
         27
       ],
       [
-        "CN",
-        25
+        "China",
+        27
       ],
       [
         "PT",
@@ -27311,12 +27551,12 @@
         19
       ],
       [
-        "US",
+        "TH",
         18
       ],
       [
-        "TH",
-        16
+        "US",
+        18
       ],
       [
         "KE",
@@ -27525,6 +27765,10 @@
         9
       ],
       [
+        "비건뉴스",
+        8
+      ],
+      [
         "Phys.org",
         8
       ],
@@ -27535,10 +27779,6 @@
       [
         "NDR.de",
         8
-      ],
-      [
-        "비건뉴스",
-        7
       ],
       [
         "The Portugal News",
@@ -27569,6 +27809,10 @@
         6
       ],
       [
+        "生物通",
+        5
+      ],
+      [
         "163.com",
         5
       ],
@@ -27577,7 +27821,11 @@
         5
       ],
       [
-        "生物通",
+        "eco magazine",
+        4
+      ],
+      [
+        "ข่าวสด",
         4
       ],
       [
@@ -27653,15 +27901,15 @@
         4
       ],
       [
+        "Oceanographic Magazine",
+        3
+      ],
+      [
         "Scinexx",
         3
       ],
       [
         "Ibiza HEUTE",
-        3
-      ],
-      [
-        "ข่าวสด",
         3
       ],
       [
@@ -27677,10 +27925,6 @@
         3
       ],
       [
-        "eco magazine",
-        3
-      ],
-      [
         "gzstv.com",
         3
       ],
@@ -27691,36 +27935,32 @@
       [
         "静岡新聞DIGITAL",
         3
-      ],
-      [
-        "wildshores.blogspot.com",
-        3
       ]
     ],
     "themes": [
       [
         "General seagrass news",
-        822
+        828
       ],
       [
         "Restoration",
-        90
+        91
       ],
       [
         "Conservation & policy",
-        71
+        73
       ],
       [
         "Science & discovery",
         66
       ],
       [
-        "Development & infrastructure",
+        "Wildlife & biodiversity",
         50
       ],
       [
-        "Wildlife & biodiversity",
-        49
+        "Development & infrastructure",
+        50
       ],
       [
         "Climate & heat",
@@ -27746,7 +27986,7 @@
     "discovery_sources": [
       [
         "Google News RSS",
-        806
+        816
       ],
       [
         "GDELT",
