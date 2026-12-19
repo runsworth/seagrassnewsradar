@@ -1,10 +1,132 @@
 {
-  "generated_at": "2026-12-18T11:36:37.284167+00:00",
+  "generated_at": "2026-12-19T10:59:06.849802+00:00",
   "baseline_complete": true,
-  "article_count": 1133,
-  "new_today": 10,
+  "article_count": 1138,
+  "new_today": 5,
   "lookback_days_this_run": 4,
   "articles": [
+    {
+      "id": "1aaa654cc9005703ae",
+      "title": "深江ブループロジェクトが環境大臣賞 児童と一緒にアマモ場再生 長崎県内団体で初の受賞 - 47NEWS",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBjUTQyZDkxWXVVZnJBQkx1bFJMNFhSYmlRSmk5WC0zb1hoRF9fRUtJdHZfenpCYTJqdHMzRXkzOUdFdGRLTjVrbnhJbw?oc=5",
+      "outlet": "47NEWS",
+      "domain": "news.google.com",
+      "published_at": "2026-12-19T02:41:29+00:00",
+      "language": "Japanese",
+      "source_country": "JP",
+      "image": "",
+      "description": "深江ブループロジェクトが環境大臣賞 児童と一緒にアマモ場再生 長崎県内団体で初の受賞 47NEWS",
+      "themes": [
+        "General seagrass news"
+      ],
+      "taxa": [],
+      "relevance": 12,
+      "discovery_sources": [
+        "Google News RSS"
+      ],
+      "search_route": "Google News Japanese (JP)",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "baseline": false
+    },
+    {
+      "id": "d4256edeab97196338",
+      "title": "深江ブループロジェクトが環境大臣賞 児童と一緒にアマモ場再生 長崎県内団体で初の受賞（長崎新聞） - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1zV1UxZHlwTXZOdlFyMzdrN09JY1VIc0htRVJta0JGM3RfT3JIQWV4aDJ2ZFRMUW9DTXBiYjZ4M0RZOW04LV9iOU5JMlpiNlplT1g0cXNWR0w1d1pyNUJ4cXNKbUhnSHA5MDlYcWdHRGJHVGJsWGI5VG9QbHQ4Q0U?oc=5",
+      "outlet": "Yahoo!ニュース",
+      "domain": "news.google.com",
+      "published_at": "2026-12-19T02:40:22+00:00",
+      "language": "Japanese",
+      "source_country": "JP",
+      "image": "",
+      "description": "深江ブループロジェクトが環境大臣賞 児童と一緒にアマモ場再生 長崎県内団体で初の受賞（長崎新聞） Yahoo!ニュース",
+      "themes": [
+        "General seagrass news"
+      ],
+      "taxa": [],
+      "relevance": 12,
+      "discovery_sources": [
+        "Google News RSS"
+      ],
+      "search_route": "Google News Japanese (JP)",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "baseline": false
+    },
+    {
+      "id": "53f257a1b02f1e1d89",
+      "title": "北美海岸带海草Zostera marina种子性状的跨大陆地理变异：种子质量介导的扩散与能量投资格局 - 生物通",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9xUUFVWjRVbUM4WVhqWjV6eFpHTkZBZjB2c2xfS1pXeDIxU2VMM3YzbG8zcjlkZW9iTUxYeGljNkhZR2xxdFhqak9ib25tck1obHhBTFhXcC1lbFQ2Z1R5QmlJSkp5aXNyVkQ2MXRR?oc=5",
+      "outlet": "生物通",
+      "domain": "news.google.com",
+      "published_at": "2026-12-18T23:58:20+00:00",
+      "language": "Chinese",
+      "source_country": "CN",
+      "image": "",
+      "description": "北美海岸带海草Zostera marina种子性状的跨大陆地理变异：种子质量介导的扩散与能量投资格局 生物通",
+      "themes": [
+        "General seagrass news"
+      ],
+      "taxa": [
+        "Zostera Marina"
+      ],
+      "relevance": 12,
+      "discovery_sources": [
+        "Google News RSS"
+      ],
+      "search_route": "Google News Chinese (CN)",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "baseline": false
+    },
+    {
+      "id": "470c438ec38d081987",
+      "title": "いのち環（めぐ）る浜名湖＝アマモ再生 園児が協力 市民団体が種まき教室 - 静岡新聞DIGITAL",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5LZnhFMW53NnBuZFlFRjYySG5fbEhmLWFSTjBRdnZJbWFEUmZ3WDQ5S1E4SEQwVVYzYzVNZWJzTkNXNzA5Y1hhWVV4UUpnZw?oc=5",
+      "outlet": "静岡新聞DIGITAL",
+      "domain": "news.google.com",
+      "published_at": "2026-12-18T21:00:00+00:00",
+      "language": "Japanese",
+      "source_country": "JP",
+      "image": "",
+      "description": "いのち環（めぐ）る浜名湖＝アマモ再生 園児が協力 市民団体が種まき教室 静岡新聞DIGITAL",
+      "themes": [
+        "General seagrass news"
+      ],
+      "taxa": [],
+      "relevance": 6,
+      "discovery_sources": [
+        "Google News RSS"
+      ],
+      "search_route": "Google News Japanese (JP)",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "baseline": false
+    },
+    {
+      "id": "d8c0cac12bbef33232",
+      "title": "DENR finds seagrass beds in good condition as it probes turtle deaths in Romblon - Philippine Information Agency",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMjdQZS1tUm5UVXdSMDNaSzFrb28zSVJkY2RNR1hmaE1obWkzSWR1MEdVOG1sdUFuS2p5SGhoWkNxSl9rcGd6cFVianJhd3FncWZfNF9COXgxNzB2eDVTc1pTb1ZMMzBuQXV3dUNnbXZMcl9kOE1KWmk4bWF0YzBsZjVsOEFsQnJaLVN0RVFWY1JYc2RRSk1nWEl4OWZxU1dTbFVrV1NYT3c?oc=5",
+      "outlet": "Philippine Information Agency",
+      "domain": "news.google.com",
+      "published_at": "2026-12-18T13:48:37+00:00",
+      "language": "Swahili",
+      "source_country": "KE",
+      "image": "",
+      "description": "DENR finds seagrass beds in good condition as it probes turtle deaths in Romblon Philippine Information Agency",
+      "themes": [
+        "Wildlife & biodiversity"
+      ],
+      "taxa": [],
+      "relevance": 12,
+      "discovery_sources": [
+        "Google News RSS"
+      ],
+      "search_route": "Google News Swahili (KE)",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "baseline": false
+    },
     {
       "id": "41f09c7d52506985b1",
       "title": "Mooring technology put to the test in Welsh seagrass conservation trial - Marine Industry News",
@@ -26,7 +148,7 @@
       ],
       "search_route": "Google News English (GB)",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "baseline": false
     },
     {
@@ -50,7 +172,7 @@
       ],
       "search_route": "Google News Chinese (CN)",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "baseline": false
     },
     {
@@ -74,7 +196,7 @@
       ],
       "search_route": "Google News Thai (TH)",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "baseline": false
     },
     {
@@ -98,7 +220,7 @@
       ],
       "search_route": "Google News English (GB)",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "baseline": false
     },
     {
@@ -122,7 +244,7 @@
       ],
       "search_route": "Google News English (GB)",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "baseline": false
     },
     {
@@ -146,7 +268,7 @@
       ],
       "search_route": "Google News Chinese (CN)",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "baseline": false
     },
     {
@@ -170,7 +292,7 @@
       ],
       "search_route": "Google News Korean (KR)",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "baseline": false
     },
     {
@@ -194,7 +316,7 @@
       ],
       "search_route": "Google News English (GB)",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "baseline": false
     },
     {
@@ -218,7 +340,7 @@
       ],
       "search_route": "Google News English (GB)",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "baseline": false
     },
     {
@@ -242,7 +364,7 @@
       ],
       "search_route": "Google News Korean (KR)",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "baseline": false
     },
     {
@@ -338,7 +460,7 @@
       ],
       "search_route": "Google News German (DE)",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "baseline": false
     },
     {
@@ -362,7 +484,7 @@
       ],
       "search_route": "Google News Thai (TH)",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "baseline": false
     },
     {
@@ -434,7 +556,7 @@
       ],
       "search_route": "Google News Thai (TH)",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "baseline": false
     },
     {
@@ -458,7 +580,7 @@
       ],
       "search_route": "Google News Korean (KR)",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "baseline": false
     },
     {
@@ -482,7 +604,7 @@
       ],
       "search_route": "Google News English (US)",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "baseline": false
     },
     {
@@ -506,7 +628,7 @@
       ],
       "search_route": "Google News Indonesian (ID)",
       "first_seen": "2026-12-14",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "baseline": false
     },
     {
@@ -530,7 +652,7 @@
       ],
       "search_route": "Google News Swahili (KE)",
       "first_seen": "2026-12-14",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "baseline": false
     },
     {
@@ -554,7 +676,7 @@
       ],
       "search_route": "Google News German (DE)",
       "first_seen": "2026-12-14",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "baseline": false
     },
     {
@@ -1863,7 +1985,7 @@
       ],
       "search_route": "Google News Japanese (JP)",
       "first_seen": "2026-12-07",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "baseline": false
     },
     {
@@ -27410,7 +27532,7 @@
       ],
       [
         "Japanese",
-        83
+        86
       ],
       [
         "German",
@@ -27426,7 +27548,7 @@
       ],
       [
         "Chinese",
-        59
+        60
       ],
       [
         "Spanish",
@@ -27450,7 +27572,7 @@
       ],
       [
         "Swahili",
-        16
+        17
       ],
       [
         "Hindi",
@@ -27500,7 +27622,7 @@
       ],
       [
         "JP",
-        83
+        86
       ],
       [
         "DE",
@@ -27536,7 +27658,7 @@
       ],
       [
         "CN",
-        27
+        28
       ],
       [
         "China",
@@ -27560,7 +27682,7 @@
       ],
       [
         "KE",
-        16
+        17
       ],
       [
         "IT",
@@ -27750,7 +27872,7 @@
       ],
       [
         "Yahoo!ニュース",
-        10
+        11
       ],
       [
         "koran-jakarta.com",
@@ -27793,6 +27915,10 @@
         7
       ],
       [
+        "生物通",
+        6
+      ],
+      [
         "RRI.co.id",
         6
       ],
@@ -27809,16 +27935,16 @@
         6
       ],
       [
-        "生物通",
-        5
-      ],
-      [
         "163.com",
         5
       ],
       [
         "日テレNEWS NNN",
         5
+      ],
+      [
+        "静岡新聞DIGITAL",
+        4
       ],
       [
         "eco magazine",
@@ -27901,6 +28027,10 @@
         4
       ],
       [
+        "47NEWS",
+        3
+      ],
+      [
         "Oceanographic Magazine",
         3
       ],
@@ -27927,20 +28057,12 @@
       [
         "gzstv.com",
         3
-      ],
-      [
-        "TBS NEWS DIG",
-        3
-      ],
-      [
-        "静岡新聞DIGITAL",
-        3
       ]
     ],
     "themes": [
       [
         "General seagrass news",
-        828
+        832
       ],
       [
         "Restoration",
@@ -27956,7 +28078,7 @@
       ],
       [
         "Wildlife & biodiversity",
-        50
+        51
       ],
       [
         "Development & infrastructure",
@@ -27986,7 +28108,7 @@
     "discovery_sources": [
       [
         "Google News RSS",
-        816
+        821
       ],
       [
         "GDELT",

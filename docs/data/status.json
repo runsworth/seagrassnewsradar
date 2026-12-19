@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T11:36:37.284167+00:00",
+  "generated_at": "2026-12-19T10:59:06.849802+00:00",
   "baseline_mode": false,
   "sources": {
     "gdelt": {
@@ -11,11 +11,14 @@
     },
     "google_news_rss": {
       "name": "Google News RSS",
-      "ok": true,
-      "fetched": 3092,
-      "kept": 23,
-      "feeds": 58,
-      "errors": []
+      "ok": false,
+      "fetched": 3000,
+      "kept": 25,
+      "feeds": 56,
+      "errors": [
+        "German/DE: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Zostera+marina%22&hl=de&gl=DE&ceid=",
+        "Italian/IT: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=praterie+marine+OR+praterie+di+Posidon"
+      ]
     }
   },
   "coverage": {
