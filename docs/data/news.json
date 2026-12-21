@@ -1,10 +1,899 @@
 {
-  "generated_at": "2026-12-20T11:08:15.935250+00:00",
+  "generated_at": "2026-12-21T13:30:52.927303+00:00",
   "baseline_complete": true,
-  "article_count": 1141,
-  "new_today": 3,
+  "article_count": 1179,
+  "new_today": 38,
   "lookback_days_this_run": 4,
   "articles": [
+    {
+      "id": "15d4e3ed15c688ea77",
+      "title": "ทช. เฝ้าระวังสาหร่ายในแหล่งหญ้าทะเลเกาะลิบง จังหวัดตรัง มุ่งศึกษาข้อเท็จจริงและผลกระทบต่อระบบนิเวศด้วยหลักฐานทางวิทยาศาสตร์ - กรมประชาสัมพันธ์",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBqSWJ1eHNaQU5WcThJWHAxRzBUWDg1S3k4bHhSbzMyN0JHT3lMOFFkM0dVOFJjYzRBcEt4a2VBdWRGNXJWRmpDWUpuQmozXzNPUGdOcUFzSnJIYmtmb0ZaTmxLdGxFSzhMQkZiN3BVRjRfcDdpc0E?oc=5",
+      "outlet": "กรมประชาสัมพันธ์",
+      "domain": "news.google.com",
+      "published_at": "2026-12-21T10:20:28+00:00",
+      "language": "Thai",
+      "source_country": "TH",
+      "image": "",
+      "description": "ทช. เฝ้าระวังสาหร่ายในแหล่งหญ้าทะเลเกาะลิบง จังหวัดตรัง มุ่งศึกษาข้อเท็จจริงและผลกระทบต่อระบบนิเวศด้วยหลักฐานทางวิทยาศาสตร์ กรมประชาสัมพันธ์",
+      "themes": [
+        "General seagrass news"
+      ],
+      "taxa": [],
+      "relevance": 6,
+      "discovery_sources": [
+        "Google News RSS"
+      ],
+      "search_route": "Google News Thai (TH)",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "baseline": false
+    },
+    {
+      "id": "1362c361d17768f1b0",
+      "title": "“사라진 바다숲 되살린다”…KB국민은행, 비진도 잘피 복원 - 더게이트",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5xSWZWUlN6c0lwbkdBT191Sm9PdmJrN3lPUEVSLUx6X3p6YTdleWdQbzdtS2dOX282c3RhRVpmQkdldER2YU5kMnpLWHBlVlBPeG5SODJObTNIc1FtVm5RVGl4VjBwQWRK0gFsQVVfeXFMTTZIeFg5ZUVzZUl0MHdTOGwtd3F0SUlWaGlyZHJfdEZ0aGVRX09yMmp1dU5iZGxfYk9xV3dtM0kxYklEd0x0S29LTUsxVEEzR2dfTHlpbDdLZ3Z3dVBEVUhIQkJRSEEwNFk5QjNK?oc=5",
+      "outlet": "더게이트",
+      "domain": "news.google.com",
+      "published_at": "2026-12-21T08:30:00+00:00",
+      "language": "Korean",
+      "source_country": "KR",
+      "image": "",
+      "description": "“사라진 바다숲 되살린다”…KB국민은행, 비진도 잘피 복원 더게이트",
+      "themes": [
+        "General seagrass news"
+      ],
+      "taxa": [],
+      "relevance": 6,
+      "discovery_sources": [
+        "Google News RSS"
+      ],
+      "search_route": "Google News Korean (KR)",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "baseline": false
+    },
+    {
+      "id": "19e4a709f68a7d6a89",
+      "title": "KB Kookmin Bank Plants Seagrass for Third Sea Forest at South Korea's Hallyeohaesang National Park - 파이낸셜뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9lVEJwUTN5YjdqSlFSX0YxMy1mS1p6T0RIZWFMbVJpczhRVk5IVjhBOU1LVWtTbHd6M1pFQWVWOGFoMGFhcnhfYjctTldFUHpJbEg0Zk9VV28?oc=5",
+      "outlet": "파이낸셜뉴스",
+      "domain": "news.google.com",
+      "published_at": "2026-12-21T06:19:21+00:00",
+      "language": "English",
+      "source_country": "US",
+      "image": "",
+      "description": "KB Kookmin Bank Plants Seagrass for Third Sea Forest at South Korea's Hallyeohaesang National Park 파이낸셜뉴스",
+      "themes": [
+        "General seagrass news"
+      ],
+      "taxa": [],
+      "relevance": 6,
+      "discovery_sources": [
+        "Google News RSS"
+      ],
+      "search_route": "Google News English (US)",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "baseline": false
+    },
+    {
+      "id": "6fb42fa67208f74bbf",
+      "title": "KB국민은행, 통영 비진도에 세 번째 잘피숲 조성 - 스페셜경제",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9na2dacE5Bb0QxaTdqelpkQXNrRjNoV0o2MWItRGlBRTlZZFh1YnVORktKcV9Vdkh2Q0I5a1poYl9HOG5Pc29SV2tPcXVRU3FHYTJGbWFpTHhrWHY4dDgydE9lbUxid2d6SXZBeg?oc=5",
+      "outlet": "스페셜경제",
+      "domain": "news.google.com",
+      "published_at": "2026-12-21T06:08:36+00:00",
+      "language": "Korean",
+      "source_country": "KR",
+      "image": "",
+      "description": "KB국민은행, 통영 비진도에 세 번째 잘피숲 조성 스페셜경제",
+      "themes": [
+        "General seagrass news"
+      ],
+      "taxa": [],
+      "relevance": 6,
+      "discovery_sources": [
+        "Google News RSS"
+      ],
+      "search_route": "Google News Korean (KR)",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "baseline": false
+    },
+    {
+      "id": "6f47c81f72b20e5784",
+      "title": "KB국민은행, 통영 비진도 연안에 세 번째 ‘KB바다숲’…잘피 4천 제곱미터 이식 - 공감신문",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9hVDhydkZkZzBsV2daU243akhjRU93SEZqRi1FTEduYmlMOTA1TTdDY0RMSFRkMV9MZWI4OEU0c29iekxaYnhoUWxTZGlvMHhKMTlwY29SN0xOV2ZWRUZTeGsxUUVYQVdS?oc=5",
+      "outlet": "공감신문",
+      "domain": "news.google.com",
+      "published_at": "2026-12-21T04:45:23+00:00",
+      "language": "Korean",
+      "source_country": "KR",
+      "image": "",
+      "description": "KB국민은행, 통영 비진도 연안에 세 번째 ‘KB바다숲’…잘피 4천 제곱미터 이식 공감신문",
+      "themes": [
+        "General seagrass news"
+      ],
+      "taxa": [],
+      "relevance": 6,
+      "discovery_sources": [
+        "Google News RSS"
+      ],
+      "search_route": "Google News Korean (KR)",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "baseline": false
+    },
+    {
+      "id": "05acc9314759461ca1",
+      "title": "통영 비진도에 1만㎡ 규모 잘피 바다숲 조성 - 통영신문",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE45STlQUmRmSTZjdUtLcWN2NFVqa1NFUUhDWUo5VHFlYW5KNEFNWGl6T3RqdC12QkpsLTJZZTdBWTZNU1dCR3NZSTBDWHJuelRudWIyTkVaeWp6V0lISlN2Q2VvcG9MWG43WW1IVjJzUFXSAXNBVV95cUxPZ2RCSDg4eHZXSW42TGdEVVhLMFUyakFpeUhYM2dHQzZ6cEIyclN5TFgtNEN3NGY4dGRfdWxrTVpFckFrakJKbF9ORTgybEJBSE9SLWlRclhCZ2JpR0V1R29zNDBURGktSlJGZzEtWDh5TTJR?oc=5",
+      "outlet": "통영신문",
+      "domain": "news.google.com",
+      "published_at": "2026-12-21T04:22:10+00:00",
+      "language": "Korean",
+      "source_country": "KR",
+      "image": "",
+      "description": "통영 비진도에 1만㎡ 규모 잘피 바다숲 조성 통영신문",
+      "themes": [
+        "General seagrass news"
+      ],
+      "taxa": [],
+      "relevance": 6,
+      "discovery_sources": [
+        "Google News RSS"
+      ],
+      "search_route": "Google News Korean (KR)",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "baseline": false
+    },
+    {
+      "id": "dedc3613a04ea45511",
+      "title": "KB국민은행, 통영 비진도에 1만㎡ 잘피숲 조성…남해안 누적 3만㎡ 확대 - 비즈니스플러스",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBONmxlZTF0Ul90TDBzNGl3Q2YzSkdWSEctVVNOeGtVeHRfZW5pWGVFM0RSWVd1TnE5emVpMUJzUGxVZ1pmakZDU2xKQm5QVlEydjRlUzVMRVpIS2tBNUR1bWVNbW9Pd21wZnU2ZjJKdw?oc=5",
+      "outlet": "비즈니스플러스",
+      "domain": "news.google.com",
+      "published_at": "2026-12-21T03:32:05+00:00",
+      "language": "Korean",
+      "source_country": "KR",
+      "image": "",
+      "description": "KB국민은행, 통영 비진도에 1만㎡ 잘피숲 조성…남해안 누적 3만㎡ 확대 비즈니스플러스",
+      "themes": [
+        "General seagrass news"
+      ],
+      "taxa": [],
+      "relevance": 6,
+      "discovery_sources": [
+        "Google News RSS"
+      ],
+      "search_route": "Google News Korean (KR)",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "baseline": false
+    },
+    {
+      "id": "8aaa15e230ac5ec43e",
+      "title": "KB국민은행, 통영 비진도에 세 번째 'KB바다숲' 조성…잘피 4,000㎡ 이식 - IT타임스",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1CbXVlX29lODA3UC1DS0tsZnByd3FlT1V3WDJyQnpTSVZPQmpXVTh2YmxISjJIdElMZDduQV9KSjV5M2RYR0MtSC1XckFKNTdKeVlrejdwRENuOHRYOGdVc1ppeEV5TFZC?oc=5",
+      "outlet": "IT타임스",
+      "domain": "news.google.com",
+      "published_at": "2026-12-21T03:15:31+00:00",
+      "language": "Korean",
+      "source_country": "KR",
+      "image": "",
+      "description": "KB국민은행, 통영 비진도에 세 번째 'KB바다숲' 조성…잘피 4,000㎡ 이식 IT타임스",
+      "themes": [
+        "General seagrass news"
+      ],
+      "taxa": [],
+      "relevance": 6,
+      "discovery_sources": [
+        "Google News RSS"
+      ],
+      "search_route": "Google News Korean (KR)",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "baseline": false
+    },
+    {
+      "id": "7022c7e1c1bab5969a",
+      "title": "KB국민은행, 남해·사천 이어 통영까지…‘KB바다숲’ 잘피 이식 완료 - 뉴스;트리",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE84OG45aUp5aXFyZXZscDRqTzdMbVdSeUp4VjlVREpWTkQtWWZEa1FMMHFJQ0hnQUxVU0pVOG9uMTkxN2dDYXJhejNXN1ZPS0xva1RZd2JxS1VRWC1mYUFWWEtB?oc=5",
+      "outlet": "뉴스;트리",
+      "domain": "news.google.com",
+      "published_at": "2026-12-21T03:03:46+00:00",
+      "language": "Korean",
+      "source_country": "KR",
+      "image": "",
+      "description": "KB국민은행, 남해·사천 이어 통영까지…‘KB바다숲’ 잘피 이식 완료 뉴스;트리",
+      "themes": [
+        "General seagrass news"
+      ],
+      "taxa": [],
+      "relevance": 6,
+      "discovery_sources": [
+        "Google News RSS"
+      ],
+      "search_route": "Google News Korean (KR)",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "baseline": false
+    },
+    {
+      "id": "75927eb488b65aa959",
+      "title": "KB국민은행, 통영 비진도 연안에 잘피 바다숲 조성 - 서울타임즈뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9weEtfSHdCQkJ2RHlnWDEtaDRDdmdNZkxoOUt0c1gzN2Y1Z3ZndG5rc3dsZC1jRERGczlSeHpGUGhNS0FmM29FaVVVNEtMZmJKdmtfVDNaMUYxcFFZaFNNdlIxOGF5alRnbnlR?oc=5",
+      "outlet": "서울타임즈뉴스",
+      "domain": "news.google.com",
+      "published_at": "2026-12-21T02:41:12+00:00",
+      "language": "Korean",
+      "source_country": "KR",
+      "image": "",
+      "description": "KB국민은행, 통영 비진도 연안에 잘피 바다숲 조성 서울타임즈뉴스",
+      "themes": [
+        "General seagrass news"
+      ],
+      "taxa": [],
+      "relevance": 6,
+      "discovery_sources": [
+        "Google News RSS"
+      ],
+      "search_route": "Google News Korean (KR)",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "baseline": false
+    },
+    {
+      "id": "0fc1d87d0b2fc3f57f",
+      "title": "KB국민은행, 한려해상국립공원에 잘피숲 복원 - 국토경제",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5oQ3Z5Y3BpOEYyRTFJbVlvaFpHY2VFRmNEanFzRXMzWTdvdkZBVE5rVm5vMHltU0pmc0Yya3Q2Ry1IeGJxQlA5eFBGVlVKT090cjlVRi1UOU92VmZ3Wk9aVWt0T2lTVzFrUnfSAW5BVV95cUxOSUhmNFNGOGJzQWVvaW1SZXpueC1KT0ZIdno4YWpXcTA0TlpIVkE1eDZkYmpQLTdVWTkxYnNia2Q4MnRGTDRtOWRlMjJyMXFmWHBNRDhrVEtqTU9JUTR2SExCSFNfTndCdENHVVRLQQ?oc=5",
+      "outlet": "국토경제",
+      "domain": "news.google.com",
+      "published_at": "2026-12-21T02:38:42+00:00",
+      "language": "Korean",
+      "source_country": "KR",
+      "image": "",
+      "description": "KB국민은행, 한려해상국립공원에 잘피숲 복원 국토경제",
+      "themes": [
+        "General seagrass news"
+      ],
+      "taxa": [],
+      "relevance": 6,
+      "discovery_sources": [
+        "Google News RSS"
+      ],
+      "search_route": "Google News Korean (KR)",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "baseline": false
+    },
+    {
+      "id": "615f00c0afa8ec5cd7",
+      "title": "에코피스아시아·KB국민은행, 통영 비진도에 1만㎡ 잘피숲 조성 추진 - 씨원뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9xS3c1VE5jdnRqQ0FUQ0U5OEV5amQwQlNBOEM3eXJqUE9UTXlXWXNsclU4QTNhSmpfWU5PREtiTlFwU0xrckdqdjZPS1RVQnhhUW1kWGNoOERfT3JwTUlvZmNsVnVTR0U?oc=5",
+      "outlet": "씨원뉴스",
+      "domain": "news.google.com",
+      "published_at": "2026-12-21T02:32:58+00:00",
+      "language": "Korean",
+      "source_country": "KR",
+      "image": "",
+      "description": "에코피스아시아·KB국민은행, 통영 비진도에 1만㎡ 잘피숲 조성 추진 씨원뉴스",
+      "themes": [
+        "General seagrass news"
+      ],
+      "taxa": [],
+      "relevance": 6,
+      "discovery_sources": [
+        "Google News RSS"
+      ],
+      "search_route": "Google News Korean (KR)",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "baseline": false
+    },
+    {
+      "id": "b35ce9501b35706aa0",
+      "title": "KB국민은행, 탄소 품는 바닷속 숲 되살린다…남해안에 잘피숲 3만㎡ 조성 - 이코노미사이언스",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9qdTgxc3RsMkY1TlhlTHJ0cy04ZlpIMjJ0X3dPeDZmQ1RQSG1TY0tfazZ4WmRadjVQUTRDejVBcF9MS2dKc1doeHdCblh2eFE5Tjdyd29uOVBMR255R3dicmZtdlpXSlM0M0tuc01tQQ?oc=5",
+      "outlet": "이코노미사이언스",
+      "domain": "news.google.com",
+      "published_at": "2026-12-21T02:13:05+00:00",
+      "language": "Korean",
+      "source_country": "KR",
+      "image": "",
+      "description": "KB국민은행, 탄소 품는 바닷속 숲 되살린다…남해안에 잘피숲 3만㎡ 조성 이코노미사이언스",
+      "themes": [
+        "General seagrass news"
+      ],
+      "taxa": [],
+      "relevance": 6,
+      "discovery_sources": [
+        "Google News RSS"
+      ],
+      "search_route": "Google News Korean (KR)",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "baseline": false
+    },
+    {
+      "id": "89760ba853e6ba5a56",
+      "title": "KB국민은행, 세 번째 ‘KB바다숲’ 조성... 통영 비진도 연안에 잘피 이식 - 뉴스메카",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9nR3J4RUc4NEZYUUh0ZWFjMnRxbkZCd0EwQmVjd05xMGtWNTdnSy1WcmtjNVVNcWROSXZlWUtXaVJlaUtUWVZFY2VWaXh4Tk12YzJtWkNHaTc2OVlUcndNMG9lMmwzRWM?oc=5",
+      "outlet": "뉴스메카",
+      "domain": "news.google.com",
+      "published_at": "2026-12-21T01:32:04+00:00",
+      "language": "Korean",
+      "source_country": "KR",
+      "image": "",
+      "description": "KB국민은행, 세 번째 ‘KB바다숲’ 조성... 통영 비진도 연안에 잘피 이식 뉴스메카",
+      "themes": [
+        "General seagrass news"
+      ],
+      "taxa": [],
+      "relevance": 6,
+      "discovery_sources": [
+        "Google News RSS"
+      ],
+      "search_route": "Google News Korean (KR)",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "baseline": false
+    },
+    {
+      "id": "538fec9f6b517b357e",
+      "title": "KB국민은행, 통영 비진도에 바다숲 조성…잘피 4000㎡ 이식 - 이지경제",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9mSGNoV3hGREU5MEswZ3plRHVhY2NQWVI0eFdrZGRicU40VEhnX2RWSWFmb0huS0lFWWRaRF9jSWRxZ1d1azZOYmZocTMtbnZkZkdNbktuRFFOTTk4eXdvMG1mSWdEdnJjUGk1UzhR?oc=5",
+      "outlet": "이지경제",
+      "domain": "news.google.com",
+      "published_at": "2026-12-21T01:27:30+00:00",
+      "language": "Korean",
+      "source_country": "KR",
+      "image": "",
+      "description": "KB국민은행, 통영 비진도에 바다숲 조성…잘피 4000㎡ 이식 이지경제",
+      "themes": [
+        "General seagrass news"
+      ],
+      "taxa": [],
+      "relevance": 6,
+      "discovery_sources": [
+        "Google News RSS"
+      ],
+      "search_route": "Google News Korean (KR)",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "baseline": false
+    },
+    {
+      "id": "3f82bf4ce73fb7af3b",
+      "title": "KB국민은행, 통영 비진도에 잘피 이식…내년까지 남해안 바다숲 3만㎡ 조성 - moneystorm.kr",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9ha2V1Tjg1bTl5ai12WGtpdTI0cTBfdW40aEFsdVhtMzlqRjBuamZJVkxFZWF6WklmdnFxcUk3M1A0NW05eHRXNG9jWTFHalRVU1ZhaDQ5X0I3ekREU0V1Z3I3YTNOLUNOaFE?oc=5",
+      "outlet": "moneystorm.kr",
+      "domain": "news.google.com",
+      "published_at": "2026-12-21T01:18:33+00:00",
+      "language": "Korean",
+      "source_country": "KR",
+      "image": "",
+      "description": "KB국민은행, 통영 비진도에 잘피 이식…내년까지 남해안 바다숲 3만㎡ 조성 moneystorm.kr",
+      "themes": [
+        "Climate & heat"
+      ],
+      "taxa": [],
+      "relevance": 6,
+      "discovery_sources": [
+        "Google News RSS"
+      ],
+      "search_route": "Google News Korean (KR)",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "baseline": false
+    },
+    {
+      "id": "33fa338e8c0ea139a6",
+      "title": "[경제스냅] KB국민은행, 한려해상공원에 잘피 성체 이식…'3호 바다숲' - 연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8wdGJRV3ZlZWpiNjZHUDZRcFNZSTk0Um15UVZmY1Z2WlRCUWJuNmRseS1EZzhfSGRqbkdfLU9pRTVqeVAxWWZQZzdrcFpwY0J1cjNPUmkwaW5JNzjSAWBBVV95cUxNX1dHWEdLOUFydnNZeVR2RnE1VzI3NW9CVGRRa0kybG5VYlYwY2g0R21zeUxmeF9kSHpjc1pBbWFKQTRjazBINWtoYldMYUFoZ3dOMTk1bDVxQ25NQU1PZVM?oc=5",
+      "outlet": "연합뉴스",
+      "domain": "news.google.com",
+      "published_at": "2026-12-21T01:17:12+00:00",
+      "language": "Korean",
+      "source_country": "KR",
+      "image": "",
+      "description": "[경제스냅] KB국민은행, 한려해상공원에 잘피 성체 이식…'3호 바다숲' 연합뉴스",
+      "themes": [
+        "General seagrass news"
+      ],
+      "taxa": [],
+      "relevance": 6,
+      "discovery_sources": [
+        "Google News RSS"
+      ],
+      "search_route": "Google News Korean (KR)",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "baseline": false
+    },
+    {
+      "id": "686c869c9c657bf266",
+      "title": "바다 사막화 막는 잘피…KB국민은행, 통영 앞바다에 숲 만든다 - 스포츠한국",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5kN1pYVnNEVnc4c3hTd1lTYzVOZzF4eTRXenhxWmNjS3kyLUJfbndyWGR0ZDBiMnM5dkp2eXYzbl91ajltUmNXT241Q3NjWk9zbjRGNjA2dTQ4cU81eWprNkdTYTdiYUItVWtlcXdMZmXSAXRBVV95cUxPdGp6d3pjWEtfR085Y2RfWlBMcHpGR01GRDY1SUthdnZGT0tEaklDeTl5WkhELWk3NXNEaW5GcjlVMjFzTlJKcm1OejdzMXlTQV9zZ0tBQWxKODlXank4N1BRNzh6UlRZNndYNVVwVHctX0lxTQ?oc=5",
+      "outlet": "스포츠한국",
+      "domain": "news.google.com",
+      "published_at": "2026-12-21T01:10:43+00:00",
+      "language": "Korean",
+      "source_country": "KR",
+      "image": "",
+      "description": "바다 사막화 막는 잘피…KB국민은행, 통영 앞바다에 숲 만든다 스포츠한국",
+      "themes": [
+        "General seagrass news"
+      ],
+      "taxa": [],
+      "relevance": 6,
+      "discovery_sources": [
+        "Google News RSS"
+      ],
+      "search_route": "Google News Korean (KR)",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "baseline": false
+    },
+    {
+      "id": "040d2582ba002d6fb8",
+      "title": "KB국민은행, 통영 비진도에 세 번째 바다숲 조성…잘피 복원으로 해양생태계 지킨다 - 워크투데이",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBvRmlMOXcxdkVGdVFIMXpTby1JWWhsNklESUpOajdKLUZoaUI2ODRzbC1zVEdDdmFvZ3VnLWNYaV9HTE1PeEZjQU5DbnY1RTlYaXB3SHk4dG1NeXB6MUN0aFJMOUdQLTk3YXNERA?oc=5",
+      "outlet": "워크투데이",
+      "domain": "news.google.com",
+      "published_at": "2026-12-21T01:05:34+00:00",
+      "language": "Korean",
+      "source_country": "KR",
+      "image": "",
+      "description": "KB국민은행, 통영 비진도에 세 번째 바다숲 조성…잘피 복원으로 해양생태계 지킨다 워크투데이",
+      "themes": [
+        "General seagrass news"
+      ],
+      "taxa": [],
+      "relevance": 6,
+      "discovery_sources": [
+        "Google News RSS"
+      ],
+      "search_route": "Google News Korean (KR)",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "baseline": false
+    },
+    {
+      "id": "04b2f0dda3f222a5ab",
+      "title": "바다 사막화 막는 '잘피숲'…KB국민은행, 해양생태계 복원 사업 확대 - 파이낸셜포스트",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5XZTNpTFBxMjFpeG5BQW82akctNDNUSERXY0JOaEJFWng2STdCcFAxMmFCd1VnYk1UU2NoRlo5VFQwRV83Y2NrU2pwYzJLODlwNVZBb05rVHc4WDVPQm1iTGxPdVd2RWtfYjZkZEk0YUtvanZf?oc=5",
+      "outlet": "파이낸셜포스트",
+      "domain": "news.google.com",
+      "published_at": "2026-12-21T00:58:27+00:00",
+      "language": "Korean",
+      "source_country": "KR",
+      "image": "",
+      "description": "바다 사막화 막는 '잘피숲'…KB국민은행, 해양생태계 복원 사업 확대 파이낸셜포스트",
+      "themes": [
+        "General seagrass news"
+      ],
+      "taxa": [],
+      "relevance": 6,
+      "discovery_sources": [
+        "Google News RSS"
+      ],
+      "search_route": "Google News Korean (KR)",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "baseline": false
+    },
+    {
+      "id": "9fa216ceff29f1088c",
+      "title": "KB Kookmin Bank expands seagrass restoration project - The Korea News Plus",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE0tS293aHBrZEtrQ19nYlJwczBrTEhPVmk2enFrLTZwLWFfSHVQVTRXcV9HWGE5TDF4eWdiR1M2Q3AwSUJqTEpudnM2TWRaMGdfVGlYWVBYbXBSd1kzcU8xWmd1bkRXNEc3NUpxeHdmR3k5NDNkTndr?oc=5",
+      "outlet": "The Korea News Plus",
+      "domain": "news.google.com",
+      "published_at": "2026-12-21T00:57:01+00:00",
+      "language": "English",
+      "source_country": "US",
+      "image": "",
+      "description": "KB Kookmin Bank expands seagrass restoration project The Korea News Plus",
+      "themes": [
+        "Restoration"
+      ],
+      "taxa": [],
+      "relevance": 6,
+      "discovery_sources": [
+        "Google News RSS"
+      ],
+      "search_route": "Google News English (US)",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "baseline": false
+    },
+    {
+      "id": "06c381feca6fe1f1d4",
+      "title": "KB국민은행, 통영 비진도에 세 번째 'KB바다숲'...잘피 4000㎡ 이식 - 중앙이코노미뉴스",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1zNlVZWUFhTkZ0QUJvQ1BjOG0zWnJHekh2bXEyVHhVaXM0dkZQemFhOWk1RG5rREszNy02M3lUcko5MFd0RE9ZUjh2QkI4ZkloMXgwN285NHJaQ0JHWVlBRy1vS3ZKMXVpMTZUalFjRGlfUQ?oc=5",
+      "outlet": "중앙이코노미뉴스",
+      "domain": "news.google.com",
+      "published_at": "2026-12-21T00:50:43+00:00",
+      "language": "Korean",
+      "source_country": "KR",
+      "image": "",
+      "description": "KB국민은행, 통영 비진도에 세 번째 'KB바다숲'...잘피 4000㎡ 이식 중앙이코노미뉴스",
+      "themes": [
+        "General seagrass news"
+      ],
+      "taxa": [],
+      "relevance": 6,
+      "discovery_sources": [
+        "Google News RSS"
+      ],
+      "search_route": "Google News Korean (KR)",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "baseline": false
+    },
+    {
+      "id": "7366308d5ca3f30acd",
+      "title": "KB국민은행, 비진도 연안 4000㎡에 잘피 이식 - 더리포트",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1rNkpoWkJBVWNnQ2YybXNzZzlYZzB5R2ZlcGEzcTAya2JhbngtN0s3UE1Za0VmVXVXdl9PRnBmUFJiTjBmTHlSWFJYNDJod0hPT3B4cHAwVF9zRk43ZWJtMXE4b1NVT0Z2QzRVOTRR?oc=5",
+      "outlet": "더리포트",
+      "domain": "news.google.com",
+      "published_at": "2026-12-21T00:50:00+00:00",
+      "language": "Korean",
+      "source_country": "KR",
+      "image": "",
+      "description": "KB국민은행, 비진도 연안 4000㎡에 잘피 이식 더리포트",
+      "themes": [
+        "General seagrass news"
+      ],
+      "taxa": [],
+      "relevance": 6,
+      "discovery_sources": [
+        "Google News RSS"
+      ],
+      "search_route": "Google News Korean (KR)",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "baseline": false
+    },
+    {
+      "id": "aa4b33a3bb2e0a1f88",
+      "title": "KB국민은행, 통영 비진도에 세 번째 바다숲 조성…잘피 4000㎡ 이식 - 한스경제",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE04eW9iTm5pYmJLSDZGWVZ4VklNaDZLVHVDQkNNSmNkZGlmd2hKa0dSM0t4S1BfS1NnZTdKOUNFakQyUk5Od0RZblhNWDV1a2hRLVZrOE1CREZmMm5IcFRCaWcyc2wzUW1PaFhmcdIBb0FVX3lxTFBhM1I1V0hWeEVkQ0hILVFQN25EcGJpNFZCeWhhTjUwRXhFaF80Uk5tYU0wc3FCOWhFMVc4OG5UN1h4UW1rTXg3dE5EYjBMX1F4MHpZX3AwOU5zN1NqYlRRZGpycFBnMi1ib0VZbVl6RQ?oc=5",
+      "outlet": "한스경제",
+      "domain": "news.google.com",
+      "published_at": "2026-12-21T00:50:00+00:00",
+      "language": "Korean",
+      "source_country": "KR",
+      "image": "",
+      "description": "KB국민은행, 통영 비진도에 세 번째 바다숲 조성…잘피 4000㎡ 이식 한스경제",
+      "themes": [
+        "General seagrass news"
+      ],
+      "taxa": [],
+      "relevance": 6,
+      "discovery_sources": [
+        "Google News RSS"
+      ],
+      "search_route": "Google News Korean (KR)",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "baseline": false
+    },
+    {
+      "id": "75c23c00017fca3e5a",
+      "title": "KB국민은행, 통영 비진도 연안에 잘피 성체 이식…“해양생태계 복원” - 헤럴드경제",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1PbU5qMnVYbUVfRm01amc0TVQxRmdzNlZ2bDRkWWlDMmVUcW84UmlYU1VBQzRGSTFKUmZDSlcteEtHeTE5bzdaZEdMODJTOXV3OXNkWnpB?oc=5",
+      "outlet": "헤럴드경제",
+      "domain": "news.google.com",
+      "published_at": "2026-12-21T00:43:48+00:00",
+      "language": "Korean",
+      "source_country": "KR",
+      "image": "",
+      "description": "KB국민은행, 통영 비진도 연안에 잘피 성체 이식…“해양생태계 복원” 헤럴드경제",
+      "themes": [
+        "General seagrass news"
+      ],
+      "taxa": [],
+      "relevance": 6,
+      "discovery_sources": [
+        "Google News RSS"
+      ],
+      "search_route": "Google News Korean (KR)",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "baseline": false
+    },
+    {
+      "id": "5fbf382406d1f7707e",
+      "title": "사라지는 해양생물의 보금자리 지킨다...KB국민은행, 잘피숲 복원 확대 - 소비자경제",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1SYTdRa2FBU2pHUkRVUjdfNVgtMmV0Z0JuVTl1bEM1dHpkUHFkR25BRUZqd2hJMkZjRWU5V2w0aU52aDVVU21CUV9jRnhzUGd6bU4wSDdNNm5vS1I2OUhMLTMxbnNQUDgzRkE?oc=5",
+      "outlet": "소비자경제",
+      "domain": "news.google.com",
+      "published_at": "2026-12-21T00:40:46+00:00",
+      "language": "Korean",
+      "source_country": "KR",
+      "image": "",
+      "description": "사라지는 해양생물의 보금자리 지킨다...KB국민은행, 잘피숲 복원 확대 소비자경제",
+      "themes": [
+        "General seagrass news"
+      ],
+      "taxa": [],
+      "relevance": 6,
+      "discovery_sources": [
+        "Google News RSS"
+      ],
+      "search_route": "Google News Korean (KR)",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "baseline": false
+    },
+    {
+      "id": "546f0add2725f281d9",
+      "title": "KB국민은행, 한려해상국립공원에 ‘KB바다숲’ 조성…잘피숲 복원 확대 - 나눔경제뉴스",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBmQ2Y0YW91ODBSRkExc0NtT0U4Zjd6MjJLSVVZZFRmX1dZN2IzRVJ1VWE5el9VR3I2TWVSVEVoY3dUSDNaSF93MHNpYldzbW5QdkVmMWxMNVViRmRxa2xhVE9yZzNDXzZBXzVQQQ?oc=5",
+      "outlet": "나눔경제뉴스",
+      "domain": "news.google.com",
+      "published_at": "2026-12-21T00:39:30+00:00",
+      "language": "Korean",
+      "source_country": "KR",
+      "image": "",
+      "description": "KB국민은행, 한려해상국립공원에 ‘KB바다숲’ 조성…잘피숲 복원 확대 나눔경제뉴스",
+      "themes": [
+        "General seagrass news"
+      ],
+      "taxa": [],
+      "relevance": 6,
+      "discovery_sources": [
+        "Google News RSS"
+      ],
+      "search_route": "Google News Korean (KR)",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "baseline": false
+    },
+    {
+      "id": "925a3aa5fccb2c5a67",
+      "title": "KB국민은행, 잘피숲 복원 국립공원까지 확대…남해안 3만㎡ 조성 - 더트래커",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1weHFYaUJPM1BpZFN1VDVEVjAteFF0akJIcUxiN0JDc1hadWpPUTdpR2pVNVF1WlNlbTY2TzUxNUg2b092TUJkQlk1R1VQUXBOLV8zdHpUOUs?oc=5",
+      "outlet": "더트래커",
+      "domain": "news.google.com",
+      "published_at": "2026-12-21T00:35:56+00:00",
+      "language": "Korean",
+      "source_country": "KR",
+      "image": "",
+      "description": "KB국민은행, 잘피숲 복원 국립공원까지 확대…남해안 3만㎡ 조성 더트래커",
+      "themes": [
+        "General seagrass news"
+      ],
+      "taxa": [],
+      "relevance": 6,
+      "discovery_sources": [
+        "Google News RSS"
+      ],
+      "search_route": "Google News Korean (KR)",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "baseline": false
+    },
+    {
+      "id": "5ffc16b9bd31831867",
+      "title": "KB국민은행, 통영 비진도에 잘피숲 4000㎡ 조성 - 시사코리아",
+      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1mUmlBTDhQMmlfdE9EOWJNX0hpRS15YTNNTWJfQUYzWV9YRW56UUNRYTNUcVhfUXZ6c1RqUmoybDRnWGxCdlE?oc=5",
+      "outlet": "시사코리아",
+      "domain": "news.google.com",
+      "published_at": "2026-12-21T00:30:00+00:00",
+      "language": "Korean",
+      "source_country": "KR",
+      "image": "",
+      "description": "KB국민은행, 통영 비진도에 잘피숲 4000㎡ 조성 시사코리아",
+      "themes": [
+        "General seagrass news"
+      ],
+      "taxa": [],
+      "relevance": 6,
+      "discovery_sources": [
+        "Google News RSS"
+      ],
+      "search_route": "Google News Korean (KR)",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "baseline": false
+    },
+    {
+      "id": "a197e00bfb63be3dd2",
+      "title": "“남해·사천·통영 잇는 ‘KB바다숲’…잘피숲 3만㎡로 바다 사막화 막는다” - 뉴스로드",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5GMUJVenlHSzJNbVJrM2ZyNm5DSk91WEUtbmFkQWVEanJfRV9OZDRyN0JId2hadWhSWVhfeThUY3dPZGZ6UXNsTGRxZ2VkcGNIVEdTaWs5QzZaZXVLMlhocGFqQ0p0aWpXdXZn0gFvQVVfeXFMUEpYc0NnWFF2SFZPSmp6emNHZVVmQ1FqRnFtVEEzTGlEQVFQcGxWaUl0WEdRTVZMd29JdDRBOTVhWTRUTGRScC1MMGFCZHdOdjRfalFzWF9EWURoNVBlRDRQZUtpR2VxOXYzeGNOVmk0?oc=5",
+      "outlet": "뉴스로드",
+      "domain": "news.google.com",
+      "published_at": "2026-12-21T00:28:51+00:00",
+      "language": "Korean",
+      "source_country": "KR",
+      "image": "",
+      "description": "“남해·사천·통영 잇는 ‘KB바다숲’…잘피숲 3만㎡로 바다 사막화 막는다” 뉴스로드",
+      "themes": [
+        "General seagrass news"
+      ],
+      "taxa": [],
+      "relevance": 6,
+      "discovery_sources": [
+        "Google News RSS"
+      ],
+      "search_route": "Google News Korean (KR)",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "baseline": false
+    },
+    {
+      "id": "2c60a7814e5600b0ea",
+      "title": "KB국민은행, 통영 비진도에 4,000㎡ 잘피숲 복원…남해안 해양생태계 회복 추진 - 일요주간",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBPWHRld0FoNE1sWVAyOHRsSFpDQUFndVhsa3dxaTZuNXhNS1ZqZXB5ZE9jY1JwNnB5TXhWLVFBTng3TG43cnFLZkN6d3JLMVdsTjFqelYtMVNta1ZSS19oNzRiRERMdlQwZFNFU1hxYmJrU193VGFTbNIBckFVX3lxTE1GXzhqdE1VUGxmdGNBcm1hcEFPbU5fR0lranc1eVRmTHFqQkJ6aGppNDhPR0FfQWNWNmE4YVZidXpjSGRvZUJBOHE4M1k4emoxSW5VQWxJNWM4dzN5N1RNVG5mcWFXTVRSRVlPbWlEUDNTUQ?oc=5",
+      "outlet": "일요주간",
+      "domain": "news.google.com",
+      "published_at": "2026-12-21T00:16:45+00:00",
+      "language": "Korean",
+      "source_country": "KR",
+      "image": "",
+      "description": "KB국민은행, 통영 비진도에 4,000㎡ 잘피숲 복원…남해안 해양생태계 회복 추진 일요주간",
+      "themes": [
+        "General seagrass news"
+      ],
+      "taxa": [],
+      "relevance": 6,
+      "discovery_sources": [
+        "Google News RSS"
+      ],
+      "search_route": "Google News Korean (KR)",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "baseline": false
+    },
+    {
+      "id": "bbc710afac609ab7ea",
+      "title": "국민은행, 통영 비진도에 잘피숲 복원…2027년까지 3만㎡ 조성 - 데일리한국",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1iTmdYMmFGVmlkOWItSFVLeU5kVS1XdGFiYjlzV0JUanVMSFdrOWxsR3JRRzhIQWN2cmRBZG5OclIyY0t0Mm1aWEQzSXF5VzJPUUlnc20wTEEyeFMySTdSU1dTV2xybzE2aVFLMVdIa9IBc0FVX3lxTFBjS3NRWTdYRzB0SGZ6WXZiQVBVMXctaWc2LXRJb0oxNHJBdXlfbjRuR1VjNTZ6dVlWWlV3TW9QeFYxQ3Njazd0MFFIcW5QaXhYcTJZek9kLUN6YXlIcFlOYWRxZzdINUpaZXdHdlFEbU9jNmM?oc=5",
+      "outlet": "데일리한국",
+      "domain": "news.google.com",
+      "published_at": "2026-12-21T00:16:28+00:00",
+      "language": "Korean",
+      "source_country": "KR",
+      "image": "",
+      "description": "국민은행, 통영 비진도에 잘피숲 복원…2027년까지 3만㎡ 조성 데일리한국",
+      "themes": [
+        "General seagrass news"
+      ],
+      "taxa": [],
+      "relevance": 6,
+      "discovery_sources": [
+        "Google News RSS"
+      ],
+      "search_route": "Google News Korean (KR)",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "baseline": false
+    },
+    {
+      "id": "f4a133546a7b17efdf",
+      "title": "KB국민은행, 한려해상국립공원에 ‘KB바다숲’ 조성…4000㎡ 잘피 이식 완료 - 이코노뉴스",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5VNkVyZmVWNTNaWXdLalkwQjB5MnFqU21hN3RFbzJpRmJpRmJYX1ItTHB6OHp1azNFUDItbkwxcm1KNTEyQVk5UDQ5MmgzbFpkX18wYTIxamgtdGljZ3pjRlRmQi1BWVc4ZWFrM2JmQQ?oc=5",
+      "outlet": "이코노뉴스",
+      "domain": "news.google.com",
+      "published_at": "2026-12-21T00:13:29+00:00",
+      "language": "Korean",
+      "source_country": "KR",
+      "image": "",
+      "description": "KB국민은행, 한려해상국립공원에 ‘KB바다숲’ 조성…4000㎡ 잘피 이식 완료 이코노뉴스",
+      "themes": [
+        "General seagrass news"
+      ],
+      "taxa": [],
+      "relevance": 6,
+      "discovery_sources": [
+        "Google News RSS"
+      ],
+      "search_route": "Google News Korean (KR)",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "baseline": false
+    },
+    {
+      "id": "28254033cfd3dc1126",
+      "title": "KB국민은행, 통영 비진도에 세 번째 바다숲 조성…잘피 복원 확대 - 일요경제",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBoMEdVVDN0RHZsSkJfY1h0bmJBaTA5eVFKRGRMYXY0cTVZYngzZzZTUGxJNndJMlBCQ3NvaDl6VkJ1Z0pFOWdfVXVEQ2M3WTQzdlR6LVJ1WXpNRFNQUG1QcGNlc1prNGVHNFV0bElB?oc=5",
+      "outlet": "일요경제",
+      "domain": "news.google.com",
+      "published_at": "2026-12-21T00:01:07+00:00",
+      "language": "Korean",
+      "source_country": "KR",
+      "image": "",
+      "description": "KB국민은행, 통영 비진도에 세 번째 바다숲 조성…잘피 복원 확대 일요경제",
+      "themes": [
+        "General seagrass news"
+      ],
+      "taxa": [],
+      "relevance": 6,
+      "discovery_sources": [
+        "Google News RSS"
+      ],
+      "search_route": "Google News Korean (KR)",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "baseline": false
+    },
+    {
+      "id": "901da8c7e0cbb75b31",
+      "title": "สทช.7 ออกลาดตระเวนเชิงคุณภาพทางทะเล (SMART Marine Patrol) คุมเข้มน่านน้ำสิเกา–กันตัง สำรวจหญ้าทะเลและสัตว์ทะเลหายาก จ.ตรัง - กรมประชาสัมพันธ์",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8wUjNrcUFmOXM2TFV1V2RmajhqcDI2bVg4NUp0UVQ4REpEQThOeXpKYWNTSy1VNGgwNTFvbjVBOWlRcjR5NVZXVklfd1lrRWJGTkRhTkpJTWFTdGpvN1M2V2VRcXZNMXdNT2RhaEZzQUx6NjNiOEE?oc=5",
+      "outlet": "กรมประชาสัมพันธ์",
+      "domain": "news.google.com",
+      "published_at": "2026-12-20T15:09:59+00:00",
+      "language": "Thai",
+      "source_country": "TH",
+      "image": "",
+      "description": "สทช.7 ออกลาดตระเวนเชิงคุณภาพทางทะเล (SMART Marine Patrol) คุมเข้มน่านน้ำสิเกา–กันตัง สำรวจหญ้าทะเลและสัตว์ทะเลหายาก จ.ตรัง กรมประชาสัมพันธ์",
+      "themes": [
+        "General seagrass news"
+      ],
+      "taxa": [],
+      "relevance": 6,
+      "discovery_sources": [
+        "Google News RSS"
+      ],
+      "search_route": "Google News Thai (TH)",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "baseline": false
+    },
+    {
+      "id": "b0b8b5adcd54750f82",
+      "title": "Burntisland volunteers survey seagrass meadows in the Forth - The National Scot",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxON2RiRE9WUnNtWFVwMHdleW12cmhva05wUDViN0xPYVd5UnQyZm13dzFNZnhYdF9YOTc1QUJPaUItSFB5SHhRMVhaVGFCQWFVVGlLc1N4ckNPVU1rZjQ1Vlc4cldkRzhJNnR6NzUxeXU1TENvalhNeklMbWo3dllmQ1lMMzlnTDNieFJEc0hCN25oblJLMTZhT2xDdEo?oc=5",
+      "outlet": "The National Scot",
+      "domain": "news.google.com",
+      "published_at": "2026-12-20T14:09:06+00:00",
+      "language": "Swahili",
+      "source_country": "KE",
+      "image": "",
+      "description": "Burntisland volunteers survey seagrass meadows in the Forth The National Scot",
+      "themes": [
+        "Science & discovery",
+        "Community & culture"
+      ],
+      "taxa": [],
+      "relevance": 12,
+      "discovery_sources": [
+        "Google News RSS"
+      ],
+      "search_route": "Google News Swahili (KE)",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "baseline": false
+    },
+    {
+      "id": "0f76da97f7eccd60f0",
+      "title": "Garajı eve dönüştürdü: Çatısında deniz çayırı, duvarlarında pamuk kullanıldı - TREND - Mynet",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNRWN6QXhBMEZ5cWxwLUFvaHpORnIzNEFfVUlJLXdDRjI5N1JvT1Z0cG9PbGdDeVR5cXV0azlzTTZMYkZsd1JUZDd6QUpIMTJBSEt2dHI3NFBSSzVkbDRLbWRVeDR4a1M2dmhZYVV5TzFxazBiNkJ4X3Y5TUYyRUhKVmFmckQxZGNySXNpVFJtTGUwUE1VY0JXQ3JvNjRRMUM3aVp4UnQ4ZG1XSmQ1ZUFfbFlGb2JxUdIBuwFBVV95cUxOTVhJWUtTMGV2MmZvUGxZbWs2VVdwZWdBZHJBenpZdE1CdXJSUnR0VExSXy1WWXBlRGRidGtOYk5MMzRuZGNiVjRMOVNVb0VnN2JQRjd6RTRQY1R6Vm5pRVR2OTJGMDRqaWVIMTE4U3JFUk1lRExQYTlzMjRfRE5kVzF5ekVLdUIteDNLSFdNcjRLX2NpRlpQSkJjWGdJMWUwczRoMENyMXN5VHhKU3FMVGdMVEZQN0JMbVZn?oc=5",
+      "outlet": "Mynet",
+      "domain": "news.google.com",
+      "published_at": "2026-12-20T11:26:56+00:00",
+      "language": "Turkish",
+      "source_country": "TR",
+      "image": "",
+      "description": "Garajı eve dönüştürdü: Çatısında deniz çayırı, duvarlarında pamuk kullanıldı - TREND Mynet",
+      "themes": [
+        "General seagrass news"
+      ],
+      "taxa": [],
+      "relevance": 6,
+      "discovery_sources": [
+        "Google News RSS"
+      ],
+      "search_route": "Google News Turkish (TR)",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "baseline": false
+    },
     {
       "id": "9b28c6110593904147",
       "title": "Seagrass Edges Help Predict Where Shark Bay Turtles Forage - Bioengineer.org",
@@ -26,7 +915,31 @@
       ],
       "search_route": "Google News English (GB)",
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
+      "baseline": false
+    },
+    {
+      "id": "dd50d0225e000ae0be",
+      "title": "부안군 위도에 잘피 10만주 성공적 안착 - 수산인신문",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5oZ0gzVko0NkdrR0ZmUE5YWXlLSzJrR0p0Zno1LWZkZHZfbV9LUDBMZHhucUhPTEpKUXpIMVZEaUN1V2lESld4dGJrM3BVUmlvb015YnBibGZib3BvOVRBa0JyOWcyS0hacVE?oc=5",
+      "outlet": "수산인신문",
+      "domain": "news.google.com",
+      "published_at": "2026-12-20T10:23:47+00:00",
+      "language": "Korean",
+      "source_country": "KR",
+      "image": "",
+      "description": "부안군 위도에 잘피 10만주 성공적 안착 수산인신문",
+      "themes": [
+        "General seagrass news"
+      ],
+      "taxa": [],
+      "relevance": 6,
+      "discovery_sources": [
+        "Google News RSS"
+      ],
+      "search_route": "Google News Korean (KR)",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
       "baseline": false
     },
     {
@@ -50,7 +963,7 @@
       ],
       "search_route": "Google News Indonesian (ID)",
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "baseline": false
     },
     {
@@ -74,7 +987,7 @@
       ],
       "search_route": "Google News Japanese (JP)",
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "baseline": false
     },
     {
@@ -98,7 +1011,7 @@
       ],
       "search_route": "Google News Japanese (JP)",
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "baseline": false
     },
     {
@@ -124,7 +1037,7 @@
       ],
       "search_route": "Google News Chinese (CN)",
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "baseline": false
     },
     {
@@ -148,7 +1061,7 @@
       ],
       "search_route": "Google News Japanese (JP)",
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "baseline": false
     },
     {
@@ -172,7 +1085,7 @@
       ],
       "search_route": "Google News Swahili (KE)",
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "baseline": false
     },
     {
@@ -244,7 +1157,7 @@
       ],
       "search_route": "Google News Chinese (CN)",
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "baseline": false
     },
     {
@@ -268,7 +1181,7 @@
       ],
       "search_route": "Google News Thai (TH)",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "baseline": false
     },
     {
@@ -316,7 +1229,7 @@
       ],
       "search_route": "Google News English (GB)",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "baseline": false
     },
     {
@@ -364,7 +1277,7 @@
       ],
       "search_route": "Google News Korean (KR)",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "baseline": false
     },
     {
@@ -388,7 +1301,7 @@
       ],
       "search_route": "Google News English (GB)",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "baseline": false
     },
     {
@@ -412,7 +1325,7 @@
       ],
       "search_route": "Google News English (GB)",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "baseline": false
     },
     {
@@ -436,7 +1349,7 @@
       ],
       "search_route": "Google News Korean (KR)",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "baseline": false
     },
     {
@@ -2057,7 +2970,7 @@
       ],
       "search_route": "Google News Japanese (JP)",
       "first_seen": "2026-12-07",
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-21",
       "baseline": false
     },
     {
@@ -26907,7 +27820,7 @@
       ],
       "search_route": "Google News Japanese (JP)",
       "first_seen": "2026-08-22",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "baseline": true
     },
     {
@@ -27596,11 +28509,15 @@
     "languages": [
       [
         "English",
-        409
+        411
       ],
       [
         "Indonesian",
         134
+      ],
+      [
+        "Korean",
+        108
       ],
       [
         "Japanese",
@@ -27611,12 +28528,8 @@
         81
       ],
       [
-        "Korean",
-        76
-      ],
-      [
         "Turkish",
-        74
+        75
       ],
       [
         "Chinese",
@@ -27640,11 +28553,11 @@
       ],
       [
         "Thai",
-        18
+        20
       ],
       [
         "Swahili",
-        17
+        18
       ],
       [
         "Hindi",
@@ -27693,6 +28606,10 @@
         207
       ],
       [
+        "KR",
+        108
+      ],
+      [
         "JP",
         86
       ],
@@ -27709,12 +28626,8 @@
         77
       ],
       [
-        "KR",
-        76
-      ],
-      [
         "TR",
-        74
+        75
       ],
       [
         "ID",
@@ -27741,20 +28654,20 @@
         22
       ],
       [
+        "TH",
+        20
+      ],
+      [
+        "US",
+        20
+      ],
+      [
         "ES",
         19
       ],
       [
-        "TH",
-        18
-      ],
-      [
-        "US",
-        18
-      ],
-      [
         "KE",
-        17
+        18
       ],
       [
         "IT",
@@ -28007,6 +28920,10 @@
         6
       ],
       [
+        "수산인신문",
+        5
+      ],
+      [
         "163.com",
         5
       ],
@@ -28024,10 +28941,6 @@
       ],
       [
         "ข่าวสด",
-        4
-      ],
-      [
-        "수산인신문",
         4
       ],
       [
@@ -28134,11 +29047,11 @@
     "themes": [
       [
         "General seagrass news",
-        834
+        869
       ],
       [
         "Restoration",
-        91
+        92
       ],
       [
         "Conservation & policy",
@@ -28146,7 +29059,7 @@
       ],
       [
         "Science & discovery",
-        66
+        67
       ],
       [
         "Wildlife & biodiversity",
@@ -28158,11 +29071,11 @@
       ],
       [
         "Climate & heat",
-        32
+        33
       ],
       [
         "Community & culture",
-        19
+        20
       ],
       [
         "Blue carbon",
@@ -28180,7 +29093,7 @@
     "discovery_sources": [
       [
         "Google News RSS",
-        824
+        862
       ],
       [
         "GDELT",
