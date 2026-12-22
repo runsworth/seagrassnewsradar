@@ -1,10 +1,226 @@
 {
-  "generated_at": "2026-12-21T13:30:52.927303+00:00",
+  "generated_at": "2026-12-22T12:57:43.339119+00:00",
   "baseline_complete": true,
-  "article_count": 1179,
-  "new_today": 38,
+  "article_count": 1192,
+  "new_today": 13,
   "lookback_days_this_run": 4,
   "articles": [
+    {
+      "id": "110ec1f4af50b77c36",
+      "title": "Kein Seegras-Ärger auf Schwyzer Seite - March-Anzeiger",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOTFJnSDA2VmdfcnJTdXp3ZWR0S0l6V2tXUkp1bThPbDVPcWctQlVxY0lNeVRFUkk3WDFIRFk5anREbmVvX2JYNjdBaUt2cGNhSDFIdFQ5ZVY0eUxjWGFGRmZnb0xwN0dpZURSRHVUUDRSSzM2c21tRVBrLTFNbGc5RHMtVmpidw?oc=5",
+      "outlet": "March-Anzeiger",
+      "domain": "news.google.com",
+      "published_at": "2026-12-22T10:00:00+00:00",
+      "language": "German",
+      "source_country": "DE",
+      "image": "",
+      "description": "Kein Seegras-Ärger auf Schwyzer Seite March-Anzeiger",
+      "themes": [
+        "General seagrass news"
+      ],
+      "taxa": [],
+      "relevance": 6,
+      "discovery_sources": [
+        "Google News RSS"
+      ],
+      "search_route": "Google News German (DE)",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "baseline": false
+    },
+    {
+      "id": "ae6aa19dff99cdbbf9",
+      "title": "[금융권 이모저모] 삼성화재 연말 감사제…KB국민은행, 비진도에 잘피 이식 外 - 데일리팝",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9xRTRkM0VOME81RlJXWDRtS0llRGkyNWVSZlpmX2VPSXpLWFpDazMtM2lScHVFb1BjdXBxVXRMcDVFLVpMdHVLb0xrM3hwTU51V0Q0Sl8tcXJFdmxPOTlVZUVtVlptTlQ1?oc=5",
+      "outlet": "데일리팝",
+      "domain": "news.google.com",
+      "published_at": "2026-12-22T03:23:00+00:00",
+      "language": "Korean",
+      "source_country": "KR",
+      "image": "",
+      "description": "[금융권 이모저모] 삼성화재 연말 감사제…KB국민은행, 비진도에 잘피 이식 外 데일리팝",
+      "themes": [
+        "General seagrass news"
+      ],
+      "taxa": [],
+      "relevance": 6,
+      "discovery_sources": [
+        "Google News RSS"
+      ],
+      "search_route": "Google News Korean (KR)",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "baseline": false
+    },
+    {
+      "id": "025eabe97d78ef56b1",
+      "title": "KB국민은행, 통영 비진도에 세 번째 바다숲 조성…잘피 복원 나선다 - 위키트리",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5hdE9adVZ4bXE4XzN5OXBEV2pBcTNZdFJqbkhHNVhyeV9WVmV4d0VncF96RDFNemhldUhIcHlJTVp3WUk2eTJSbTZpY1V0U09SYXg5YmpR?oc=5",
+      "outlet": "위키트리",
+      "domain": "news.google.com",
+      "published_at": "2026-12-22T02:47:00+00:00",
+      "language": "Korean",
+      "source_country": "KR",
+      "image": "",
+      "description": "KB국민은행, 통영 비진도에 세 번째 바다숲 조성…잘피 복원 나선다 위키트리",
+      "themes": [
+        "General seagrass news"
+      ],
+      "taxa": [],
+      "relevance": 6,
+      "discovery_sources": [
+        "Google News RSS"
+      ],
+      "search_route": "Google News Korean (KR)",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "baseline": false
+    },
+    {
+      "id": "0dd917e168e54917ee",
+      "title": "24時間テレビ環境保護活動「博多湾 アマモ場づくりプロジェクト」 アマモポットを作りました！ - FBS福岡放送",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5hNk9wQWNpdEl2Uk5IVmxGeTJmaWNraGo4SjNydXRaRnk5dUw4STByWngwZVVTbWJiVjlHNW9aNHpYVGpzb3ZkN0dlWEktcDZLM0x5U3pqVmF0YVU?oc=5",
+      "outlet": "FBS福岡放送",
+      "domain": "news.google.com",
+      "published_at": "2026-12-22T02:08:40+00:00",
+      "language": "Japanese",
+      "source_country": "JP",
+      "image": "",
+      "description": "24時間テレビ環境保護活動「博多湾 アマモ場づくりプロジェクト」 アマモポットを作りました！ FBS福岡放送",
+      "themes": [
+        "Conservation & policy"
+      ],
+      "taxa": [],
+      "relevance": 12,
+      "discovery_sources": [
+        "Google News RSS"
+      ],
+      "search_route": "Google News Japanese (JP)",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "baseline": false
+    },
+    {
+      "id": "9bfc1e581779d8813a",
+      "title": "KB국민은행, ‘바다숲 프로젝트’로 통영 연안 4,000㎡ 잘피 이식 완료 - 핸드메이커",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBjZms0UHNJWDQ4ektGQUV1cE8zMGJSRTZsNk4zTGd1N2pkczFyZ2M1TDlWSHRFaEh2WVBVUmgycDZRNVdoNDBNaGg1OFdLUmdDWkRlY2daaUhrWGRObk5XNEtNcVpVTXPSAWtBVV95cUxNcF9yZjQxYko1dGtjVmljM05QblBRZlFPQXhXYXN4SzlaY2J0V3oyVWVNR0lOLUNMWnBQakhuenNMbHhyaHBsNXZkUzlrMTFPZUNKWFJ2LWY2bFBiajRLX0JXNDg0Y2NhTWFhdw?oc=5",
+      "outlet": "핸드메이커",
+      "domain": "news.google.com",
+      "published_at": "2026-12-22T00:11:47+00:00",
+      "language": "Korean",
+      "source_country": "KR",
+      "image": "",
+      "description": "KB국민은행, ‘바다숲 프로젝트’로 통영 연안 4,000㎡ 잘피 이식 완료 핸드메이커",
+      "themes": [
+        "General seagrass news"
+      ],
+      "taxa": [],
+      "relevance": 6,
+      "discovery_sources": [
+        "Google News RSS"
+      ],
+      "search_route": "Google News Korean (KR)",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "baseline": false
+    },
+    {
+      "id": "50aabe9ff4c490d02d",
+      "title": "From puffins to seagrass, the moments of hope amid challenges for UK seas - London Evening Standard",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQbVBSMHduME5kMTlKOEJIMnBjV09MMW0xZnVYQzYzY0thWkJMTDlaSzdyTWpENTJ3SnpWMVJJdnZGY0RpVkNCN1NRb1B1QWpTVHhRZENVNy1sMmVUemxJUUpuU2hDaFVKZERyZ1NBLTFEQXJMQ256UzRweU1LWlpKN25SajVVNGIxNGZlWTg0T1FsMmRjTjNaUzQ2UkZ6VTVMT3VyWi1qQ2JhcXFOSnVyRHR0Z1BFSVRwYzFpWlVR?oc=5",
+      "outlet": "London Evening Standard",
+      "domain": "news.google.com",
+      "published_at": "2026-12-22T00:04:54+00:00",
+      "language": "English",
+      "source_country": "GB",
+      "image": "",
+      "description": "From puffins to seagrass, the moments of hope amid challenges for UK seas London Evening Standard",
+      "themes": [
+        "General seagrass news"
+      ],
+      "taxa": [],
+      "relevance": 6,
+      "discovery_sources": [
+        "Google News RSS"
+      ],
+      "search_route": "Google News English (GB)",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "baseline": false
+    },
+    {
+      "id": "8115269fdb7da2f1c2",
+      "title": "KB국민은행, 국립공원에도 '바다숲'…비진도 4000㎡에 잘피 이식 - AP신문",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBsQXItX0ZFOUt2dmV6aWdEVzk1NmlHWVl2VklhdlVWV3cycS1iTTN4bjhIUHNWME5yejBzTXV3WE1HcUl1ODNJN3hkNERsdWpVSW5mejY5R1A3TnE1MV91TExxZEh3Wmlq0gFsQVVfeXFMUHNNZXNSQjlBT1RhQXFmdFpuM3NtZnUzSjRhWXN1VWNJbnhHeTAyY09qWTc1TDdPcG85cGRXaDhhSFdhMzNXUl9hNVd4RlBZWkhNaUppX1JaU2dFa0FkODEyYm1yTUZYemJPbjBw?oc=5",
+      "outlet": "AP신문",
+      "domain": "news.google.com",
+      "published_at": "2026-12-21T15:32:26+00:00",
+      "language": "Korean",
+      "source_country": "KR",
+      "image": "",
+      "description": "KB국민은행, 국립공원에도 '바다숲'…비진도 4000㎡에 잘피 이식 AP신문",
+      "themes": [
+        "General seagrass news"
+      ],
+      "taxa": [],
+      "relevance": 6,
+      "discovery_sources": [
+        "Google News RSS"
+      ],
+      "search_route": "Google News Korean (KR)",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "baseline": false
+    },
+    {
+      "id": "2c9492a912d12f3d6b",
+      "title": "TVA launches new eelgrass initiative, plans expanded efforts in 2027 - 256 Today",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNdVdXdkJWOVlzbGZOOVV3RldWS0RPdGsyMG8tWFdiUkNENDgwQ3J3dFhKZ2g4d2g0ODVlWW5EZWFNSHJfWDA0SWttTGR3Y1lsQi1ZdktQQU5WTm1QZ1ZyckhoLThCYU93cGE0QUFIOEJaUzBfLXJpSDJfR0FxZDgyOV94N2xWb3RZSXVFOGk2U2RlVU0?oc=5",
+      "outlet": "256 Today",
+      "domain": "news.google.com",
+      "published_at": "2026-12-21T15:00:38+00:00",
+      "language": "English",
+      "source_country": "GB",
+      "image": "",
+      "description": "TVA launches new eelgrass initiative, plans expanded efforts in 2027 256 Today",
+      "themes": [
+        "General seagrass news"
+      ],
+      "taxa": [],
+      "relevance": 6,
+      "discovery_sources": [
+        "Google News RSS"
+      ],
+      "search_route": "Google News English (GB)",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "baseline": false
+    },
+    {
+      "id": "78ef44c9d59ed596f3",
+      "title": "KB국민은행, 비진도 연안 4천㎡에 잘피 성체 이식…2027년까지 남해안 3만㎡ 바다숲 조성 - 금융계",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBjV0lma0pYRTZDN3p5MmQxcE1VWHVJZTgtYmRmakliMkc3UEZWWEg5dzA1VWNzWDh0YjBFbVJJLXlZVEFwWU9Ya1hfVTd0SlBBT1Z1LVpBVEpXMzgtSmlNRDBDeWVwOXPSAWtBVV95cUxPRmJodnJQV2RrdElSUEZsRlpZSEdDOTcwcUtXa2hoV3Ffb0tyelFTVlpnSF92U1RlMkxMT1NrSFlEbmZmTTN6REs0R2dtY1doRTVrNGo0V2RscnB1cVZIN01VQ3VZckdYQnk3dw?oc=5",
+      "outlet": "금융계",
+      "domain": "news.google.com",
+      "published_at": "2026-12-21T12:06:58+00:00",
+      "language": "Korean",
+      "source_country": "KR",
+      "image": "",
+      "description": "KB국민은행, 비진도 연안 4천㎡에 잘피 성체 이식…2027년까지 남해안 3만㎡ 바다숲 조성 금융계",
+      "themes": [
+        "General seagrass news"
+      ],
+      "taxa": [],
+      "relevance": 6,
+      "discovery_sources": [
+        "Google News RSS"
+      ],
+      "search_route": "Google News Korean (KR)",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "baseline": false
+    },
     {
       "id": "15d4e3ed15c688ea77",
       "title": "ทช. เฝ้าระวังสาหร่ายในแหล่งหญ้าทะเลเกาะลิบง จังหวัดตรัง มุ่งศึกษาข้อเท็จจริงและผลกระทบต่อระบบนิเวศด้วยหลักฐานทางวิทยาศาสตร์ - กรมประชาสัมพันธ์",
@@ -26,7 +242,7 @@
       ],
       "search_route": "Google News Thai (TH)",
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "baseline": false
     },
     {
@@ -50,7 +266,31 @@
       ],
       "search_route": "Google News Korean (KR)",
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
+      "baseline": false
+    },
+    {
+      "id": "e531237b5601324add",
+      "title": "KB국민은행, 통영 비진도 4000㎡ 규모 잘피 이식 완료 - 현대경제신문",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBoOVNYWjdLNDA0emIyUVVEa2pnd1M0ekxuZy1kWDhWMWlxZS05bnpydm5XWjVISGZDSEI2LTNuaUo3dUw4TzBhMG5DUzNMaHE1YU1zTEo2WVJYNnBGV0d3ZEJfV01oUVXSAWtBVV95cUxONGMzZVhka0V1Vml2Q0ZGS2JvU1RScFNMcmNaWnJycDM3dGFfZ1NuVXlubGxnaDBPeGZUTHIyMi05NVVrZE9rNml3a05UTkxxTUw4ZHpJY1NLajJlOGFuVUZzbkpkLTRPOHBiQQ?oc=5",
+      "outlet": "현대경제신문",
+      "domain": "news.google.com",
+      "published_at": "2026-12-21T06:38:42+00:00",
+      "language": "Korean",
+      "source_country": "KR",
+      "image": "",
+      "description": "KB국민은행, 통영 비진도 4000㎡ 규모 잘피 이식 완료 현대경제신문",
+      "themes": [
+        "General seagrass news"
+      ],
+      "taxa": [],
+      "relevance": 6,
+      "discovery_sources": [
+        "Google News RSS"
+      ],
+      "search_route": "Google News Korean (KR)",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
       "baseline": false
     },
     {
@@ -98,7 +338,7 @@
       ],
       "search_route": "Google News Korean (KR)",
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "baseline": false
     },
     {
@@ -122,7 +362,7 @@
       ],
       "search_route": "Google News Korean (KR)",
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "baseline": false
     },
     {
@@ -146,7 +386,7 @@
       ],
       "search_route": "Google News Korean (KR)",
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "baseline": false
     },
     {
@@ -170,7 +410,7 @@
       ],
       "search_route": "Google News Korean (KR)",
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "baseline": false
     },
     {
@@ -194,7 +434,7 @@
       ],
       "search_route": "Google News Korean (KR)",
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "baseline": false
     },
     {
@@ -218,7 +458,7 @@
       ],
       "search_route": "Google News Korean (KR)",
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "baseline": false
     },
     {
@@ -242,7 +482,7 @@
       ],
       "search_route": "Google News Korean (KR)",
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "baseline": false
     },
     {
@@ -266,7 +506,7 @@
       ],
       "search_route": "Google News Korean (KR)",
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "baseline": false
     },
     {
@@ -290,7 +530,7 @@
       ],
       "search_route": "Google News Korean (KR)",
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "baseline": false
     },
     {
@@ -314,7 +554,7 @@
       ],
       "search_route": "Google News Korean (KR)",
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "baseline": false
     },
     {
@@ -362,7 +602,7 @@
       ],
       "search_route": "Google News Korean (KR)",
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "baseline": false
     },
     {
@@ -386,7 +626,7 @@
       ],
       "search_route": "Google News Korean (KR)",
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "baseline": false
     },
     {
@@ -410,7 +650,7 @@
       ],
       "search_route": "Google News Korean (KR)",
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "baseline": false
     },
     {
@@ -434,7 +674,7 @@
       ],
       "search_route": "Google News Korean (KR)",
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "baseline": false
     },
     {
@@ -458,7 +698,7 @@
       ],
       "search_route": "Google News Korean (KR)",
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "baseline": false
     },
     {
@@ -482,7 +722,7 @@
       ],
       "search_route": "Google News Korean (KR)",
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "baseline": false
     },
     {
@@ -530,7 +770,7 @@
       ],
       "search_route": "Google News Korean (KR)",
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "baseline": false
     },
     {
@@ -554,7 +794,7 @@
       ],
       "search_route": "Google News Korean (KR)",
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "baseline": false
     },
     {
@@ -602,7 +842,31 @@
       ],
       "search_route": "Google News Korean (KR)",
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
+      "baseline": false
+    },
+    {
+      "id": "9e56ac2589467197d2",
+      "title": "KB국민은행, 한려해상국립공원 비진도에 세 번째 'KB바다숲'…잘피 4000㎡ 이식 - 넥스트데일리",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9YWVJLSGJtaFFVY0xLdG9pY2NmYjAwdjhSSDhEQjdqRDFNaHhJdXo4blZ3dmZ6d2dKV3lUWGZJUGM1WE1aeHp3Mm1fWTFPejZQSmU1dEFLUU5DTEliN0ZmNEZDM0JNV3B2WTBNRW9FY9IBc0FVX3lxTFBjZnpmcWZrN1FkeWs1b1R5QklpVzVsc0N2Vk1tSGlLMU5GSEZISGN6d01Ed1lWUk1ocnRqbWg5M3g2UjU4T1d1NjlVcml2Z1ZVU3RPOVI4TFZ3Mmw2YzlrZ0NuN21kc3I0NnNraHJfQlh1czQ?oc=5",
+      "outlet": "넥스트데일리",
+      "domain": "news.google.com",
+      "published_at": "2026-12-21T00:43:17+00:00",
+      "language": "Korean",
+      "source_country": "KR",
+      "image": "",
+      "description": "KB국민은행, 한려해상국립공원 비진도에 세 번째 'KB바다숲'…잘피 4000㎡ 이식 넥스트데일리",
+      "themes": [
+        "General seagrass news"
+      ],
+      "taxa": [],
+      "relevance": 6,
+      "discovery_sources": [
+        "Google News RSS"
+      ],
+      "search_route": "Google News Korean (KR)",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
       "baseline": false
     },
     {
@@ -626,7 +890,7 @@
       ],
       "search_route": "Google News Korean (KR)",
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "baseline": false
     },
     {
@@ -650,7 +914,7 @@
       ],
       "search_route": "Google News Korean (KR)",
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "baseline": false
     },
     {
@@ -674,7 +938,7 @@
       ],
       "search_route": "Google News Korean (KR)",
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "baseline": false
     },
     {
@@ -698,7 +962,7 @@
       ],
       "search_route": "Google News Korean (KR)",
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "baseline": false
     },
     {
@@ -722,7 +986,7 @@
       ],
       "search_route": "Google News Korean (KR)",
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "baseline": false
     },
     {
@@ -746,7 +1010,7 @@
       ],
       "search_route": "Google News Korean (KR)",
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "baseline": false
     },
     {
@@ -770,7 +1034,7 @@
       ],
       "search_route": "Google News Korean (KR)",
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "baseline": false
     },
     {
@@ -794,7 +1058,7 @@
       ],
       "search_route": "Google News Korean (KR)",
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "baseline": false
     },
     {
@@ -818,7 +1082,7 @@
       ],
       "search_route": "Google News Korean (KR)",
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "baseline": false
     },
     {
@@ -842,7 +1106,7 @@
       ],
       "search_route": "Google News Thai (TH)",
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "baseline": false
     },
     {
@@ -867,7 +1131,7 @@
       ],
       "search_route": "Google News Swahili (KE)",
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "baseline": false
     },
     {
@@ -891,7 +1155,7 @@
       ],
       "search_route": "Google News Turkish (TR)",
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "baseline": false
     },
     {
@@ -939,7 +1203,7 @@
       ],
       "search_route": "Google News Korean (KR)",
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "baseline": false
     },
     {
@@ -963,7 +1227,7 @@
       ],
       "search_route": "Google News Indonesian (ID)",
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "baseline": false
     },
     {
@@ -987,7 +1251,7 @@
       ],
       "search_route": "Google News Japanese (JP)",
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "baseline": false
     },
     {
@@ -1011,7 +1275,7 @@
       ],
       "search_route": "Google News Japanese (JP)",
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "baseline": false
     },
     {
@@ -1037,7 +1301,7 @@
       ],
       "search_route": "Google News Chinese (CN)",
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "baseline": false
     },
     {
@@ -1061,7 +1325,7 @@
       ],
       "search_route": "Google News Japanese (JP)",
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "baseline": false
     },
     {
@@ -1085,7 +1349,7 @@
       ],
       "search_route": "Google News Swahili (KE)",
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "baseline": false
     },
     {
@@ -1110,6 +1374,30 @@
       "search_route": "Google News English (GB)",
       "first_seen": "2026-12-18",
       "last_seen": "2026-12-19",
+      "baseline": false
+    },
+    {
+      "id": "0ab45bacfb6e62a717",
+      "title": "一条河豚“游”出全产业链、海草床重现生机……曹妃甸向海洋要发展新空间 - 腾讯新闻",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ydW85UE1ZcE40a05PNVl5c1F5dHVNUEpheldLWGkwRW1WRFBLdW9Cam1jUGoxNWNuOE1DbHJCZHM4VGFrODh5LVhzSlRCRmszM3FQZUhR?oc=5",
+      "outlet": "腾讯新闻",
+      "domain": "news.google.com",
+      "published_at": "2026-12-18T08:03:05+00:00",
+      "language": "Chinese",
+      "source_country": "CN",
+      "image": "",
+      "description": "一条河豚“游”出全产业链、海草床重现生机……曹妃甸向海洋要发展新空间 腾讯新闻",
+      "themes": [
+        "General seagrass news"
+      ],
+      "taxa": [],
+      "relevance": 6,
+      "discovery_sources": [
+        "Google News RSS"
+      ],
+      "search_route": "Google News Chinese (CN)",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
       "baseline": false
     },
     {
@@ -1157,7 +1445,31 @@
       ],
       "search_route": "Google News Chinese (CN)",
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
+      "baseline": false
+    },
+    {
+      "id": "06afa711e0572ed7c8",
+      "title": "MV SEAGRASS for Climate (MVs4C) - Regierung MV",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBLWElDaDV3Umx2SGU4OGl0bkhvNk1BUTBQTU9RR3pDVHV2cjJJZk5FR2lQSG02aDB3bHJud2JQWW9ESFpHcUNRSzJIOS03cGxUZDdRWkVEZw?oc=5",
+      "outlet": "Regierung MV",
+      "domain": "news.google.com",
+      "published_at": "2026-12-18T06:27:46+00:00",
+      "language": "German",
+      "source_country": "DE",
+      "image": "",
+      "description": "MV SEAGRASS for Climate (MVs4C) Regierung MV",
+      "themes": [
+        "Climate & heat"
+      ],
+      "taxa": [],
+      "relevance": 6,
+      "discovery_sources": [
+        "Google News RSS"
+      ],
+      "search_route": "Google News German (DE)",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
       "baseline": false
     },
     {
@@ -1181,7 +1493,7 @@
       ],
       "search_route": "Google News Thai (TH)",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "baseline": false
     },
     {
@@ -1229,7 +1541,7 @@
       ],
       "search_route": "Google News English (GB)",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "baseline": false
     },
     {
@@ -1277,7 +1589,7 @@
       ],
       "search_route": "Google News Korean (KR)",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "baseline": false
     },
     {
@@ -1301,7 +1613,7 @@
       ],
       "search_route": "Google News English (GB)",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "baseline": false
     },
     {
@@ -1325,7 +1637,7 @@
       ],
       "search_route": "Google News English (GB)",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "baseline": false
     },
     {
@@ -2970,7 +3282,7 @@
       ],
       "search_route": "Google News Japanese (JP)",
       "first_seen": "2026-12-07",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "baseline": false
     },
     {
@@ -3139,7 +3451,7 @@
       ],
       "search_route": "Google News Japanese (JP)",
       "first_seen": "2026-12-07",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-22",
       "baseline": false
     },
     {
@@ -28509,7 +28821,7 @@
     "languages": [
       [
         "English",
-        411
+        413
       ],
       [
         "Indonesian",
@@ -28517,15 +28829,15 @@
       ],
       [
         "Korean",
-        108
+        115
       ],
       [
         "Japanese",
-        86
+        87
       ],
       [
         "German",
-        81
+        83
       ],
       [
         "Turkish",
@@ -28533,7 +28845,7 @@
       ],
       [
         "Chinese",
-        61
+        62
       ],
       [
         "Spanish",
@@ -28603,19 +28915,19 @@
     "countries": [
       [
         "GB",
-        207
+        209
       ],
       [
         "KR",
-        108
+        115
       ],
       [
         "JP",
-        86
+        87
       ],
       [
         "DE",
-        81
+        83
       ],
       [
         "United States",
@@ -28638,12 +28950,12 @@
         38
       ],
       [
-        "NL",
+        "CN",
         30
       ],
       [
-        "CN",
-        29
+        "NL",
+        30
       ],
       [
         "China",
@@ -29047,7 +29359,7 @@
     "themes": [
       [
         "General seagrass news",
-        869
+        880
       ],
       [
         "Restoration",
@@ -29055,7 +29367,7 @@
       ],
       [
         "Conservation & policy",
-        73
+        74
       ],
       [
         "Science & discovery",
@@ -29071,7 +29383,7 @@
       ],
       [
         "Climate & heat",
-        33
+        34
       ],
       [
         "Community & culture",
@@ -29093,7 +29405,7 @@
     "discovery_sources": [
       [
         "Google News RSS",
-        862
+        875
       ],
       [
         "GDELT",
