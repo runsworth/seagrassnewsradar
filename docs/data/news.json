@@ -1,10 +1,58 @@
 {
-  "generated_at": "2026-12-22T12:57:43.339119+00:00",
+  "generated_at": "2026-12-23T12:40:16.351506+00:00",
   "baseline_complete": true,
-  "article_count": 1192,
-  "new_today": 13,
+  "article_count": 1195,
+  "new_today": 3,
   "lookback_days_this_run": 4,
   "articles": [
+    {
+      "id": "cae7da6255cd6da52e",
+      "title": "檸檬鯊游過海草床、志工下水清海星 紀錄片直擊台灣最大國家公園 - 立報傳媒",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1DWTlnV0E1dVozc2pjYkJtejE4YUFoOGwyRnlUWi1wckczQUlDY01EN2ZXblVxc3JLRWFfdVJaMERxSEtUYXRsamZ3YV9ZNDUz0gFQQVVfeXFMTUNZOWdXQTV1WjNzamNiQm16MThhQWg4bDJGeVRaLXByRzNBSUNjTUQ3ZlduVXFzcktFYV91UlowRHFIS1RhdGxqZndhX1k0NTM?oc=5",
+      "outlet": "立報傳媒",
+      "domain": "news.google.com",
+      "published_at": "2026-12-23T10:08:54+00:00",
+      "language": "Chinese",
+      "source_country": "TW",
+      "image": "",
+      "description": "檸檬鯊游過海草床、志工下水清海星 紀錄片直擊台灣最大國家公園 立報傳媒",
+      "themes": [
+        "General seagrass news"
+      ],
+      "taxa": [],
+      "relevance": 6,
+      "discovery_sources": [
+        "Google News RSS"
+      ],
+      "search_route": "Google News Chinese (TW)",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "baseline": false
+    },
+    {
+      "id": "db3949e3340c846927",
+      "title": "“잘피 성체 이식” KB국민은행, 한려해상국립공원서 ‘KB바다숲’ 조성 - 스포츠동아",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9mVjlybGwzb0tDcEs5OHFmMmtLYXhVQ1NsVS0wVnd4VDNmQjRROUUxdzh3eWprcXJhLVdQQUQwdWpVVXlsck1ja194eXV0ajFjT193UlAzTkFfc0cyaTVLaERoMFVQaEtLYUx0UGN2ajU3SGc?oc=5",
+      "outlet": "스포츠동아",
+      "domain": "news.google.com",
+      "published_at": "2026-12-23T08:32:28+00:00",
+      "language": "Korean",
+      "source_country": "KR",
+      "image": "",
+      "description": "“잘피 성체 이식” KB국민은행, 한려해상국립공원서 ‘KB바다숲’ 조성 스포츠동아",
+      "themes": [
+        "General seagrass news"
+      ],
+      "taxa": [],
+      "relevance": 6,
+      "discovery_sources": [
+        "Google News RSS"
+      ],
+      "search_route": "Google News Korean (KR)",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "baseline": false
+    },
     {
       "id": "110ec1f4af50b77c36",
       "title": "Kein Seegras-Ärger auf Schwyzer Seite - March-Anzeiger",
@@ -26,7 +74,7 @@
       ],
       "search_route": "Google News German (DE)",
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "baseline": false
     },
     {
@@ -74,7 +122,7 @@
       ],
       "search_route": "Google News Korean (KR)",
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "baseline": false
     },
     {
@@ -98,7 +146,7 @@
       ],
       "search_route": "Google News Japanese (JP)",
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "baseline": false
     },
     {
@@ -122,7 +170,7 @@
       ],
       "search_route": "Google News Korean (KR)",
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "baseline": false
     },
     {
@@ -146,7 +194,7 @@
       ],
       "search_route": "Google News English (GB)",
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "baseline": false
     },
     {
@@ -170,7 +218,7 @@
       ],
       "search_route": "Google News Korean (KR)",
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "baseline": false
     },
     {
@@ -218,7 +266,7 @@
       ],
       "search_route": "Google News Korean (KR)",
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "baseline": false
     },
     {
@@ -242,7 +290,7 @@
       ],
       "search_route": "Google News Thai (TH)",
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "baseline": false
     },
     {
@@ -290,7 +338,7 @@
       ],
       "search_route": "Google News Korean (KR)",
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "baseline": false
     },
     {
@@ -338,7 +386,7 @@
       ],
       "search_route": "Google News Korean (KR)",
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "baseline": false
     },
     {
@@ -362,7 +410,7 @@
       ],
       "search_route": "Google News Korean (KR)",
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "baseline": false
     },
     {
@@ -386,7 +434,7 @@
       ],
       "search_route": "Google News Korean (KR)",
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "baseline": false
     },
     {
@@ -410,7 +458,7 @@
       ],
       "search_route": "Google News Korean (KR)",
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "baseline": false
     },
     {
@@ -434,7 +482,7 @@
       ],
       "search_route": "Google News Korean (KR)",
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "baseline": false
     },
     {
@@ -458,7 +506,7 @@
       ],
       "search_route": "Google News Korean (KR)",
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "baseline": false
     },
     {
@@ -482,7 +530,7 @@
       ],
       "search_route": "Google News Korean (KR)",
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "baseline": false
     },
     {
@@ -506,7 +554,7 @@
       ],
       "search_route": "Google News Korean (KR)",
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "baseline": false
     },
     {
@@ -530,7 +578,7 @@
       ],
       "search_route": "Google News Korean (KR)",
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "baseline": false
     },
     {
@@ -554,7 +602,7 @@
       ],
       "search_route": "Google News Korean (KR)",
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "baseline": false
     },
     {
@@ -602,7 +650,7 @@
       ],
       "search_route": "Google News Korean (KR)",
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "baseline": false
     },
     {
@@ -626,7 +674,7 @@
       ],
       "search_route": "Google News Korean (KR)",
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "baseline": false
     },
     {
@@ -650,7 +698,7 @@
       ],
       "search_route": "Google News Korean (KR)",
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "baseline": false
     },
     {
@@ -674,7 +722,7 @@
       ],
       "search_route": "Google News Korean (KR)",
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "baseline": false
     },
     {
@@ -698,7 +746,7 @@
       ],
       "search_route": "Google News Korean (KR)",
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "baseline": false
     },
     {
@@ -722,7 +770,7 @@
       ],
       "search_route": "Google News Korean (KR)",
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "baseline": false
     },
     {
@@ -770,7 +818,7 @@
       ],
       "search_route": "Google News Korean (KR)",
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "baseline": false
     },
     {
@@ -794,7 +842,7 @@
       ],
       "search_route": "Google News Korean (KR)",
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "baseline": false
     },
     {
@@ -866,7 +914,7 @@
       ],
       "search_route": "Google News Korean (KR)",
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "baseline": false
     },
     {
@@ -890,7 +938,7 @@
       ],
       "search_route": "Google News Korean (KR)",
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "baseline": false
     },
     {
@@ -914,7 +962,7 @@
       ],
       "search_route": "Google News Korean (KR)",
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "baseline": false
     },
     {
@@ -938,7 +986,7 @@
       ],
       "search_route": "Google News Korean (KR)",
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "baseline": false
     },
     {
@@ -962,7 +1010,7 @@
       ],
       "search_route": "Google News Korean (KR)",
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "baseline": false
     },
     {
@@ -986,7 +1034,7 @@
       ],
       "search_route": "Google News Korean (KR)",
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "baseline": false
     },
     {
@@ -1010,7 +1058,7 @@
       ],
       "search_route": "Google News Korean (KR)",
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "baseline": false
     },
     {
@@ -1034,7 +1082,7 @@
       ],
       "search_route": "Google News Korean (KR)",
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "baseline": false
     },
     {
@@ -1058,7 +1106,7 @@
       ],
       "search_route": "Google News Korean (KR)",
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "baseline": false
     },
     {
@@ -1082,7 +1130,7 @@
       ],
       "search_route": "Google News Korean (KR)",
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "baseline": false
     },
     {
@@ -1106,7 +1154,7 @@
       ],
       "search_route": "Google News Thai (TH)",
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "baseline": false
     },
     {
@@ -1131,7 +1179,7 @@
       ],
       "search_route": "Google News Swahili (KE)",
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "baseline": false
     },
     {
@@ -1155,7 +1203,7 @@
       ],
       "search_route": "Google News Turkish (TR)",
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "baseline": false
     },
     {
@@ -1203,7 +1251,7 @@
       ],
       "search_route": "Google News Korean (KR)",
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "baseline": false
     },
     {
@@ -1227,7 +1275,31 @@
       ],
       "search_route": "Google News Indonesian (ID)",
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
+      "baseline": false
+    },
+    {
+      "id": "3aa12b1805a7a23ddf",
+      "title": "アマモ場での観察講座（6月8日） - 香川県公式ホームページ",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNbUU5elJ4Z0VHcG1PTVpOdGhtc3ZRM2FSR2tpa196blVPQWM1aFlLdTZ4dWYxOHJ2U0ZlTXYtSGVhZGtfeUJhN2dySnN5NTd2am81Y1R3MUg0TVJ4V2JkdkJoUDZrcV9CMUlRMVpHeGFjbnZXRGEyWllocHYzbEhLbU1FdFcxaUNLeW9GbkVRRkZNWXdMS3duV3dKWkhNbXFWcnFBRGpnd1JqUUZfcjB0WG93?oc=5",
+      "outlet": "香川県公式ホームページ",
+      "domain": "news.google.com",
+      "published_at": "2026-12-19T08:00:00+00:00",
+      "language": "Japanese",
+      "source_country": "JP",
+      "image": "",
+      "description": "アマモ場での観察講座（6月8日） 香川県公式ホームページ",
+      "themes": [
+        "General seagrass news"
+      ],
+      "taxa": [],
+      "relevance": 12,
+      "discovery_sources": [
+        "Google News RSS"
+      ],
+      "search_route": "Google News Japanese (JP)",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
       "baseline": false
     },
     {
@@ -1251,7 +1323,7 @@
       ],
       "search_route": "Google News Japanese (JP)",
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "baseline": false
     },
     {
@@ -1275,7 +1347,7 @@
       ],
       "search_route": "Google News Japanese (JP)",
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "baseline": false
     },
     {
@@ -1301,7 +1373,7 @@
       ],
       "search_route": "Google News Chinese (CN)",
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "baseline": false
     },
     {
@@ -1325,7 +1397,7 @@
       ],
       "search_route": "Google News Japanese (JP)",
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "baseline": false
     },
     {
@@ -1349,7 +1421,7 @@
       ],
       "search_route": "Google News Swahili (KE)",
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "baseline": false
     },
     {
@@ -3282,7 +3354,7 @@
       ],
       "search_route": "Google News Japanese (JP)",
       "first_seen": "2026-12-07",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "baseline": false
     },
     {
@@ -7733,7 +7805,7 @@
       ],
       "search_route": "Google News Japanese (JP)",
       "first_seen": "2026-11-11",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-23",
       "baseline": false
     },
     {
@@ -28829,11 +28901,11 @@
       ],
       [
         "Korean",
-        115
+        116
       ],
       [
         "Japanese",
-        87
+        88
       ],
       [
         "German",
@@ -28845,7 +28917,7 @@
       ],
       [
         "Chinese",
-        62
+        63
       ],
       [
         "Spanish",
@@ -28919,11 +28991,11 @@
       ],
       [
         "KR",
-        115
+        116
       ],
       [
         "JP",
-        87
+        88
       ],
       [
         "DE",
@@ -29022,12 +29094,12 @@
         7
       ],
       [
-        "FR",
+        "TW",
         6
       ],
       [
-        "TW",
-        5
+        "FR",
+        6
       ],
       [
         "Philippines",
@@ -29359,7 +29431,7 @@
     "themes": [
       [
         "General seagrass news",
-        880
+        883
       ],
       [
         "Restoration",
@@ -29405,7 +29477,7 @@
     "discovery_sources": [
       [
         "Google News RSS",
-        875
+        878
       ],
       [
         "GDELT",
