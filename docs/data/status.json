@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T12:40:16.351506+00:00",
+  "generated_at": "2026-12-24T12:46:36.843299+00:00",
   "baseline_mode": false,
   "sources": {
     "gdelt": {
@@ -11,15 +11,11 @@
     },
     "google_news_rss": {
       "name": "Google News RSS",
-      "ok": false,
-      "fetched": 2959,
-      "kept": 54,
-      "feeds": 55,
-      "errors": [
-        "English/GB: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=seagrass+OR+eelgrass&hl=en-GB&gl=GB&ce",
-        "Finnish/FI: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=meriajokas&hl=fi-FI&gl=FI&ceid=FI:fi",
-        "Finnish/FI: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Zostera+marina%22&hl=fi-FI&gl=FI&ce"
-      ]
+      "ok": true,
+      "fetched": 3085,
+      "kept": 49,
+      "feeds": 58,
+      "errors": []
     }
   },
   "coverage": {

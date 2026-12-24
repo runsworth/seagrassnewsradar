@@ -1,10 +1,154 @@
 {
-  "generated_at": "2026-12-23T12:40:16.351506+00:00",
+  "generated_at": "2026-12-24T12:46:36.843299+00:00",
   "baseline_complete": true,
-  "article_count": 1195,
-  "new_today": 3,
+  "article_count": 1201,
+  "new_today": 6,
   "lookback_days_this_run": 4,
   "articles": [
+    {
+      "id": "4d676409556702e595",
+      "title": "From marsh harriers to seagrass, Land + Water is engineering habitats across the UK - www.facilitiesmanagement-now.com",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPT1NVV0FBNlNkcExOV0NhM1RoSEFVbzFvM2pidGFaU3dFZnBwWFNLVTgtb2tuWDFMOUJ1ejhzLTMtT2x5dV94Vlc5UVF1eFRNUzhPdWg2ZTZkZHN1dC1rckZMSXhyelNiRVgxdXVTb1Jaay11Z2d5Ny0xWGZtUUh2SjNDUXNFXzBsZnRhVlgtQmJwY3BHWVlyUlloWFl0LXZSM2Y3dWhpeWdONGx4OWVTbXh5U1RncUlnN1gzbFhFSGJIdGZFTS02SEtGUUJkZlNCS0hj?oc=5",
+      "outlet": "www.facilitiesmanagement-now.com",
+      "domain": "news.google.com",
+      "published_at": "2026-12-24T08:55:05+00:00",
+      "language": "English",
+      "source_country": "GB",
+      "image": "",
+      "description": "From marsh harriers to seagrass, Land + Water is engineering habitats across the UK www.facilitiesmanagement-now.com",
+      "themes": [
+        "General seagrass news"
+      ],
+      "taxa": [],
+      "relevance": 6,
+      "discovery_sources": [
+        "Google News RSS"
+      ],
+      "search_route": "Google News English (GB)",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "baseline": false
+    },
+    {
+      "id": "a311d86603bca6cf2d",
+      "title": "こべっこランドでアマモの種植 神戸市会議員/兵庫区/平野たつじ - 選挙ドットコム",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1TMV82ckVGMk5ialpSbXBtaFN2TDUza1pxanl4NS1mNUVFZE11NlU2Zk5JOHl6aWdWZ21QWGQ4dUJLTXJLTE9obTRkRjV4WUNtVlYyelZJN21oaUtUdS1j?oc=5",
+      "outlet": "選挙ドットコム",
+      "domain": "news.google.com",
+      "published_at": "2026-12-23T23:56:20+00:00",
+      "language": "Japanese",
+      "source_country": "JP",
+      "image": "",
+      "description": "こべっこランドでアマモの種植 神戸市会議員/兵庫区/平野たつじ 選挙ドットコム",
+      "themes": [
+        "General seagrass news"
+      ],
+      "taxa": [],
+      "relevance": 6,
+      "discovery_sources": [
+        "Google News RSS"
+      ],
+      "search_route": "Google News Japanese (JP)",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "baseline": false
+    },
+    {
+      "id": "86a08263361301b377",
+      "title": "Konservasi Lamun Menjadi Panggilan dan Wasilah Siti untuk Memaknai Hidup - nationalgeographic.grid.id",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOb01FSmJIZFVmQUMzalYwVHZMcWhRQ05kSnV0cV9QaHlXNUs3LU1pR0hSQlRPZzVKbFpOLXE0dzY4WVZPUDhTV0JzSDBRVkFMRDBzUEVwbzBXZDd0Wlg1YUdWOHltQVlkbzNGZUJVVVRVV0lvU1J4ZENUdXBZeEoyZ200d0l3RzktNnF4ekd2WjlkaElsNlpOTk9JNTBCOG9RVllMU0dtcFpXUHJsUmlKTk50eDJNVlEyMGxXZWJsc0lFSG1IY0E3bXNLTdIBvgFBVV95cUxPaXZDV201dkdCY2NiemdRcEU4TGVlMTFkd1hHblE4VnEyWXpXRHZ3NDduTl9zZUROSW1KZk56NVpmZ0l1RFFHdkctcm13eUVfVENzNEJxajc0b1h1Z092VFByVlRyWHpoUnNjSjBSTWRWR19iMjJXeHRLakJmeVd5X2thazRraFdNSVQ4SEYzLWdxRjF1cy1SdnQySFNiSkEtNUcwbXNLdm1sVE1CcXkxWjIxOGpGWEo2VWJjS0hB?oc=5",
+      "outlet": "nationalgeographic.grid.id",
+      "domain": "news.google.com",
+      "published_at": "2026-12-23T23:00:00+00:00",
+      "language": "Indonesian",
+      "source_country": "ID",
+      "image": "",
+      "description": "Konservasi Lamun Menjadi Panggilan dan Wasilah Siti untuk Memaknai Hidup nationalgeographic.grid.id",
+      "themes": [
+        "General seagrass news"
+      ],
+      "taxa": [],
+      "relevance": 6,
+      "discovery_sources": [
+        "Google News RSS"
+      ],
+      "search_route": "Google News Indonesian (ID)",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "baseline": false
+    },
+    {
+      "id": "bb42dcadea3f4d9b9d",
+      "title": "Portugalia wyda ponad 2 mln euro na ochronę łąk trawy morskiej - GospodarkaMorska.pl",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNdWR6VzBBZjYyZjZGRWhBQk4yd2gxdGRaZFhLelhGMEFMOHlxQlRwZXk1NlhiUDVmN0lpaVI3NW1DRWVteFJ1ZTN5TUxMUV9RdUN4RkF0dlJGOTI3amYtdEx3cGNqbF9JSXVOYURFSThOcHQybFNPUTRIYTl4TWJRVlpoNkdPV2w3QWtDV3ppVzdvb0JmZXRhNDhR?oc=5",
+      "outlet": "GospodarkaMorska.pl",
+      "domain": "news.google.com",
+      "published_at": "2026-12-23T17:03:00+00:00",
+      "language": "Polish",
+      "source_country": "PL",
+      "image": "",
+      "description": "Portugalia wyda ponad 2 mln euro na ochronę łąk trawy morskiej GospodarkaMorska.pl",
+      "themes": [
+        "Development & infrastructure"
+      ],
+      "taxa": [],
+      "relevance": 6,
+      "discovery_sources": [
+        "Google News RSS"
+      ],
+      "search_route": "Google News Polish (PL)",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "baseline": false
+    },
+    {
+      "id": "cfb949d1d54e9c6ed6",
+      "title": "From Seagrass to Coral: How On‑Site Biochar Pods Rewrite Reef Restoration - Shockya",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQSHhwc1R0Rl96R0xWRlZmNTdNWE1pV0J0OWg1MzUyUWhUQkJtQ01wMjFUQl9ZQnZTMDNJaFBpelVXNWM5Qy1rQTQ0cTg4YWlGdlV1U1kwdlVYQmhjaU9oUWVMNjFUNDVYWU9NemJSQXRFVFpfVEwtb3RCZ2FWaDJrTENuZUlLSkFPY0VuSGQ2c2ZhSGZfOGRZYWI5TlJPRkdoTlhoaWRLR21makpZb3N2aE1kVQ?oc=5",
+      "outlet": "Shockya",
+      "domain": "news.google.com",
+      "published_at": "2026-12-23T16:04:47+00:00",
+      "language": "English",
+      "source_country": "GB",
+      "image": "",
+      "description": "From Seagrass to Coral: How On‑Site Biochar Pods Rewrite Reef Restoration Shockya",
+      "themes": [
+        "Restoration"
+      ],
+      "taxa": [],
+      "relevance": 6,
+      "discovery_sources": [
+        "Google News RSS"
+      ],
+      "search_route": "Google News English (GB)",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "baseline": false
+    },
+    {
+      "id": "85a91afac639ebf7fe",
+      "title": "Marina descarta arribo masivo de sargazo a las playas de Progreso; identifica pastos marinos y algas - Yucatán a la mano",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPT2Z3amxvZjh2SXJwSmRubDFONXVPZ3d6WlpTZk9TSk5COE5jMlp1RzdjQU1mTDZMLXo4Y2REZzA0Mk9GNW9FTzJOMG1MeGExb2xRRDNONWJsdDNwcUdUY0ZXYzdaWmNwSkFod3RXS1YyZ3lwYVltLWxvQ1plVlFNMVhWVjRDb3ZjSXNGLWlqVjJwVkhUcFdvaWs4SXg4Q1dMYU5wS3JtYzJlU1paTWhBSFJUWHBNSzhqc2JDVlVTT01wcmVEMmc?oc=5",
+      "outlet": "Yucatán a la mano",
+      "domain": "news.google.com",
+      "published_at": "2026-12-23T15:20:10+00:00",
+      "language": "Spanish",
+      "source_country": "ES",
+      "image": "",
+      "description": "Marina descarta arribo masivo de sargazo a las playas de Progreso; identifica pastos marinos y algas Yucatán a la mano",
+      "themes": [
+        "General seagrass news"
+      ],
+      "taxa": [],
+      "relevance": 6,
+      "discovery_sources": [
+        "Google News RSS"
+      ],
+      "search_route": "Google News Spanish (ES)",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "baseline": false
+    },
     {
       "id": "cae7da6255cd6da52e",
       "title": "檸檬鯊游過海草床、志工下水清海星 紀錄片直擊台灣最大國家公園 - 立報傳媒",
@@ -26,7 +170,7 @@
       ],
       "search_route": "Google News Chinese (TW)",
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "baseline": false
     },
     {
@@ -50,7 +194,7 @@
       ],
       "search_route": "Google News Korean (KR)",
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "baseline": false
     },
     {
@@ -74,7 +218,7 @@
       ],
       "search_route": "Google News German (DE)",
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "baseline": false
     },
     {
@@ -122,7 +266,7 @@
       ],
       "search_route": "Google News Korean (KR)",
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "baseline": false
     },
     {
@@ -146,7 +290,7 @@
       ],
       "search_route": "Google News Japanese (JP)",
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "baseline": false
     },
     {
@@ -170,7 +314,7 @@
       ],
       "search_route": "Google News Korean (KR)",
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "baseline": false
     },
     {
@@ -194,7 +338,7 @@
       ],
       "search_route": "Google News English (GB)",
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "baseline": false
     },
     {
@@ -266,7 +410,7 @@
       ],
       "search_route": "Google News Korean (KR)",
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "baseline": false
     },
     {
@@ -290,7 +434,7 @@
       ],
       "search_route": "Google News Thai (TH)",
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "baseline": false
     },
     {
@@ -314,7 +458,7 @@
       ],
       "search_route": "Google News Korean (KR)",
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-24",
       "baseline": false
     },
     {
@@ -338,7 +482,7 @@
       ],
       "search_route": "Google News Korean (KR)",
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "baseline": false
     },
     {
@@ -386,7 +530,7 @@
       ],
       "search_route": "Google News Korean (KR)",
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "baseline": false
     },
     {
@@ -410,7 +554,7 @@
       ],
       "search_route": "Google News Korean (KR)",
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "baseline": false
     },
     {
@@ -434,7 +578,7 @@
       ],
       "search_route": "Google News Korean (KR)",
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "baseline": false
     },
     {
@@ -458,7 +602,7 @@
       ],
       "search_route": "Google News Korean (KR)",
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "baseline": false
     },
     {
@@ -482,7 +626,7 @@
       ],
       "search_route": "Google News Korean (KR)",
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "baseline": false
     },
     {
@@ -530,7 +674,7 @@
       ],
       "search_route": "Google News Korean (KR)",
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "baseline": false
     },
     {
@@ -554,7 +698,7 @@
       ],
       "search_route": "Google News Korean (KR)",
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "baseline": false
     },
     {
@@ -578,7 +722,7 @@
       ],
       "search_route": "Google News Korean (KR)",
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "baseline": false
     },
     {
@@ -602,7 +746,7 @@
       ],
       "search_route": "Google News Korean (KR)",
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "baseline": false
     },
     {
@@ -650,7 +794,7 @@
       ],
       "search_route": "Google News Korean (KR)",
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "baseline": false
     },
     {
@@ -698,7 +842,7 @@
       ],
       "search_route": "Google News Korean (KR)",
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "baseline": false
     },
     {
@@ -722,7 +866,7 @@
       ],
       "search_route": "Google News Korean (KR)",
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "baseline": false
     },
     {
@@ -746,7 +890,7 @@
       ],
       "search_route": "Google News Korean (KR)",
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "baseline": false
     },
     {
@@ -770,7 +914,7 @@
       ],
       "search_route": "Google News Korean (KR)",
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "baseline": false
     },
     {
@@ -818,7 +962,7 @@
       ],
       "search_route": "Google News Korean (KR)",
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "baseline": false
     },
     {
@@ -890,7 +1034,7 @@
       ],
       "search_route": "Google News Korean (KR)",
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-24",
       "baseline": false
     },
     {
@@ -914,7 +1058,7 @@
       ],
       "search_route": "Google News Korean (KR)",
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "baseline": false
     },
     {
@@ -938,7 +1082,7 @@
       ],
       "search_route": "Google News Korean (KR)",
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "baseline": false
     },
     {
@@ -962,7 +1106,7 @@
       ],
       "search_route": "Google News Korean (KR)",
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "baseline": false
     },
     {
@@ -986,7 +1130,7 @@
       ],
       "search_route": "Google News Korean (KR)",
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "baseline": false
     },
     {
@@ -1010,7 +1154,7 @@
       ],
       "search_route": "Google News Korean (KR)",
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "baseline": false
     },
     {
@@ -1034,7 +1178,7 @@
       ],
       "search_route": "Google News Korean (KR)",
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "baseline": false
     },
     {
@@ -1058,7 +1202,7 @@
       ],
       "search_route": "Google News Korean (KR)",
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "baseline": false
     },
     {
@@ -1082,7 +1226,7 @@
       ],
       "search_route": "Google News Korean (KR)",
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "baseline": false
     },
     {
@@ -1106,7 +1250,7 @@
       ],
       "search_route": "Google News Korean (KR)",
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "baseline": false
     },
     {
@@ -1130,7 +1274,7 @@
       ],
       "search_route": "Google News Korean (KR)",
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "baseline": false
     },
     {
@@ -1154,7 +1298,7 @@
       ],
       "search_route": "Google News Thai (TH)",
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "baseline": false
     },
     {
@@ -1203,7 +1347,7 @@
       ],
       "search_route": "Google News Turkish (TR)",
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "baseline": false
     },
     {
@@ -1251,7 +1395,7 @@
       ],
       "search_route": "Google News Korean (KR)",
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "baseline": false
     },
     {
@@ -1275,7 +1419,7 @@
       ],
       "search_route": "Google News Indonesian (ID)",
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "baseline": false
     },
     {
@@ -7805,7 +7949,7 @@
       ],
       "search_route": "Google News Japanese (JP)",
       "first_seen": "2026-11-11",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "baseline": false
     },
     {
@@ -28893,11 +29037,11 @@
     "languages": [
       [
         "English",
-        413
+        415
       ],
       [
         "Indonesian",
-        134
+        135
       ],
       [
         "Korean",
@@ -28905,7 +29049,7 @@
       ],
       [
         "Japanese",
-        88
+        89
       ],
       [
         "German",
@@ -28921,7 +29065,7 @@
       ],
       [
         "Spanish",
-        45
+        46
       ],
       [
         "Italian",
@@ -28964,6 +29108,10 @@
         5
       ],
       [
+        "Polish",
+        4
+      ],
+      [
         "Russian",
         4
       ],
@@ -28978,16 +29126,12 @@
       [
         "Swedish",
         3
-      ],
-      [
-        "Polish",
-        3
       ]
     ],
     "countries": [
       [
         "GB",
-        209
+        211
       ],
       [
         "KR",
@@ -28995,7 +29139,7 @@
       ],
       [
         "JP",
-        88
+        89
       ],
       [
         "DE",
@@ -29015,7 +29159,7 @@
       ],
       [
         "ID",
-        64
+        65
       ],
       [
         "Australia",
@@ -29038,16 +29182,16 @@
         22
       ],
       [
+        "ES",
+        20
+      ],
+      [
         "TH",
         20
       ],
       [
         "US",
         20
-      ],
-      [
-        "ES",
-        19
       ],
       [
         "KE",
@@ -29106,6 +29250,10 @@
         5
       ],
       [
+        "PL",
+        4
+      ],
+      [
         "RU",
         4
       ],
@@ -29115,10 +29263,6 @@
       ],
       [
         "SE",
-        3
-      ],
-      [
-        "PL",
         3
       ],
       [
@@ -29431,11 +29575,11 @@
     "themes": [
       [
         "General seagrass news",
-        883
+        887
       ],
       [
         "Restoration",
-        92
+        93
       ],
       [
         "Conservation & policy",
@@ -29451,7 +29595,7 @@
       ],
       [
         "Development & infrastructure",
-        50
+        51
       ],
       [
         "Climate & heat",
@@ -29477,7 +29621,7 @@
     "discovery_sources": [
       [
         "Google News RSS",
-        878
+        884
       ],
       [
         "GDELT",
