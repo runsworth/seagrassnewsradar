@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-24T12:46:36.843299+00:00",
+  "generated_at": "2026-12-25T12:36:13.564224+00:00",
   "baseline_complete": true,
-  "article_count": 1201,
-  "new_today": 6,
+  "article_count": 1202,
+  "new_today": 1,
   "lookback_days_this_run": 4,
   "articles": [
     {
@@ -26,7 +26,7 @@
       ],
       "search_route": "Google News English (GB)",
       "first_seen": "2026-12-24",
-      "last_seen": "2026-12-24",
+      "last_seen": "2026-12-25",
       "baseline": false
     },
     {
@@ -50,7 +50,7 @@
       ],
       "search_route": "Google News Japanese (JP)",
       "first_seen": "2026-12-24",
-      "last_seen": "2026-12-24",
+      "last_seen": "2026-12-25",
       "baseline": false
     },
     {
@@ -74,7 +74,7 @@
       ],
       "search_route": "Google News Indonesian (ID)",
       "first_seen": "2026-12-24",
-      "last_seen": "2026-12-24",
+      "last_seen": "2026-12-25",
       "baseline": false
     },
     {
@@ -170,7 +170,7 @@
       ],
       "search_route": "Google News Chinese (TW)",
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-24",
+      "last_seen": "2026-12-25",
       "baseline": false
     },
     {
@@ -194,7 +194,31 @@
       ],
       "search_route": "Google News Korean (KR)",
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-24",
+      "last_seen": "2026-12-25",
+      "baseline": false
+    },
+    {
+      "id": "710d45ffffbb7fcf00",
+      "title": "Humber seagrass planting trial shows success - Denkstrom",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQdHNiczJnZ1JUaU9vMU1neXlPWF9XS0VQUlQzSlhfaUhqVzg2N2d3Sno1c1l1UUFJakdvZjFsNXJteF9vSEwtSjhWMFZCaXVlWUlQOFAySnVDZUNYbGJ5RG1hWElfSW53UFBJeUdaWml2eU1obGVMS096Yk9IeUR1d3NDRFpvQQ?oc=5",
+      "outlet": "Denkstrom",
+      "domain": "news.google.com",
+      "published_at": "2026-12-23T08:00:00+00:00",
+      "language": "English",
+      "source_country": "GB",
+      "image": "",
+      "description": "Humber seagrass planting trial shows success Denkstrom",
+      "themes": [
+        "General seagrass news"
+      ],
+      "taxa": [],
+      "relevance": 6,
+      "discovery_sources": [
+        "Google News RSS"
+      ],
+      "search_route": "Google News English (GB)",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
       "baseline": false
     },
     {
@@ -266,7 +290,7 @@
       ],
       "search_route": "Google News Korean (KR)",
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-24",
+      "last_seen": "2026-12-25",
       "baseline": false
     },
     {
@@ -290,7 +314,7 @@
       ],
       "search_route": "Google News Japanese (JP)",
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-24",
+      "last_seen": "2026-12-25",
       "baseline": false
     },
     {
@@ -314,7 +338,7 @@
       ],
       "search_route": "Google News Korean (KR)",
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-24",
+      "last_seen": "2026-12-25",
       "baseline": false
     },
     {
@@ -338,7 +362,7 @@
       ],
       "search_route": "Google News English (GB)",
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-24",
+      "last_seen": "2026-12-25",
       "baseline": false
     },
     {
@@ -410,7 +434,7 @@
       ],
       "search_route": "Google News Korean (KR)",
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-24",
+      "last_seen": "2026-12-25",
       "baseline": false
     },
     {
@@ -434,7 +458,7 @@
       ],
       "search_route": "Google News Thai (TH)",
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-24",
+      "last_seen": "2026-12-25",
       "baseline": false
     },
     {
@@ -458,7 +482,7 @@
       ],
       "search_route": "Google News Korean (KR)",
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-24",
+      "last_seen": "2026-12-25",
       "baseline": false
     },
     {
@@ -482,7 +506,7 @@
       ],
       "search_route": "Google News Korean (KR)",
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-24",
+      "last_seen": "2026-12-25",
       "baseline": false
     },
     {
@@ -530,7 +554,7 @@
       ],
       "search_route": "Google News Korean (KR)",
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-24",
+      "last_seen": "2026-12-25",
       "baseline": false
     },
     {
@@ -554,7 +578,7 @@
       ],
       "search_route": "Google News Korean (KR)",
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-24",
+      "last_seen": "2026-12-25",
       "baseline": false
     },
     {
@@ -578,7 +602,7 @@
       ],
       "search_route": "Google News Korean (KR)",
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-24",
+      "last_seen": "2026-12-25",
       "baseline": false
     },
     {
@@ -602,7 +626,7 @@
       ],
       "search_route": "Google News Korean (KR)",
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-24",
+      "last_seen": "2026-12-25",
       "baseline": false
     },
     {
@@ -626,7 +650,7 @@
       ],
       "search_route": "Google News Korean (KR)",
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-24",
+      "last_seen": "2026-12-25",
       "baseline": false
     },
     {
@@ -674,7 +698,7 @@
       ],
       "search_route": "Google News Korean (KR)",
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-24",
+      "last_seen": "2026-12-25",
       "baseline": false
     },
     {
@@ -698,7 +722,7 @@
       ],
       "search_route": "Google News Korean (KR)",
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-24",
+      "last_seen": "2026-12-25",
       "baseline": false
     },
     {
@@ -722,7 +746,7 @@
       ],
       "search_route": "Google News Korean (KR)",
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-24",
+      "last_seen": "2026-12-25",
       "baseline": false
     },
     {
@@ -746,7 +770,7 @@
       ],
       "search_route": "Google News Korean (KR)",
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-24",
+      "last_seen": "2026-12-25",
       "baseline": false
     },
     {
@@ -794,7 +818,7 @@
       ],
       "search_route": "Google News Korean (KR)",
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-24",
+      "last_seen": "2026-12-25",
       "baseline": false
     },
     {
@@ -842,7 +866,7 @@
       ],
       "search_route": "Google News Korean (KR)",
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-24",
+      "last_seen": "2026-12-25",
       "baseline": false
     },
     {
@@ -866,7 +890,7 @@
       ],
       "search_route": "Google News Korean (KR)",
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-24",
+      "last_seen": "2026-12-25",
       "baseline": false
     },
     {
@@ -890,7 +914,7 @@
       ],
       "search_route": "Google News Korean (KR)",
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-24",
+      "last_seen": "2026-12-25",
       "baseline": false
     },
     {
@@ -914,7 +938,7 @@
       ],
       "search_route": "Google News Korean (KR)",
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-24",
+      "last_seen": "2026-12-25",
       "baseline": false
     },
     {
@@ -962,7 +986,7 @@
       ],
       "search_route": "Google News Korean (KR)",
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-24",
+      "last_seen": "2026-12-25",
       "baseline": false
     },
     {
@@ -1034,7 +1058,7 @@
       ],
       "search_route": "Google News Korean (KR)",
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-24",
+      "last_seen": "2026-12-25",
       "baseline": false
     },
     {
@@ -1058,7 +1082,7 @@
       ],
       "search_route": "Google News Korean (KR)",
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-24",
+      "last_seen": "2026-12-25",
       "baseline": false
     },
     {
@@ -1106,7 +1130,7 @@
       ],
       "search_route": "Google News Korean (KR)",
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-24",
+      "last_seen": "2026-12-25",
       "baseline": false
     },
     {
@@ -1130,7 +1154,7 @@
       ],
       "search_route": "Google News Korean (KR)",
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-24",
+      "last_seen": "2026-12-25",
       "baseline": false
     },
     {
@@ -1154,7 +1178,7 @@
       ],
       "search_route": "Google News Korean (KR)",
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-24",
+      "last_seen": "2026-12-25",
       "baseline": false
     },
     {
@@ -1178,7 +1202,7 @@
       ],
       "search_route": "Google News Korean (KR)",
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-24",
+      "last_seen": "2026-12-25",
       "baseline": false
     },
     {
@@ -1202,7 +1226,7 @@
       ],
       "search_route": "Google News Korean (KR)",
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-24",
+      "last_seen": "2026-12-25",
       "baseline": false
     },
     {
@@ -1226,7 +1250,7 @@
       ],
       "search_route": "Google News Korean (KR)",
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-24",
+      "last_seen": "2026-12-25",
       "baseline": false
     },
     {
@@ -1250,7 +1274,7 @@
       ],
       "search_route": "Google News Korean (KR)",
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-24",
+      "last_seen": "2026-12-25",
       "baseline": false
     },
     {
@@ -1274,7 +1298,7 @@
       ],
       "search_route": "Google News Korean (KR)",
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-24",
+      "last_seen": "2026-12-25",
       "baseline": false
     },
     {
@@ -1298,7 +1322,7 @@
       ],
       "search_route": "Google News Thai (TH)",
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-24",
+      "last_seen": "2026-12-25",
       "baseline": false
     },
     {
@@ -7949,7 +7973,7 @@
       ],
       "search_route": "Google News Japanese (JP)",
       "first_seen": "2026-11-11",
-      "last_seen": "2026-12-24",
+      "last_seen": "2026-12-25",
       "baseline": false
     },
     {
@@ -29037,7 +29061,7 @@
     "languages": [
       [
         "English",
-        415
+        416
       ],
       [
         "Indonesian",
@@ -29131,7 +29155,7 @@
     "countries": [
       [
         "GB",
-        211
+        212
       ],
       [
         "KR",
@@ -29540,6 +29564,10 @@
         4
       ],
       [
+        "Denkstrom",
+        3
+      ],
+      [
         "47NEWS",
         3
       ],
@@ -29566,16 +29594,12 @@
       [
         "부산일보",
         3
-      ],
-      [
-        "Südostschweiz",
-        3
       ]
     ],
     "themes": [
       [
         "General seagrass news",
-        887
+        888
       ],
       [
         "Restoration",
@@ -29621,7 +29645,7 @@
     "discovery_sources": [
       [
         "Google News RSS",
-        884
+        885
       ],
       [
         "GDELT",
