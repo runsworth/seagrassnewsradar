@@ -1,10 +1,106 @@
 {
-  "generated_at": "2026-12-25T12:36:13.564224+00:00",
+  "generated_at": "2026-12-26T11:55:48.150897+00:00",
   "baseline_complete": true,
-  "article_count": 1202,
-  "new_today": 1,
+  "article_count": 1206,
+  "new_today": 4,
   "lookback_days_this_run": 4,
   "articles": [
+    {
+      "id": "e423d4e4a5b4e1e591",
+      "title": "Seegras am Obersee: Auf Schwyzer Seite bleibt der Ärger begrenzt - Marchhoefe24",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVkk1dXVQQkxLeExUcVRnQ3lBLWJfQ3Y0TmFmTUh5SHZkYzd0dURSWnZvWTdPMDhBTTVjakVGbVF4eXhvZTBVaDFfTWRubG1uUEZLTFRST3NJRjNyTDdGV2Q4bTA1a0QzdG1tMF9QR0FXR1RuTy1NUDl2NWUxZ0xhazJENFY2RnYwczFUQi12THBwdlEzT2d4blg5WEcyd2dwSVFQQ3ZNYw?oc=5",
+      "outlet": "Marchhoefe24",
+      "domain": "news.google.com",
+      "published_at": "2026-12-26T11:00:03+00:00",
+      "language": "German",
+      "source_country": "DE",
+      "image": "",
+      "description": "Seegras am Obersee: Auf Schwyzer Seite bleibt der Ärger begrenzt Marchhoefe24",
+      "themes": [
+        "General seagrass news"
+      ],
+      "taxa": [],
+      "relevance": 6,
+      "discovery_sources": [
+        "Google News RSS"
+      ],
+      "search_route": "Google News German (DE)",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "baseline": false
+    },
+    {
+      "id": "dd22a03298f79a18f6",
+      "title": "Vorschau: Wissen vor acht - Zukunft • Superheld des Meeres: Seegras - ARD Mediathek",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5DQVhUWF9iZFFJVkRKVjFGbTVhSlZZUDlpMGNMQjlFNDFCcF9lbzlCVzlSa05YTGxUR3MzUHYxaHdGV2g5bU8wR2c5QnhtTnBLME96YWxZUWJ3WmFwMl9fN2pxUW4xU25HSnA3S3REcmxJQQ?oc=5",
+      "outlet": "ARD Mediathek",
+      "domain": "news.google.com",
+      "published_at": "2026-12-26T10:05:51+00:00",
+      "language": "German",
+      "source_country": "DE",
+      "image": "",
+      "description": "Vorschau: Wissen vor acht - Zukunft • Superheld des Meeres: Seegras ARD Mediathek",
+      "themes": [
+        "General seagrass news"
+      ],
+      "taxa": [],
+      "relevance": 6,
+      "discovery_sources": [
+        "Google News RSS"
+      ],
+      "search_route": "Google News German (DE)",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "baseline": false
+    },
+    {
+      "id": "a260c4df444917e8b0",
+      "title": "สุชาติ เดินหน้าอนุรักษ์แหล่งหญ้าทะเล เผยผลสำรวจ 3 จว. ครอบคลุมอ่าวไทย-อันดามัน - ข่าวสด",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE02aEhacy0zaEhsSGJtalo4NTVLMnRQZEU1Y0Jwek9fYUUxNWVSMEQtT0c3UGpuTzNxSFViMmZyaWM2TDk4emF3VnY5TnJ6ZGxwMDV3ZjZwWEw2R2xF?oc=5",
+      "outlet": "ข่าวสด",
+      "domain": "news.google.com",
+      "published_at": "2026-12-26T08:46:00+00:00",
+      "language": "Thai",
+      "source_country": "TH",
+      "image": "",
+      "description": "สุชาติ เดินหน้าอนุรักษ์แหล่งหญ้าทะเล เผยผลสำรวจ 3 จว. ครอบคลุมอ่าวไทย-อันดามัน ข่าวสด",
+      "themes": [
+        "General seagrass news"
+      ],
+      "taxa": [],
+      "relevance": 6,
+      "discovery_sources": [
+        "Google News RSS"
+      ],
+      "search_route": "Google News Thai (TH)",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "baseline": false
+    },
+    {
+      "id": "76e3ac2e0b3c311600",
+      "title": "'สุชาติ' เดินหน้าอนุรักษ์แหล่งหญ้าทะเล กรมทะเลเผยผลสำรวจ 3 จังหวัด ครอบคลุมอ่าวไทย-อันดามัน - Thaipost.net",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFAyZEFvLTZnbzlVWXY2MHRaSWpjZ2NPWFBpMERKQ0UzQ2tIbjVMOTZvTjdLUUJNY0JlZ1B5Q21LRzNOZFRST0x1aTIyVlJFekFCTG9XYVFIMHoyS1loM3cyZFFvOFYzUQ?oc=5",
+      "outlet": "Thaipost.net",
+      "domain": "news.google.com",
+      "published_at": "2026-12-26T08:19:53+00:00",
+      "language": "Thai",
+      "source_country": "TH",
+      "image": "",
+      "description": "'สุชาติ' เดินหน้าอนุรักษ์แหล่งหญ้าทะเล กรมทะเลเผยผลสำรวจ 3 จังหวัด ครอบคลุมอ่าวไทย-อันดามัน Thaipost.net",
+      "themes": [
+        "General seagrass news"
+      ],
+      "taxa": [],
+      "relevance": 6,
+      "discovery_sources": [
+        "Google News RSS"
+      ],
+      "search_route": "Google News Thai (TH)",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "baseline": false
+    },
     {
       "id": "4d676409556702e595",
       "title": "From marsh harriers to seagrass, Land + Water is engineering habitats across the UK - www.facilitiesmanagement-now.com",
@@ -50,7 +146,7 @@
       ],
       "search_route": "Google News Japanese (JP)",
       "first_seen": "2026-12-24",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "baseline": false
     },
     {
@@ -74,7 +170,7 @@
       ],
       "search_route": "Google News Indonesian (ID)",
       "first_seen": "2026-12-24",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "baseline": false
     },
     {
@@ -146,7 +242,7 @@
       ],
       "search_route": "Google News Spanish (ES)",
       "first_seen": "2026-12-24",
-      "last_seen": "2026-12-24",
+      "last_seen": "2026-12-26",
       "baseline": false
     },
     {
@@ -170,7 +266,7 @@
       ],
       "search_route": "Google News Chinese (TW)",
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "baseline": false
     },
     {
@@ -194,7 +290,7 @@
       ],
       "search_route": "Google News Korean (KR)",
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "baseline": false
     },
     {
@@ -242,7 +338,7 @@
       ],
       "search_route": "Google News German (DE)",
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-24",
+      "last_seen": "2026-12-26",
       "baseline": false
     },
     {
@@ -290,7 +386,7 @@
       ],
       "search_route": "Google News Korean (KR)",
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "baseline": false
     },
     {
@@ -314,7 +410,7 @@
       ],
       "search_route": "Google News Japanese (JP)",
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "baseline": false
     },
     {
@@ -338,7 +434,7 @@
       ],
       "search_route": "Google News Korean (KR)",
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "baseline": false
     },
     {
@@ -362,7 +458,7 @@
       ],
       "search_route": "Google News English (GB)",
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "baseline": false
     },
     {
@@ -434,7 +530,7 @@
       ],
       "search_route": "Google News Korean (KR)",
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "baseline": false
     },
     {
@@ -28372,7 +28468,7 @@
       ],
       "search_route": "Google News Japanese (JP)",
       "first_seen": "2026-08-22",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-26",
       "baseline": true
     },
     {
@@ -29077,7 +29173,7 @@
       ],
       [
         "German",
-        83
+        85
       ],
       [
         "Turkish",
@@ -29105,7 +29201,7 @@
       ],
       [
         "Thai",
-        20
+        22
       ],
       [
         "Swahili",
@@ -29167,7 +29263,7 @@
       ],
       [
         "DE",
-        83
+        85
       ],
       [
         "United States",
@@ -29202,15 +29298,15 @@
         27
       ],
       [
+        "TH",
+        22
+      ],
+      [
         "PT",
         22
       ],
       [
         "ES",
-        20
-      ],
-      [
-        "TH",
         20
       ],
       [
@@ -29472,6 +29568,10 @@
         6
       ],
       [
+        "ข่าวสด",
+        5
+      ],
+      [
         "수산인신문",
         5
       ],
@@ -29489,10 +29589,6 @@
       ],
       [
         "eco magazine",
-        4
-      ],
-      [
-        "ข่าวสด",
         4
       ],
       [
@@ -29599,7 +29695,7 @@
     "themes": [
       [
         "General seagrass news",
-        888
+        892
       ],
       [
         "Restoration",
@@ -29645,7 +29741,7 @@
     "discovery_sources": [
       [
         "Google News RSS",
-        885
+        889
       ],
       [
         "GDELT",

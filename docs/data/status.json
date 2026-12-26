@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T12:36:13.564224+00:00",
+  "generated_at": "2026-12-26T11:55:48.150897+00:00",
   "baseline_mode": false,
   "sources": {
     "gdelt": {
@@ -11,14 +11,11 @@
     },
     "google_news_rss": {
       "name": "Google News RSS",
-      "ok": false,
-      "fetched": 2968,
-      "kept": 41,
-      "feeds": 56,
-      "errors": [
-        "Portuguese/PT: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=ervas+marinhas+OR+pradarias+marinhas&h",
-        "Finnish/FI: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=meriajokas&hl=fi&gl=FI&ceid=FI%3Afi"
-      ]
+      "ok": true,
+      "fetched": 3064,
+      "kept": 16,
+      "feeds": 58,
+      "errors": []
     }
   },
   "coverage": {
