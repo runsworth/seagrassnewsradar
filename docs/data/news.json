@@ -1,10 +1,59 @@
 {
-  "generated_at": "2026-12-26T11:55:48.150897+00:00",
+  "generated_at": "2026-12-27T12:04:10.409521+00:00",
   "baseline_complete": true,
-  "article_count": 1206,
-  "new_today": 4,
+  "article_count": 1209,
+  "new_today": 3,
   "lookback_days_this_run": 4,
   "articles": [
+    {
+      "id": "bdc842c4c262b6cc76",
+      "title": "Portugal to restore seagrass meadows in the Ria de Alvor - https://eu-space.europa.eu/",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOT2pyc2t0b1VPWjBpbDdORWVxLVJvVFJaeExGT2RMamNRSDVTR25VOGtNRVZzYUxNMENuLUt2YXVQWkdYR0puMWlRM29zbDRFMGE3QXRILU05LS11NUQzdGdXaUJYdkloQVlyWGVOdHV1VWNWd2NUMGRwNUFlWVRuX1BiYTRoWXFMcl9Dc2hvZnBXcFpGbG1QT0s2ZW8tQjJPb21JVC10QTFfaTF4REhrN1EydGRWbFI3dEZfbGVsb1hVQVdlOHlLc213?oc=5",
+      "outlet": "https://eu-space.europa.eu/",
+      "domain": "news.google.com",
+      "published_at": "2026-12-27T06:00:00+00:00",
+      "language": "English",
+      "source_country": "GB",
+      "image": "",
+      "description": "Portugal to restore seagrass meadows in the Ria de Alvor https://eu-space.europa.eu/",
+      "themes": [
+        "Restoration",
+        "Development & infrastructure"
+      ],
+      "taxa": [],
+      "relevance": 12,
+      "discovery_sources": [
+        "Google News RSS"
+      ],
+      "search_route": "Google News English (GB)",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "baseline": false
+    },
+    {
+      "id": "19766d92ef2e7a155c",
+      "title": "中等营养富集降低海草床氮储存效率：基于原位15N脉冲追踪实验 - 生物通",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBtQW5WdXpHcHZDSHIydGdZa2lDWGdLWFUtaEhHMFRSaVNUVHBLVmxxMW5YZmhxbm82U1BPQ1FVclF0VDQxa3RuWjdsZmxMU0RXWEZaM2o4cVBPSWc5dXBfM3I5ZmdTWkVzOEZHMHpB?oc=5",
+      "outlet": "生物通",
+      "domain": "news.google.com",
+      "published_at": "2026-12-26T23:55:12+00:00",
+      "language": "Chinese",
+      "source_country": "CN",
+      "image": "",
+      "description": "中等营养富集降低海草床氮储存效率：基于原位15N脉冲追踪实验 生物通",
+      "themes": [
+        "General seagrass news"
+      ],
+      "taxa": [],
+      "relevance": 6,
+      "discovery_sources": [
+        "Google News RSS"
+      ],
+      "search_route": "Google News Chinese (CN)",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "baseline": false
+    },
     {
       "id": "e423d4e4a5b4e1e591",
       "title": "Seegras am Obersee: Auf Schwyzer Seite bleibt der Ärger begrenzt - Marchhoefe24",
@@ -26,7 +75,7 @@
       ],
       "search_route": "Google News German (DE)",
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-26",
+      "last_seen": "2026-12-27",
       "baseline": false
     },
     {
@@ -50,7 +99,31 @@
       ],
       "search_route": "Google News German (DE)",
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-26",
+      "last_seen": "2026-12-27",
+      "baseline": false
+    },
+    {
+      "id": "939da054db69967270",
+      "title": "เร่งอนุรักษ์หญ้าทะเลไทย พบภูเก็ตน่าห่วง หญ้าปกคลุมต่ำ–สาหร่ายแย่งพื้นที่ - THE BETTER",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9CZkc3bkx0YUJnRGV1S29TeXpBQjUwYnRNRk94VFVaSXEydERTR3JqN2gxSUxqcUotRGx2YnFxMklsMThicXR0Mmg3Y1pwS0xPVmJQajZB?oc=5",
+      "outlet": "THE BETTER",
+      "domain": "news.google.com",
+      "published_at": "2026-12-26T09:10:23+00:00",
+      "language": "Thai",
+      "source_country": "TH",
+      "image": "",
+      "description": "เร่งอนุรักษ์หญ้าทะเลไทย พบภูเก็ตน่าห่วง หญ้าปกคลุมต่ำ–สาหร่ายแย่งพื้นที่ THE BETTER",
+      "themes": [
+        "General seagrass news"
+      ],
+      "taxa": [],
+      "relevance": 6,
+      "discovery_sources": [
+        "Google News RSS"
+      ],
+      "search_route": "Google News Thai (TH)",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
       "baseline": false
     },
     {
@@ -146,7 +219,7 @@
       ],
       "search_route": "Google News Japanese (JP)",
       "first_seen": "2026-12-24",
-      "last_seen": "2026-12-26",
+      "last_seen": "2026-12-27",
       "baseline": false
     },
     {
@@ -170,7 +243,7 @@
       ],
       "search_route": "Google News Indonesian (ID)",
       "first_seen": "2026-12-24",
-      "last_seen": "2026-12-26",
+      "last_seen": "2026-12-27",
       "baseline": false
     },
     {
@@ -194,7 +267,7 @@
       ],
       "search_route": "Google News Polish (PL)",
       "first_seen": "2026-12-24",
-      "last_seen": "2026-12-24",
+      "last_seen": "2026-12-27",
       "baseline": false
     },
     {
@@ -242,7 +315,7 @@
       ],
       "search_route": "Google News Spanish (ES)",
       "first_seen": "2026-12-24",
-      "last_seen": "2026-12-26",
+      "last_seen": "2026-12-27",
       "baseline": false
     },
     {
@@ -266,7 +339,7 @@
       ],
       "search_route": "Google News Chinese (TW)",
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-26",
+      "last_seen": "2026-12-27",
       "baseline": false
     },
     {
@@ -290,7 +363,7 @@
       ],
       "search_route": "Google News Korean (KR)",
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-26",
+      "last_seen": "2026-12-27",
       "baseline": false
     },
     {
@@ -29157,7 +29230,7 @@
     "languages": [
       [
         "English",
-        416
+        417
       ],
       [
         "Indonesian",
@@ -29181,7 +29254,7 @@
       ],
       [
         "Chinese",
-        63
+        64
       ],
       [
         "Spanish",
@@ -29201,7 +29274,7 @@
       ],
       [
         "Thai",
-        22
+        23
       ],
       [
         "Swahili",
@@ -29251,7 +29324,7 @@
     "countries": [
       [
         "GB",
-        212
+        213
       ],
       [
         "KR",
@@ -29287,7 +29360,7 @@
       ],
       [
         "CN",
-        30
+        31
       ],
       [
         "NL",
@@ -29299,7 +29372,7 @@
       ],
       [
         "TH",
-        22
+        23
       ],
       [
         "PT",
@@ -29536,6 +29609,10 @@
         8
       ],
       [
+        "生物通",
+        7
+      ],
+      [
         "The Portugal News",
         7
       ],
@@ -29546,10 +29623,6 @@
       [
         "news.mongabay.com",
         7
-      ],
-      [
-        "生物通",
-        6
       ],
       [
         "RRI.co.id",
@@ -29695,11 +29768,11 @@
     "themes": [
       [
         "General seagrass news",
-        892
+        894
       ],
       [
         "Restoration",
-        93
+        94
       ],
       [
         "Conservation & policy",
@@ -29710,12 +29783,12 @@
         67
       ],
       [
-        "Wildlife & biodiversity",
+        "Development & infrastructure",
         52
       ],
       [
-        "Development & infrastructure",
-        51
+        "Wildlife & biodiversity",
+        52
       ],
       [
         "Climate & heat",
@@ -29741,7 +29814,7 @@
     "discovery_sources": [
       [
         "Google News RSS",
-        889
+        892
       ],
       [
         "GDELT",
