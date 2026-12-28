@@ -1,10 +1,106 @@
 {
-  "generated_at": "2026-12-27T12:04:10.409521+00:00",
+  "generated_at": "2026-12-28T14:49:41.061454+00:00",
   "baseline_complete": true,
-  "article_count": 1209,
-  "new_today": 3,
+  "article_count": 1214,
+  "new_today": 5,
   "lookback_days_this_run": 4,
   "articles": [
+    {
+      "id": "8c62b55b50fa642c99",
+      "title": "Sydney volunteers planted 800 seagrass shoots beneath environmentally friendly boat moorings in February; - The Times of India",
+      "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNUnQ2d2V0WWJBRS1PYXBMaUZMTnVDMmsySzNlcElia2FwbEYwUVZiY1RoRGhBTjlxUzZHclJIbThJS0kxNnl4WkpyV2ZfY0pPdmYtRk5FQmFJZTljcGNVUUdGU1oxWnRaUk5tZU5MbFM5a0MxLU1MNkFJeUhFbV9fUnRCRkNuTWRDSzRxSWV6bndVRDhDSTBjRnhTZEg4NFFCRmlRY28wZnV5c19hMmpsYjFkTmxEcEsxSHNTM1NwVUNjeG82dzJTUkZ5VjRHVmtFbEY3dnlRbmY3V3ZQSG9MeTN6U25WajRIRWZJbmFFbVVkeGIxcG5wTDNXZTB2OElaLWplQ3RlX1ozWTZ0SEE4ajA5TWREQzlONlJBc3B2MS3SAaYCQVVfeXFMT1FCMHlGX1hRNkM5OVl3WnNud3N4bzh1bnc4cHNJWW9KemFOWmgwTEpMa2V0cnllVHE2Y0dHSW80aDFzcG1QS2tsTXN6RkN0ZHBrdDByeV90ZnV2dGpUeC1LQURQMU9HcHI5VWRqeGtUOWotd0tjUldRamtyQUVoelBXX09GTkJ1ZnpLaWFEbkRqbFpSTGxRX3NRRXJ0TVlyS2h6ak5TYzNuWTNLTVhUYnZ1VlMtTGZTalJ4WDBwSXlrSW1ULVRETEJSVmR3VDl3bUxQVVJzOC12NnppMVRQU2dOU3B4OGI4RWpmVTZ3ZWE4aEhLeXJNanJsaVRkVFFuLUNRbnBZS21KLTgyRXZhWjFCbmY1THl3MnB5VzZ6bENrR2lxTHZ3?oc=5",
+      "outlet": "The Times of India",
+      "domain": "news.google.com",
+      "published_at": "2026-12-28T08:29:00+00:00",
+      "language": "English",
+      "source_country": "GB",
+      "image": "",
+      "description": "Sydney volunteers planted 800 seagrass shoots beneath environmentally friendly boat moorings in February; The Times of India",
+      "themes": [
+        "Community & culture"
+      ],
+      "taxa": [],
+      "relevance": 6,
+      "discovery_sources": [
+        "Google News RSS"
+      ],
+      "search_route": "Google News English (GB)",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "baseline": false
+    },
+    {
+      "id": "4260d8cf0f77671c65",
+      "title": "잘피밭 잎 사이가 어린 물고기의 보육장이 되는 까닭 - 비건뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBFVGxNZHRuSzlULUJmcmZiWkt4anlpMzE2X3d1TktqR3BKdWEyUFJFT0R1bkhDS2JIVU1BaTU2TG5QbjIzVEdFeHQzN0pQRnIyUzRyMnBoWTJCeDd1SjJUSXluNUpLZw?oc=5",
+      "outlet": "비건뉴스",
+      "domain": "news.google.com",
+      "published_at": "2026-12-27T22:31:37+00:00",
+      "language": "Korean",
+      "source_country": "KR",
+      "image": "",
+      "description": "잘피밭 잎 사이가 어린 물고기의 보육장이 되는 까닭 비건뉴스",
+      "themes": [
+        "General seagrass news"
+      ],
+      "taxa": [],
+      "relevance": 12,
+      "discovery_sources": [
+        "Google News RSS"
+      ],
+      "search_route": "Google News Korean (KR)",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "baseline": false
+    },
+    {
+      "id": "4c911305f06cfd9721",
+      "title": "통영 ‘바다농부’들이 키운 잘피, 두 달 만에 7배로 늘었다 - 더나은미래",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5YOXlDbi05cGQ3WEozdmJhOUVmUHVzajUzWmUwRkt1dnRMNVgzeDhYVEVyVUdXTG9jMS1FdDZUYVhYWDNfbHAzYnJ3MF9KWlNyeGc?oc=5",
+      "outlet": "더나은미래",
+      "domain": "news.google.com",
+      "published_at": "2026-12-27T22:21:00+00:00",
+      "language": "Korean",
+      "source_country": "KR",
+      "image": "",
+      "description": "통영 ‘바다농부’들이 키운 잘피, 두 달 만에 7배로 늘었다 더나은미래",
+      "themes": [
+        "General seagrass news"
+      ],
+      "taxa": [],
+      "relevance": 6,
+      "discovery_sources": [
+        "Google News RSS"
+      ],
+      "search_route": "Google News Korean (KR)",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "baseline": false
+    },
+    {
+      "id": "060eef3db7bb62c53d",
+      "title": "The Dugong: a Seagrass-eating Mammal that Shapes Coastal Ecosystems - RRI.co.id",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMnpNeTRXdkJUN3lTRHRYVlBGTTFnUUNndGhqR3FFTWlqSlJDd1NHaEVSb2p5Wk11NHpSWkk3YXExOEFHalZCekNfVzNlYVh5bmFMRG9FQ2g2TnVTSDlDdml1ZURuUWRxeE11VDBKYUVic0RmcThxdXJqLWJvV2hjRDZ4WTU3Yk9NdFhMcXN0ZFU4LXByc1FJam9EcV9kbFlOMEpzNG02TnR2SDQ?oc=5",
+      "outlet": "RRI.co.id",
+      "domain": "news.google.com",
+      "published_at": "2026-12-27T15:32:00+00:00",
+      "language": "Indonesian",
+      "source_country": "ID",
+      "image": "",
+      "description": "The Dugong: a Seagrass-eating Mammal that Shapes Coastal Ecosystems RRI.co.id",
+      "themes": [
+        "Wildlife & biodiversity"
+      ],
+      "taxa": [],
+      "relevance": 6,
+      "discovery_sources": [
+        "Google News RSS"
+      ],
+      "search_route": "Google News Indonesian (ID)",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "baseline": false
+    },
     {
       "id": "bdc842c4c262b6cc76",
       "title": "Portugal to restore seagrass meadows in the Ria de Alvor - https://eu-space.europa.eu/",
@@ -27,7 +123,7 @@
       ],
       "search_route": "Google News English (GB)",
       "first_seen": "2026-12-27",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
       "baseline": false
     },
     {
@@ -75,7 +171,7 @@
       ],
       "search_route": "Google News German (DE)",
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
       "baseline": false
     },
     {
@@ -99,7 +195,7 @@
       ],
       "search_route": "Google News German (DE)",
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
       "baseline": false
     },
     {
@@ -123,7 +219,7 @@
       ],
       "search_route": "Google News Thai (TH)",
       "first_seen": "2026-12-27",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
       "baseline": false
     },
     {
@@ -175,6 +271,30 @@
       "baseline": false
     },
     {
+      "id": "742ea8c87178a6a4b5",
+      "title": "คาร์บอนสีน้ำเงิน เปิดโอกาสชุมชนอันดามัน ใช้ป่าชายเลน-หญ้าทะเลต่อยอดเศรษฐกิจ - thansettakij",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5KZFBkbFhMU0R1S09UT3VrQ1YyRGEyRmZOVTFFUHRJQnNoTVlDaGdNcmNPX3docFNvaC1aZExiOHlLV0E0eEJ2cXVxRmRWeVBhRG1yZFhCQUM0dG91Vi1xZWpUM1VxTFQ3UE8w?oc=5",
+      "outlet": "thansettakij",
+      "domain": "news.google.com",
+      "published_at": "2026-12-24T10:01:00+00:00",
+      "language": "Thai",
+      "source_country": "TH",
+      "image": "",
+      "description": "คาร์บอนสีน้ำเงิน เปิดโอกาสชุมชนอันดามัน ใช้ป่าชายเลน-หญ้าทะเลต่อยอดเศรษฐกิจ thansettakij",
+      "themes": [
+        "General seagrass news"
+      ],
+      "taxa": [],
+      "relevance": 6,
+      "discovery_sources": [
+        "Google News RSS"
+      ],
+      "search_route": "Google News Thai (TH)",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "baseline": false
+    },
+    {
       "id": "4d676409556702e595",
       "title": "From marsh harriers to seagrass, Land + Water is engineering habitats across the UK - www.facilitiesmanagement-now.com",
       "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPT1NVV0FBNlNkcExOV0NhM1RoSEFVbzFvM2pidGFaU3dFZnBwWFNLVTgtb2tuWDFMOUJ1ejhzLTMtT2x5dV94Vlc5UVF1eFRNUzhPdWg2ZTZkZHN1dC1rckZMSXhyelNiRVgxdXVTb1Jaay11Z2d5Ny0xWGZtUUh2SjNDUXNFXzBsZnRhVlgtQmJwY3BHWVlyUlloWFl0LXZSM2Y3dWhpeWdONGx4OWVTbXh5U1RncUlnN1gzbFhFSGJIdGZFTS02SEtGUUJkZlNCS0hj?oc=5",
@@ -219,7 +339,7 @@
       ],
       "search_route": "Google News Japanese (JP)",
       "first_seen": "2026-12-24",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
       "baseline": false
     },
     {
@@ -243,7 +363,7 @@
       ],
       "search_route": "Google News Indonesian (ID)",
       "first_seen": "2026-12-24",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
       "baseline": false
     },
     {
@@ -3860,7 +3980,7 @@
       ],
       "search_route": "Google News Japanese (JP)",
       "first_seen": "2026-12-07",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-28",
       "baseline": false
     },
     {
@@ -8142,7 +8262,7 @@
       ],
       "search_route": "Google News Japanese (JP)",
       "first_seen": "2026-11-11",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-28",
       "baseline": false
     },
     {
@@ -28541,7 +28661,7 @@
       ],
       "search_route": "Google News Japanese (JP)",
       "first_seen": "2026-08-22",
-      "last_seen": "2026-12-26",
+      "last_seen": "2026-12-28",
       "baseline": true
     },
     {
@@ -29230,15 +29350,15 @@
     "languages": [
       [
         "English",
-        417
+        418
       ],
       [
         "Indonesian",
-        135
+        136
       ],
       [
         "Korean",
-        116
+        118
       ],
       [
         "Japanese",
@@ -29269,12 +29389,12 @@
         30
       ],
       [
-        "Portuguese",
+        "Thai",
         24
       ],
       [
-        "Thai",
-        23
+        "Portuguese",
+        24
       ],
       [
         "Swahili",
@@ -29324,11 +29444,11 @@
     "countries": [
       [
         "GB",
-        213
+        214
       ],
       [
         "KR",
-        116
+        118
       ],
       [
         "JP",
@@ -29352,7 +29472,7 @@
       ],
       [
         "ID",
-        65
+        66
       ],
       [
         "Australia",
@@ -29372,7 +29492,7 @@
       ],
       [
         "TH",
-        23
+        24
       ],
       [
         "PT",
@@ -29581,20 +29701,20 @@
         11
       ],
       [
+        "The Times of India",
+        10
+      ],
+      [
         "koran-jakarta.com",
         10
       ],
       [
+        "비건뉴스",
+        9
+      ],
+      [
         "山陽新聞",
         9
-      ],
-      [
-        "The Times of India",
-        9
-      ],
-      [
-        "비건뉴스",
-        8
       ],
       [
         "Phys.org",
@@ -29607,6 +29727,10 @@
       [
         "NDR.de",
         8
+      ],
+      [
+        "RRI.co.id",
+        7
       ],
       [
         "生物通",
@@ -29623,10 +29747,6 @@
       [
         "news.mongabay.com",
         7
-      ],
-      [
-        "RRI.co.id",
-        6
       ],
       [
         "Son Dakika",
@@ -29768,7 +29888,7 @@
     "themes": [
       [
         "General seagrass news",
-        894
+        897
       ],
       [
         "Restoration",
@@ -29783,11 +29903,11 @@
         67
       ],
       [
-        "Development & infrastructure",
-        52
+        "Wildlife & biodiversity",
+        53
       ],
       [
-        "Wildlife & biodiversity",
+        "Development & infrastructure",
         52
       ],
       [
@@ -29796,7 +29916,7 @@
       ],
       [
         "Community & culture",
-        20
+        21
       ],
       [
         "Blue carbon",
@@ -29814,7 +29934,7 @@
     "discovery_sources": [
       [
         "Google News RSS",
-        892
+        897
       ],
       [
         "GDELT",
