@@ -1,10 +1,58 @@
 {
-  "generated_at": "2026-12-28T14:49:41.061454+00:00",
+  "generated_at": "2026-12-29T13:57:26.282040+00:00",
   "baseline_complete": true,
-  "article_count": 1214,
-  "new_today": 5,
+  "article_count": 1216,
+  "new_today": 2,
   "lookback_days_this_run": 4,
   "articles": [
+    {
+      "id": "79a4917d3c1a7bcd70",
+      "title": "Torsk och ålgräs hjälper varandra – men nu hotas balansen i Öresund! - FishEco",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPMTFvM0hKOUJPRzdkUHJHTWxrdUlhcWJVWUplVWdNclpWZzA3VUtudlp6R2NjSWt3ZGJIMTZtWTc4U0RUNmlrT1hFLVZEYUVfUFB5UG52S3IxSzhsODZWTWtLZnBSbDRhWGotY0FnRW5OWk9VeDRfTkIwQTlVVVlhM1hCeVQ0aGNFT2VwVXpn?oc=5",
+      "outlet": "FishEco",
+      "domain": "news.google.com",
+      "published_at": "2026-12-29T11:16:07+00:00",
+      "language": "Swedish",
+      "source_country": "SE",
+      "image": "",
+      "description": "Torsk och ålgräs hjälper varandra – men nu hotas balansen i Öresund! FishEco",
+      "themes": [
+        "Wildlife & biodiversity"
+      ],
+      "taxa": [],
+      "relevance": 6,
+      "discovery_sources": [
+        "Google News RSS"
+      ],
+      "search_route": "Google News Swedish (SE)",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "baseline": false
+    },
+    {
+      "id": "ae64a24f4ab1bd9172",
+      "title": "Padang Lamun Indonesia: Penopang Ekosistem Pesisir Global Halaman 1 - Kompasiana.com",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPeVpYM28yS0dyQWdxNzhNcWg3d1pvMHFZbVhqMFRfdUNlOFVRb0FDdlM1dzN6QnJDUGltZ0luME1RcG8zNlhFbWQ3RkZVaHh5TEpGNE5wb01Na0toMzNFSUdKR3RZRkxMMWs0bm44TjNZUG52dG0yOVBJVzZ5Sm16U1ZiVGVJaVVuREh6ZHMwdFJidDRobU1wdi00ZFVmTHlXYkFGVDYzbHBMRldrUTJBNTFBb3gyM0hnNU9KM09qUmExS05m?oc=5",
+      "outlet": "Kompasiana.com",
+      "domain": "news.google.com",
+      "published_at": "2026-12-28T23:30:00+00:00",
+      "language": "Indonesian",
+      "source_country": "ID",
+      "image": "",
+      "description": "Padang Lamun Indonesia: Penopang Ekosistem Pesisir Global Halaman 1 Kompasiana.com",
+      "themes": [
+        "General seagrass news"
+      ],
+      "taxa": [],
+      "relevance": 12,
+      "discovery_sources": [
+        "Google News RSS"
+      ],
+      "search_route": "Google News Indonesian (ID)",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "baseline": false
+    },
     {
       "id": "8c62b55b50fa642c99",
       "title": "Sydney volunteers planted 800 seagrass shoots beneath environmentally friendly boat moorings in February; - The Times of India",
@@ -26,7 +74,7 @@
       ],
       "search_route": "Google News English (GB)",
       "first_seen": "2026-12-28",
-      "last_seen": "2026-12-28",
+      "last_seen": "2026-12-29",
       "baseline": false
     },
     {
@@ -50,7 +98,7 @@
       ],
       "search_route": "Google News Korean (KR)",
       "first_seen": "2026-12-28",
-      "last_seen": "2026-12-28",
+      "last_seen": "2026-12-29",
       "baseline": false
     },
     {
@@ -74,7 +122,7 @@
       ],
       "search_route": "Google News Korean (KR)",
       "first_seen": "2026-12-28",
-      "last_seen": "2026-12-28",
+      "last_seen": "2026-12-29",
       "baseline": false
     },
     {
@@ -98,7 +146,7 @@
       ],
       "search_route": "Google News Indonesian (ID)",
       "first_seen": "2026-12-28",
-      "last_seen": "2026-12-28",
+      "last_seen": "2026-12-29",
       "baseline": false
     },
     {
@@ -123,7 +171,7 @@
       ],
       "search_route": "Google News English (GB)",
       "first_seen": "2026-12-27",
-      "last_seen": "2026-12-28",
+      "last_seen": "2026-12-29",
       "baseline": false
     },
     {
@@ -171,7 +219,7 @@
       ],
       "search_route": "Google News German (DE)",
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-28",
+      "last_seen": "2026-12-29",
       "baseline": false
     },
     {
@@ -195,7 +243,7 @@
       ],
       "search_route": "Google News German (DE)",
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-28",
+      "last_seen": "2026-12-29",
       "baseline": false
     },
     {
@@ -219,7 +267,7 @@
       ],
       "search_route": "Google News Thai (TH)",
       "first_seen": "2026-12-27",
-      "last_seen": "2026-12-28",
+      "last_seen": "2026-12-29",
       "baseline": false
     },
     {
@@ -3980,7 +4028,7 @@
       ],
       "search_route": "Google News Japanese (JP)",
       "first_seen": "2026-12-07",
-      "last_seen": "2026-12-28",
+      "last_seen": "2026-12-29",
       "baseline": false
     },
     {
@@ -8262,7 +8310,7 @@
       ],
       "search_route": "Google News Japanese (JP)",
       "first_seen": "2026-11-11",
-      "last_seen": "2026-12-28",
+      "last_seen": "2026-12-29",
       "baseline": false
     },
     {
@@ -28661,7 +28709,7 @@
       ],
       "search_route": "Google News Japanese (JP)",
       "first_seen": "2026-08-22",
-      "last_seen": "2026-12-28",
+      "last_seen": "2026-12-29",
       "baseline": true
     },
     {
@@ -29354,7 +29402,7 @@
       ],
       [
         "Indonesian",
-        136
+        137
       ],
       [
         "Korean",
@@ -29421,6 +29469,10 @@
         5
       ],
       [
+        "Swedish",
+        4
+      ],
+      [
         "Polish",
         4
       ],
@@ -29434,10 +29486,6 @@
       ],
       [
         "Greek",
-        3
-      ],
-      [
-        "Swedish",
         3
       ]
     ],
@@ -29472,7 +29520,7 @@
       ],
       [
         "ID",
-        66
+        67
       ],
       [
         "Australia",
@@ -29563,6 +29611,10 @@
         5
       ],
       [
+        "SE",
+        4
+      ],
+      [
         "PL",
         4
       ],
@@ -29572,10 +29624,6 @@
       ],
       [
         "GR",
-        3
-      ],
-      [
-        "SE",
         3
       ],
       [
@@ -29777,6 +29825,10 @@
         5
       ],
       [
+        "Kompasiana.com",
+        4
+      ],
+      [
         "静岡新聞DIGITAL",
         4
       ],
@@ -29877,10 +29929,6 @@
         3
       ],
       [
-        "Kompasiana.com",
-        3
-      ],
-      [
         "부산일보",
         3
       ]
@@ -29888,7 +29936,7 @@
     "themes": [
       [
         "General seagrass news",
-        897
+        898
       ],
       [
         "Restoration",
@@ -29904,7 +29952,7 @@
       ],
       [
         "Wildlife & biodiversity",
-        53
+        54
       ],
       [
         "Development & infrastructure",
@@ -29934,7 +29982,7 @@
     "discovery_sources": [
       [
         "Google News RSS",
-        897
+        899
       ],
       [
         "GDELT",
