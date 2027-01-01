@@ -1,10 +1,58 @@
 {
-  "generated_at": "2026-12-31T13:28:21.926863+00:00",
+  "generated_at": "2027-01-01T13:56:40.085744+00:00",
   "baseline_complete": true,
-  "article_count": 1222,
+  "article_count": 1225,
   "new_today": 3,
   "lookback_days_this_run": 4,
   "articles": [
+    {
+      "id": "3af668fcbc05321757",
+      "title": "Tobago Cays Marine Park Shelters Turtles, Seagrass and Reefs in the Grenadines - Shockya",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOWXBha1gtdDZZbVcwRHFydE1ydy1ueFhETTJ6aWxBQ2wyaERDcTNJYjJWVHYwZGJjOVZnaXlzUktlZGUtcGtPaVZWdWZaUXVEUFoxRk53N0lpV3NvV2J4TndlRzhWWXBGdXlEZW5TZE5VdXZEczkyd0dVWEoyc3g4RU1KRE5PVWZwandaMmFWX3l3aExxMTV5dTB2ZDlOX0RXWGJ1c0F1RUM3Y2Z5XzlOcXlNUmVyYUQzcXc?oc=5",
+      "outlet": "Shockya",
+      "domain": "news.google.com",
+      "published_at": "2027-01-01T12:34:14+00:00",
+      "language": "English",
+      "source_country": "GB",
+      "image": "",
+      "description": "Tobago Cays Marine Park Shelters Turtles, Seagrass and Reefs in the Grenadines Shockya",
+      "themes": [
+        "Wildlife & biodiversity"
+      ],
+      "taxa": [],
+      "relevance": 6,
+      "discovery_sources": [
+        "Google News RSS"
+      ],
+      "search_route": "Google News English (GB)",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "baseline": false
+    },
+    {
+      "id": "0a9f163a6696aae464",
+      "title": "New Kerry survey maps 91 hectares of seagrass meadows on Iveragh Peninsula - Irish Independent",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNdFJZWTFkNTlTVVE5ak5KZHVSODhNUGdkRG0waU9Xd1RVR1cwTlZxZU1jVnY0WERaWDBzVkRzcmYteTJSQzNvYWwzM1dreUNmODBEbWhpSHhDNzRyd3FacnpramlweVNpQkVOSDI3LTNCY1F0bUxRaC1aZG01QVpmcWpXZk9adzFmZlVZUnc3VnlQcnVibE1Xcnd3aVFDWE9zcDlIeTc2ajVMSEZwTnVXYUtaRUdZOC0xUVlYNW1ZVXVKMWV6cGwtT21yNA?oc=5",
+      "outlet": "Irish Independent",
+      "domain": "news.google.com",
+      "published_at": "2027-01-01T12:00:00+00:00",
+      "language": "English",
+      "source_country": "GB",
+      "image": "",
+      "description": "New Kerry survey maps 91 hectares of seagrass meadows on Iveragh Peninsula Irish Independent",
+      "themes": [
+        "Science & discovery"
+      ],
+      "taxa": [],
+      "relevance": 12,
+      "discovery_sources": [
+        "Google News RSS"
+      ],
+      "search_route": "Google News English (GB)",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "baseline": false
+    },
     {
       "id": "0c5e463c2421ac3f25",
       "title": "浜名湖のアマモ場拡大、ＣＯ２吸収は８５２トン 「Ｊブルークレジット」２年連続認証へ ブルーカーボン機構・漁協【いのち環る浜名湖】 - 静岡新聞DIGITAL",
@@ -26,7 +74,7 @@
       ],
       "search_route": "Google News Japanese (JP)",
       "first_seen": "2026-12-31",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "baseline": false
     },
     {
@@ -50,7 +98,7 @@
       ],
       "search_route": "Google News English (GB)",
       "first_seen": "2026-12-31",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "baseline": false
     },
     {
@@ -74,7 +122,7 @@
       ],
       "search_route": "Google News English (GB)",
       "first_seen": "2026-12-30",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "baseline": false
     },
     {
@@ -98,7 +146,7 @@
       ],
       "search_route": "Google News German (DE)",
       "first_seen": "2026-12-31",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "baseline": false
     },
     {
@@ -149,7 +197,7 @@
       ],
       "search_route": "Google News English (GB)",
       "first_seen": "2026-12-30",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "baseline": false
     },
     {
@@ -174,7 +222,31 @@
       ],
       "search_route": "Google News Swedish (SE)",
       "first_seen": "2026-12-29",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
+      "baseline": false
+    },
+    {
+      "id": "87003215a95bae375e",
+      "title": "Cod and eelgrass benefit each other – but the balance in Öresund is under threat - SLU",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQNXhvcTBZWVA1OElmUjZOX1Q0VE5zSlNGdFExQ3RkWUlaYTBXZUU5c2lNSFJteHA1R1pjV0Z0a2lZY2pYTHVBV3dfc1h5S1NxcmpYaF9FSGdWUjYyV25ta1hsU0ZLY0V0V3hTWWhuVDB0OThJSXk3OVRkbk9YNVd6WGgtamNQdmlDSU9NdndtNVNfdWhpZ0NpSEJYVzN6c0hmdkRqQw?oc=5",
+      "outlet": "SLU",
+      "domain": "news.google.com",
+      "published_at": "2026-12-29T08:00:00+00:00",
+      "language": "English",
+      "source_country": "GB",
+      "image": "",
+      "description": "Cod and eelgrass benefit each other – but the balance in Öresund is under threat SLU",
+      "themes": [
+        "General seagrass news"
+      ],
+      "taxa": [],
+      "relevance": 6,
+      "discovery_sources": [
+        "Google News RSS"
+      ],
+      "search_route": "Google News English (GB)",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
       "baseline": false
     },
     {
@@ -198,7 +270,7 @@
       ],
       "search_route": "Google News Indonesian (ID)",
       "first_seen": "2026-12-29",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "baseline": false
     },
     {
@@ -222,7 +294,7 @@
       ],
       "search_route": "Google News English (GB)",
       "first_seen": "2026-12-28",
-      "last_seen": "2026-12-30",
+      "last_seen": "2027-01-01",
       "baseline": false
     },
     {
@@ -246,7 +318,7 @@
       ],
       "search_route": "Google News Korean (KR)",
       "first_seen": "2026-12-28",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "baseline": false
     },
     {
@@ -270,7 +342,7 @@
       ],
       "search_route": "Google News Korean (KR)",
       "first_seen": "2026-12-28",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "baseline": false
     },
     {
@@ -294,7 +366,7 @@
       ],
       "search_route": "Google News Indonesian (ID)",
       "first_seen": "2026-12-28",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "baseline": false
     },
     {
@@ -559,7 +631,7 @@
       ],
       "search_route": "Google News Indonesian (ID)",
       "first_seen": "2026-12-24",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "baseline": false
     },
     {
@@ -8458,7 +8530,7 @@
       ],
       "search_route": "Google News Japanese (JP)",
       "first_seen": "2026-11-11",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "baseline": false
     },
     {
@@ -28857,7 +28929,7 @@
       ],
       "search_route": "Google News Japanese (JP)",
       "first_seen": "2026-08-22",
-      "last_seen": "2026-12-29",
+      "last_seen": "2027-01-01",
       "baseline": true
     },
     {
@@ -29546,7 +29618,7 @@
     "languages": [
       [
         "English",
-        422
+        425
       ],
       [
         "Indonesian",
@@ -29640,7 +29712,7 @@
     "countries": [
       [
         "GB",
-        217
+        220
       ],
       [
         "KR",
@@ -30084,7 +30156,7 @@
     "themes": [
       [
         "General seagrass news",
-        901
+        902
       ],
       [
         "Restoration",
@@ -30096,11 +30168,11 @@
       ],
       [
         "Science & discovery",
-        69
+        70
       ],
       [
         "Wildlife & biodiversity",
-        56
+        57
       ],
       [
         "Development & infrastructure",
@@ -30130,7 +30202,7 @@
     "discovery_sources": [
       [
         "Google News RSS",
-        904
+        907
       ],
       [
         "GDELT",
